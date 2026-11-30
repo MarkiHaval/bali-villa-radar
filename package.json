@@ -1,0 +1,22 @@
+{
+  "name": "bali-villa-radar",
+  "version": "0.1.0",
+  "description": "Auto-updating Bukit/Uluwatu villa and hotel radar",
+  "main": "index.js",
+  "scripts": {
+    "collect": "node src/collect.mjs",
+    "serve": "node src/serve.mjs",
+    "open": "./scripts/open.command",
+    "install:hourly": "./scripts/install-launchd.sh",
+    "verify": "node --check src/collect.mjs && node --check src/rendered.mjs && node --check src/serve.mjs && node --check public/app.js",
+    "smoke": "node scripts/browser-smoke.mjs",
+    "update": "./scripts/update.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cheerio": "^1.1.2"
+  }
+}

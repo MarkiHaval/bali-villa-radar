@@ -1,0 +1,52 @@
+# Bali Villa Radar
+
+Локальный автообновляемый радар вилл и отелей по Букиту: Uluwatu, Pecatu, Bingin, Ungasan, Balangan, Jimbaran, Nusa Dua, Sanur, Kuta и ближайший Denpasar side. Без Ubud/Canggu.
+
+## Быстрый старт
+
+```bash
+npm run open
+```
+
+Откроет `http://127.0.0.1:4173`. Сервер можно запустить отдельно:
+
+```bash
+npm run serve
+```
+
+## Обновление данных
+
+```bash
+npm run collect              # стандартный обход
+node src/collect.mjs --enrich=80  # глубже обновить детали/фото Bali Villa Hub
+```
+
+Данные лежат в:
+
+- `public/data/listings.json` — текущий срез для интерфейса
+- `public/data/status.json` — здоровье источников
+- `data/radar.sqlite3` — история, дедупликация, enrichment cache
+- `data/snapshot-YYYY-MM-DD.json` — последний ежедневный снапшот
+
+## Почасовое автообновление
+
+```bash
+npm run install:hourly
+```
+
+Устанавливает `launchd`-job `com.anton.balivillaradar.hourly`; обход идёт каждый час через `scripts/update.sh`. Логи: `logs/launchd.log`, `logs/launchd.stderr.log`.
+
+## Проверка
+
+Изображения идут через локальный `/img?u=...` proxy: CloudFront Bali Villa Hub блокирует браузерные hotlink-запросы с `Sec-Fetch-*`, хотя server-side fetch получает 200. Поэтому интерфейс надо открывать через `npm run serve`/`npm run open`, а не только как `file://`.
+
+```bash
+npm run verify
+npm run smoke
+```
+
+`browser-smoke` открывает интерфейс в headless Chrome и проверяет карточки, фильтры, поиск, drawer, избранное и сравнение.
+
+## Источники
+
+Bali Home Immo, Bali Coconut Living, Bali Villa Hub, Villa Finder, Bali Hotels Association, Bali Family Villas, Bali Luxury Villas. Для Bali Villa Hub категории и детальные страницы рендерятся через headless Chrome: полные фотогалереи, рейтинг, спальни/ванные, видимый email агента, когда он публично присутствует в странице. Detail cache хранится в SQLite и применяется ко всем активным объектам, поэтому обычный почасовой обход не перекачивает галереи заново.

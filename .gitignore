@@ -1,0 +1,7 @@
+node_modules/
+data/*.sqlite3*
+data/snapshot-*.json
+logs/
+.DS_Store
+.deploy-pages/
+public/.deploy-tmp/
