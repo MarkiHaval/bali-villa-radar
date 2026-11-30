@@ -43,7 +43,7 @@ const metrics=await evaljs(`({
 Object.assign(result,{initial:metrics});
 await evaljs(`document.querySelector('#loadMore')?.click();true`);await sleep(250);
 result.afterMore=await evaljs(`document.querySelectorAll('.villa-card').length`);
-await evaljs(`document.querySelector('[data-compare]')?.click();true`);await sleep(180);await evaljs(`document.querySelector('[data-fav]')?.click();true`);await sleep(250);
+await evaljs(`document.querySelector('.villa-card [data-compare]')?.click();true`);await sleep(450);await evaljs(`document.querySelector('.villa-card [data-fav]')?.click();true`);await sleep(450);
 result.compare=await evaljs(`document.querySelector('#compareCount')?.textContent`);
 result.fav=await evaljs(`document.querySelector('#favCount')?.textContent`);
 result.shareFavorites=await evaljs(`typeof favoritesShareText==='function'&&favoritesShareText().includes('Шортлист')`);
@@ -54,11 +54,16 @@ await evaljs(`const i=document.querySelector('#searchInput');i.value='bingin';i.
 result.search=await evaljs(`document.querySelector('#resultCount')?.textContent`);
 await evaljs(`document.querySelector('#resetFilters')?.click();true`);await sleep(250);
 result.afterReset=await evaljs(`document.querySelector('#resultCount')?.textContent`);
+await evaljs(`document.querySelector('[data-kind=guesthouse]')?.click();true`);await sleep(300);
+result.guesthouseCount=await evaljs(`document.querySelector('#resultCount')?.textContent`);
+result.guesthouseKinds=await evaljs(`[...document.querySelectorAll('.villa-card')].slice(0,8).map(card=>card.dataset.id).filter(id=>id.startsWith('booking-guesthouses')).length`);
+await evaljs(`document.querySelector('#resetFilters')?.click();true`);await sleep(200);
 for(const ev of events){
  if(ev.method==='Runtime.exceptionThrown')result.errors.push(ev.params.exceptionDetails?.exception?.description||ev.params.exceptionDetails?.text||'exception');
  if(ev.method==='Log.entryAdded'&&ev.params.entry.level==='error'&&!/net::|ERR_|Failed to load resource/i.test(ev.params.entry.text))result.errors.push(ev.params.entry.text);
 }
 ws.close();child.kill();await sleep(300);try{fs.rmSync(userDir,{recursive:true,force:true,maxRetries:3,retryDelay:150})}catch{}
-result.pass=result.initial.cards>=30&&result.initial.chips>=8&&result.initial.loadedImgs>=4&&result.initial.placeholders===0&&result.afterMore>result.initial.cards&&result.drawer.open&&result.shareFavorites===true&&Number(result.afterReset)>=Number(result.search)&&result.errors.length===0;
+const num=x=>Number(String(x||'').replace(/[^0-9]/g,''));
+result.pass=result.initial.cards>=30&&result.initial.chips>=8&&result.initial.loadedImgs>=4&&result.initial.placeholders===0&&result.afterMore>result.initial.cards&&result.drawer.open&&result.shareFavorites===true&&num(result.afterReset)>=num(result.search)&&num(result.guesthouseCount)>100&&result.guesthouseKinds>=8&&result.errors.length===0;
 console.log(JSON.stringify(result,null,2));
 process.exit(result.pass?0:1);

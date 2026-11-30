@@ -9,6 +9,7 @@ import { collectVillaFinder } from './sources/villaFinder.mjs';
 import { collectBaliHotelsAssociation } from './sources/baliHotelsAssociation.mjs';
 import { collectBaliFamilyVillas } from './sources/baliFamilyVillas.mjs';
 import { collectBaliLuxuryVillas } from './sources/baliLuxuryVillas.mjs';
+import { collectBookingGuesthouses } from './sources/bookingGuesthouses.mjs';
 import { dedupeListings, scoreListing } from './model.mjs';
 import { openDb, startRun, finishRun, upsertListings, readActiveListings, getEnrichment, setEnrichment } from './db.mjs';
 import { DATA_DIR, PUBLIC_DIR, fetchText, monthlyEquivalentIdr, sha1, sleep, toIsoNow, uniq, writeJson } from './util.mjs';
@@ -201,6 +202,7 @@ async function enrichBaliCoconutLiving(listings, db, limit = Number(process.env.
 function summarize(listings, sourceResults, enrichStats, startedAt, errors) {
   const activeVillas = listings.filter((item) => item.kind === 'villa' || item.kind === 'home');
   const hotels = listings.filter((item) => item.kind === 'hotel');
+  const guesthouses = listings.filter((item) => item.kind === 'guesthouse');
   const monthly = listings.filter((item) => item.price?.period === 'month');
   const nightly = listings.filter((item) => item.price?.period === 'night');
   const images = listings.reduce((sum, item) => sum + (item.images?.length || 0), 0);
@@ -214,6 +216,7 @@ function summarize(listings, sourceResults, enrichStats, startedAt, errors) {
       total: listings.length,
       villas: activeVillas.length,
       hotels: hotels.length,
+      guesthouses: guesthouses.length,
       monthly: monthly.length,
       nightly: nightly.length,
       images,
@@ -243,6 +246,7 @@ export async function collectAll() {
   if (argEnabled('bha')) jobs.push(collectBaliHotelsAssociation());
   if (argEnabled('bfv')) jobs.push(collectBaliFamilyVillas());
   if (argEnabled('blv')) jobs.push(collectBaliLuxuryVillas());
+  if (argEnabled('booking')) jobs.push(collectBookingGuesthouses());
   const sourceResults = await Promise.all(jobs);
   const collectedAt = toIsoNow();
   const freshListings = sourceResults.flatMap((result) => result.listings).map((item) => ({ ...item, collectedAt }));
@@ -299,6 +303,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
         total: status.counts.total,
         villas: status.counts.villas,
         hotels: status.counts.hotels,
+        guesthouses: status.counts.guesthouses,
         sources: status.sources.map((source) => `${source.source}:${source.count}${source.errors.length ? '!' : ''}`),
         enriched: status.enrichment.enriched,
         durationMs: status.durationMs,

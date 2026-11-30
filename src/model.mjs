@@ -96,6 +96,7 @@ export function scoreListing(item) {
       else if (perBedroom > 70_000_000) score -= 8;
     }
   }
+  if (item.kind === 'guesthouse' && item.reviews) score += Math.min(10, Math.round(Math.log10(Number(item.reviews) + 1) * 3.5));
   if (item.crossSourceCount > 1) score += 4;
   if (item.stale) score -= 8;
   return Math.max(1, Math.min(98, Math.round(score)));

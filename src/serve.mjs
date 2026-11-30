@@ -22,7 +22,8 @@ const imageHosts = new Set([
   'www.balihotelsassociation.com',
   'www.balifamilyvillas.com',
   'cf-img.villa-finder.com',
-  'www.baliluxuryvillas.com'
+  'www.baliluxuryvillas.com',
+  'cf.bstatic.com'
 ]);
 async function proxyImage(req,res,url){
  const raw=url.searchParams.get('u');

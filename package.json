@@ -1,7 +1,7 @@
 {
   "name": "bali-villa-radar",
   "version": "0.1.0",
-  "description": "Auto-updating Bukit/Uluwatu villa and hotel radar",
+  "description": "Auto-updating Bali villa, hotel and guesthouse radar",
   "main": "index.js",
   "scripts": {
     "collect": "node src/collect.mjs",

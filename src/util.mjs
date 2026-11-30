@@ -172,7 +172,10 @@ export function normalizeArea(area = '', subarea = '') {
     ['bingin', 'Bingin'], ['padang', 'Padang Padang'], ['pecatu', 'Pecatu'],
     ['ungasan', 'Ungasan'], ['balangan', 'Balangan'], ['jimbaran', 'Jimbaran'],
     ['melasti', 'Melasti'], ['nyang', 'Nyang Nyang'], ['dreamland', 'Dreamland'],
-    ['nusa dua', 'Nusa Dua'], ['denpasar', 'Denpasar'], ['sanur', 'Sanur'],
+    ['nusa penida', 'Nusa Penida'], ['nusa lembongan', 'Nusa Lembongan'], ['nusa dua', 'Nusa Dua'],
+    ['denpasar', 'Denpasar'], ['sanur', 'Sanur'], ['ubud', 'Ubud'], ['canggu', 'Canggu'],
+    ['seminyak', 'Seminyak'], ['legian', 'Legian'], ['amed', 'Amed'], ['lovina', 'Lovina'],
+    ['sidemen', 'Sidemen'], ['munduk', 'Munduk'], ['kintamani', 'Kintamani'],
     ['kuta', 'Kuta'], ['uluwatu', 'Uluwatu'],
   ];
   for (const [needle, label] of rules) if (raw.includes(needle)) return label;
@@ -180,10 +183,18 @@ export function normalizeArea(area = '', subarea = '') {
 }
 
 export function inferMicroArea(area = '', subarea = '', title = '') {
-  const text = `${subarea || ''} ${area || ''} ${title || ''}`.toLowerCase();
-  const needles = ['bingin', 'padang padang', 'pecatu', 'ungasan', 'balangan', 'jimbaran', 'melasti', 'nyang nyang', 'dreamland', 'nusa dua', 'denpasar', 'sanur', 'kuta'];
-  for (const needle of needles) {
-    if (text.includes(needle)) return needle.split(' ').map((part) => part[0].toUpperCase() + part.slice(1)).join(' ');
-  }
+  const detailed = ['bingin', 'padang padang', 'melasti', 'nyang nyang', 'dreamland', 'kartika plaza', 'tuban', 'legian city center', 'umalas', 'petitenget', 'berawa', 'batu bolong', 'echo beach', 'pererenan', 'penestanan', 'nyuh kuning', 'sanur beach', 'tanjung benoa'];
+  const broad = ['pecatu', 'ungasan', 'balangan', 'jimbaran', 'nusa penida', 'nusa lembongan', 'nusa dua', 'denpasar', 'sanur', 'ubud', 'canggu', 'seminyak', 'legian', 'amed', 'lovina', 'sidemen', 'munduk', 'kintamani', 'kuta', 'uluwatu'];
+  const needles = [...detailed, ...broad];
+  const label = (needle) => needle.split(' ').map((part) => part[0].toUpperCase() + part.slice(1)).join(' ');
+  const titleText = String(title || '').toLowerCase();
+  const subText = String(subarea || '').toLowerCase();
+  const areaText = String(area || '').toLowerCase();
+  for (const needle of detailed) if (subText.includes(needle)) return label(needle);
+  for (const needle of needles) if (titleText.includes(needle)) return label(needle);
+  for (const needle of needles) if (subText.includes(needle)) return label(needle);
+  const explicit = cleanText(subarea || '');
+  if (explicit && explicit.toLowerCase() !== cleanText(area || '').toLowerCase() && !/^bali$/i.test(explicit)) return explicit;
+  for (const needle of needles) if (areaText.includes(needle)) return label(needle);
   return cleanText(subarea || area || 'Uluwatu');
 }

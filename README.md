@@ -1,6 +1,6 @@
 # Bali Villa Radar
 
-Локальный автообновляемый радар вилл и отелей по Букиту: Uluwatu, Pecatu, Bingin, Ungasan, Balangan, Jimbaran, Nusa Dua, Sanur, Kuta и ближайший Denpasar side. Без Ubud/Canggu.
+Локальный автообновляемый радар жилья на Бали: monthly/nightly-виллы по Букиту, отели для мягкой посадки и отдельный фильтр гестхаусов по всему острову — включая Ubud, Canggu, Seminyak, Amed, Lovina, Nusa Penida/Lembongan, Sidemen, Munduk и Kintamani.
 
 ## Быстрый старт
 
@@ -59,4 +59,4 @@ npm run smoke
 
 ## Источники
 
-Bali Home Immo, Bali Coconut Living, Bali Villa Hub, Villa Finder, Bali Hotels Association, Bali Family Villas, Bali Luxury Villas. Для Bali Villa Hub категории и детальные страницы рендерятся через headless Chrome: полные фотогалереи, рейтинг, спальни/ванные, видимый email агента, когда он публично присутствует в странице. Detail cache хранится в SQLite и применяется ко всем активным объектам, поэтому обычный почасовой обход не перекачивает галереи заново.
+Bali Home Immo, Bali Coconut Living, Bali Villa Hub, Villa Finder, Bali Hotels Association, Bali Family Villas, Bali Luxury Villas, Booking guest houses. Booking guest houses собирает открытые destination-страницы Booking по 16 районам Бали: у карточек есть фото, рейтинг/отзывы, локация и прямая ссылка; цена зависит от выбранных дат и поэтому честно открывается на Booking, а не выдумывается в радаре. Для Bali Villa Hub категории и детальные страницы рендерятся через headless Chrome: полные фотогалереи, рейтинг, спальни/ванные, видимый email агента, когда он публично присутствует в странице. Detail cache хранится в SQLite и применяется ко всем активным объектам, поэтому обычный почасовой обход не перекачивает галереи заново.
