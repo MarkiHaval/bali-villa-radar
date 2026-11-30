@@ -9,16 +9,17 @@ const fmtMoney=(amount,currency)=>{
 };
 const periodLabel={month:'/мес',night:'/ночь',year:'/год',unknown:''};
 const priceLabel=item=>{
- const p=item.price||{};if(!p.amount)return'цена по запросу';
+ const p=item.price||{};if(!p.amount)return item.kind==='guesthouse'?'по датам на Booking':'цена по запросу';
  return`${fmtMoney(p.amount,p.currency)}${periodLabel[p.period]||''}`;
 };
 const monthlyLabel=item=>item.monthlyIdr?`${fmtInt(item.monthlyIdr/1_000_000)} млн/мес экв.`:'—';
+const kindLabel=item=>item.kind==='guesthouse'?'гестхаус':item.kind==='hotel'?'отель':item.stay==='monthly'?'долгий срок':'ночи';
 const relTime=iso=>{
  if(!iso)return'—';const diff=Date.now()-Date.parse(iso);const mins=Math.max(0,Math.round(diff/60000));
  if(mins<1)return'только что';if(mins<60)return`${mins} мин назад`;return`${Math.round(mins/60)} ч назад`;
 };
 const placeholder=()=>`data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#13213f"/><stop offset="1" stop-color="#07101f"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#g)"/><circle cx="710" cy="130" r="160" fill="#4cffd6" opacity=".08"/><text x="44" y="555" fill="#64748b" font-family="Arial" font-size="30">Bali Villa Radar</text></svg>`)}`
-const imageProxyHosts=new Set(['d2m45uogmhoov.cloudfront.net','bali-home-immo.com','balicoconutliving.com','a0.muscache.com','www.balihotelsassociation.com','www.balifamilyvillas.com','cf-img.villa-finder.com','www.baliluxuryvillas.com']);
+const imageProxyHosts=new Set(['d2m45uogmhoov.cloudfront.net','bali-home-immo.com','balicoconutliving.com','a0.muscache.com','www.balihotelsassociation.com','www.balifamilyvillas.com','cf-img.villa-finder.com','www.baliluxuryvillas.com','cf.bstatic.com']);
 const isLocalRadarHost=['127.0.0.1','localhost'].includes(location.hostname);
 const imageSrc=(src)=>{
  if(!src)return placeholder();
@@ -44,12 +45,15 @@ function areaGroup(item){
  const raw=normalizeArea(item).toLowerCase();
  if(raw.includes('bingin'))return'Bingin';if(raw.includes('ungasan')||raw.includes('melasti'))return'Ungasan';if(raw.includes('jimbaran'))return'Jimbaran';
  if(raw.includes('balangan'))return'Balangan';if(raw.includes('pecatu'))return'Pecatu';if(raw.includes('nusa dua'))return'Nusa Dua';
- if(raw.includes('sanur'))return'Sanur';if(raw.includes('kuta'))return'Kuta';if(raw.includes('denpasar'))return'Denpasar';
+ if(raw.includes('sanur'))return'Sanur';if(raw.includes('nusa penida'))return'Nusa Penida';if(raw.includes('nusa lembongan'))return'Nusa Lembongan';
+ if(raw.includes('ubud'))return'Ubud';if(raw.includes('canggu'))return'Canggu';if(raw.includes('seminyak'))return'Seminyak';if(raw.includes('legian'))return'Legian';
+ if(raw.includes('amed'))return'Amed';if(raw.includes('lovina'))return'Lovina';if(raw.includes('sidemen'))return'Sidemen';if(raw.includes('munduk'))return'Munduk';if(raw.includes('kintamani'))return'Kintamani';
+ if(raw.includes('kuta'))return'Kuta';if(raw.includes('denpasar'))return'Denpasar';
  if(raw.includes('padang')||raw.includes('nyang')||raw.includes('uluwatu'))return'Uluwatu';
  return normalizeArea(item);
 }
 function displayArea(item){return[normalizeArea(item),item.area&&item.area!==normalizeArea(item)?item.area:null].filter(Boolean)[0]||'Bukit'}
-function featureList(item){const xs=(item.features||[]).filter(x=>!['pool','wifi'].includes(x)||true).slice(0,4);return xs.length?xs:(item.badges||[]).slice(0,3)}
+function featureList(item){const rating=(item.badges||[]).filter(x=>String(x).startsWith('★'));const xs=(item.features||[]).filter(x=>!['pool','wifi'].includes(x)||true);const merged=[...rating,...xs];return merged.length?merged.slice(0,4):(item.badges||[]).slice(0,3)}
 function contactLink(item){
  const phone=(item.contact?.whatsapp||item.contact?.phone||'').replace(/[^\d+]/g,'');if(!phone)return null;
  return`https://wa.me/${phone.replace(/^\+/,'')}?text=${encodeURIComponent(`Hello, I found ${item.title} on Bali Villa Radar. Is it available?`)}`;
@@ -73,7 +77,7 @@ async function loadData(manual=false){
 }
 function buildAreaChips(){
  const counts=new Map();state.listings.forEach(x=>counts.set(areaGroup(x),(counts.get(areaGroup(x))||0)+1));
- const order=['Uluwatu','Pecatu','Ungasan','Bingin','Balangan','Jimbaran','Nusa Dua','Sanur','Kuta','Denpasar'];
+ const order=['Uluwatu','Pecatu','Ungasan','Bingin','Balangan','Jimbaran','Nusa Dua','Sanur','Kuta','Denpasar','Ubud','Canggu','Seminyak','Legian','Nusa Penida','Nusa Lembongan','Amed','Lovina','Sidemen','Munduk','Kintamani'];
  const rank=n=>order.includes(n)?order.indexOf(n):999;const names=[...counts.keys()].sort((a,b)=>rank(a)-rank(b)||counts.get(b)-counts.get(a));
  $('#areaChips').innerHTML=names.map(n=>`<button class="chip ${state.areas.has(n)?'active':''}" data-area="${esc(n)}" type="button">${esc(n)} <small>${counts.get(n)}</small></button>`).join('');
  $$('#areaChips .chip').forEach(b=>b.onclick=()=>{const n=b.dataset.area;state.areas.has(n)?state.areas.delete(n):state.areas.add(n);b.classList.toggle('active');apply()});
@@ -143,7 +147,7 @@ function renderCompare(){
  $('#compareGrid').innerHTML=xs.length?xs.map(x=>`<article class="compare-card"><h3>${esc(x.title)}</h3><div class="compare-stat"><span>Цена</span><b>${esc(priceLabel(x))}</b></div><div class="compare-stat"><span>Мес. экв.</span><b>${esc(monthlyLabel(x))}</b></div><div class="compare-stat"><span>Район</span><b>${esc(displayArea(x))}</b></div><div class="compare-stat"><span>Спальни</span><b>${x.bedrooms||'—'}</b></div><div class="compare-stat"><span>Фото</span><b>${x.images?.length||0}</b></div><div class="compare-stat"><span>Score</span><b>${fmtInt(x.radarScore||0)}</b></div><a class="action-btn primary" href="${esc(x.url)}" target="_blank" rel="noopener">Открыть источник</a></article>`).join(''):'<div class="compare-placeholder">Нажми «VS» на карточке — здесь появится боевая таблица до трёх вариантов.</div>';
 }
 function renderStatus(){
- const xs=state.listings;const monthly=xs.filter(x=>x.price?.period==='month').length;const nightly=xs.filter(x=>x.price?.period==='night'||x.kind==='hotel').length;const photos=xs.reduce((s,x)=>s+(x.images?.length||0),0);const contacts=xs.filter(hasDirectContact).length;
+ const xs=state.listings;const monthly=xs.filter(x=>x.price?.period==='month').length;const nightly=xs.filter(x=>x.price?.period==='night'||x.kind==='hotel'||x.kind==='guesthouse').length;const photos=xs.reduce((s,x)=>s+(x.images?.length||0),0);const contacts=xs.filter(hasDirectContact).length;
  $('#mTotal').textContent=fmtInt(xs.length);$('#mMonthly').textContent=fmtInt(monthly);$('#mNightly').textContent=fmtInt(nightly);$('#mPhotos').textContent=fmtInt(photos);$('#contactCount').textContent=fmtInt(contacts);$('#lastUpdated').textContent=relTime(state.status?.generatedAt);$('#liveChip span:last-child').textContent=state.status?.generatedAt?`live · ${relTime(state.status.generatedAt)}`:'ожидание данных';
  $('#favCount').textContent=state.favorites.size;
  const src=state.status?.sources||[];$('#sourceGrid').innerHTML=src.length?src.map(s=>`<article class="source-card ${s.errors?.length?'bad':'ok'}"><strong>${esc(s.source)}</strong><b>${fmtInt(s.count)}</b><span>${s.errors?.length?esc(s.errors[0]?.message||'ошибка обхода'):'источник отвечает, карточки свежие'}</span></article>`).join(''):'<div class="compare-placeholder">Источники появятся после первого обхода.</div>';
@@ -151,7 +155,7 @@ function renderStatus(){
 function openDrawer(id){
  const item=state.listings.find(x=>x.id===id);if(!item)return;state.currentId=id;const images=item.images?.length?item.images:[placeholder()];const idx=state.imageIndex.get(id)||0;const wa=contactLink(item);
  $('#drawerContent').innerHTML=`<div class="drawer-hero"><img id="drawerMainImg" src="${esc(imageSrc(images[idx]||images[0]))}" alt="${esc(item.title)}" onerror="this.src='${placeholder()}'"></div>
-  <h2 class="drawer-title">${esc(item.title)}</h2><div class="drawer-meta"><span>${esc(item.sourceName)}</span><span>${esc(displayArea(item))}</span><span>${item.bedrooms||'—'} спален</span><span>${item.bathrooms||'—'} ванн</span><span>${esc(item.stay==='monthly'?'долгий срок':item.kind==='hotel'?'отель':'ночи')}</span></div>
+  <h2 class="drawer-title">${esc(item.title)}</h2><div class="drawer-meta"><span>${esc(item.sourceName)}</span><span>${esc(displayArea(item))}</span><span>${item.bedrooms||'—'} спален</span><span>${item.bathrooms||'—'} ванн</span><span>${esc(kindLabel(item))}</span></div>
   ${images.length>1?`<div class="thumb-strip">${images.slice(0,14).map((src,i)=>`<button class="${i===idx?'active':''}" data-thumb="${i}" type="button"><img src="${esc(imageSrc(src))}" loading="lazy"></button>`).join('')}</div>`:''}
   <div class="drawer-price"><div><small>Цена источника</small><strong>${esc(priceLabel(item))}</strong></div><div><small>Месячный эквивалент</small><strong>${esc(monthlyLabel(item))}</strong></div></div>
   <div class="drawer-actions"><a class="action-btn primary" href="${esc(item.url)}" target="_blank" rel="noopener">${icon('link')}Открыть листинг</a>${wa?`<a class="action-btn primary" href="${esc(wa)}" target="_blank" rel="noopener">${icon('wa')}WhatsApp</a>`:item.contact?.email?`<a class="action-btn primary" href="${esc(emailLink(item))}">${icon('copy')}Email агенту</a>`:`<button class="action-btn" data-copy="${esc(item.url)}">${icon('copy')}Скопировать ссылку</button>`}<button class="round-btn" data-dismiss="${esc(item.id)}" title="Скрыть">${icon('eye-off')}</button></div>
@@ -167,11 +171,11 @@ function closeDrawer(){$('#detailDrawer').classList.remove('open');$('#detailDra
 function favoritesShareText(){
  const xs=[...state.favorites].map(id=>state.listings.find(x=>x.id===id)).filter(Boolean);
  if(!xs.length)return'';
- return`Шортлист Bali Villa Radar:\n\n${xs.map((x,i)=>`${i+1}. ${x.title}\n${priceLabel(x)} · экв. ${monthlyLabel(x)} · ${displayArea(x)} · спален: ${x.bedrooms||'—'} · score ${fmtInt(x.radarScore||0)}\n${x.url}`).join('\n\n')}`;
+ return`Шортлист Bali Villa Radar:\n\n${xs.map((x,i)=>`${i+1}. ${x.title}\n${kindLabel(x)} · ${priceLabel(x)} · экв. ${monthlyLabel(x)} · ${displayArea(x)} · спален: ${x.bedrooms||'—'} · score ${fmtInt(x.radarScore||0)}\n${x.url}`).join('\n\n')}`;
 }
 async function copyFavorites(){
  const text=favoritesShareText();
- if(!text){toast('Сначала отметь хотя бы одну виллу звёздочкой');return}
+ if(!text){toast('Сначала отметь хотя бы один вариант звёздочкой');return}
  await navigator.clipboard?.writeText(text);
  toast('Шортлист скопирован — можно кидать в чат');
 }

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#06080f">
-  <title>Bali Villa Radar — Bukit Command Center</title>
+  <title>Bali Villa Radar — Bali Stay Command Center</title>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -33,7 +33,7 @@
   <header class="topbar">
     <a class="brand" href="#top" aria-label="Bali Villa Radar">
       <span class="brand-mark"><svg><use href="#i-radar"/></svg></span>
-      <span class="brand-copy"><strong>Bali Villa Radar</strong><small>Bukit command center</small></span>
+      <span class="brand-copy"><strong>Bali Villa Radar</strong><small>Bali stay command center</small></span>
     </a>
     <nav class="quick-nav" aria-label="Быстрая навигация">
       <a href="#inventory">Виллы</a>
@@ -49,9 +49,9 @@
   <main id="top">
     <section class="hero shell">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="scanline"></span> live inventory · Bukit / Uluwatu / Denpasar side</div>
+        <div class="eyebrow"><span class="scanline"></span> live inventory · Bukit villas + all-Bali guesthouses</div>
         <h1>Охотничий радар<br><span>для лучшей виллы на Бали.</span></h1>
-        <p class="hero-text">Автоматический срез реальных предложений: monthly-виллы для жизни, nightly-виллы на первые дни и отели с прямыми контактами. Фильтруй, скрывай мусор, сравнивай финалистов и пиши владельцу без лишних вкладок.</p>
+        <p class="hero-text">Автоматический срез реальных предложений: monthly-виллы для жизни, nightly-виллы на первые дни, отели с прямыми контактами и проверенные гестхаусы по всему острову. Фильтруй, скрывай мусор, сравнивай финалистов и кидай шортлист в чат.</p>
         <div class="hero-actions">
           <a class="primary-cta magnetic" href="#inventory"><span>Смотреть лучшие варианты</span><svg><use href="#i-arrow"/></svg></a>
           <button class="ghost-cta" id="shortlistBtn" type="button"><svg><use href="#i-star"/></svg><span>Избранное</span><b id="favCount">0</b></button>
@@ -66,9 +66,9 @@
       <div class="hero-panel" aria-label="Метрики радара">
         <div class="radar-visual"><div class="radar-ring r1"></div><div class="radar-ring r2"></div><div class="radar-ring r3"></div><div class="radar-sweep"></div><div class="radar-dot d1"></div><div class="radar-dot d2"></div><div class="radar-dot d3"></div></div>
         <div class="metrics-grid">
-          <article class="metric hot"><small>активных объектов</small><strong id="mTotal">0</strong><span>виллы + отели</span></article>
+          <article class="metric hot"><small>активных объектов</small><strong id="mTotal">0</strong><span>виллы + отели + гесты</span></article>
           <article class="metric"><small>monthly-виллы</small><strong id="mMonthly">0</strong><span>для долгой жизни</span></article>
-          <article class="metric"><small>отели / ночи</small><strong id="mNightly">0</strong><span>мягкая посадка</span></article>
+          <article class="metric"><small>ночные варианты</small><strong id="mNightly">0</strong><span>отели + гестхаусы</span></article>
           <article class="metric"><small>реальных фото</small><strong id="mPhotos">0</strong><span>без голых ссылок</span></article>
         </div>
       </div>
@@ -80,12 +80,13 @@
         <button class="reset-btn" id="resetFilters" type="button">Сбросить всё</button>
       </div>
       <div class="control-grid">
-        <label class="search-box"><span>Поиск</span><input id="searchInput" type="search" placeholder="villa, ocean view, pool, bingin…" autocomplete="off"></label>
+        <label class="search-box"><span>Поиск</span><input id="searchInput" type="search" placeholder="villa, guesthouse, ubud, bingin…" autocomplete="off"></label>
         <div class="segmented" role="tablist" aria-label="Тип жилья">
           <button class="active" data-stay="all" type="button">Все</button>
           <button data-stay="monthly" type="button">Жить месяц+</button>
           <button data-stay="nightly" type="button">На ночи</button>
           <button data-kind="hotel" type="button">Отели</button>
+          <button data-kind="guesthouse" type="button">Гестхаусы</button>
         </div>
         <label class="select-box"><span>Сортировка</span><select id="sortSelect"><option value="radar">Radar score</option><option value="priceAsc">Дешевле</option><option value="photos">Больше фото</option><option value="beds">Больше спален</option><option value="newest">Свежее</option></select></label>
       </div>
@@ -142,6 +143,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=pages-proxy-4"></script>
+  <script src="app.js?v=guesthouses-1"></script>
 </body>
 </html>
