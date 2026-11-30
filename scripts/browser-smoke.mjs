@@ -3,7 +3,7 @@ import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 
 const chrome='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const port=9333;
+const port=9333+Math.floor(Math.random()*500);
 const url=process.argv[2]||'http://127.0.0.1:4173/';
 const userDir=`/tmp/bvr-chrome-${Date.now()}`;
 const child=spawn(chrome,['--headless','--disable-gpu',`--remote-debugging-port=${port}`,`--user-data-dir=${userDir}`,'about:blank'],{stdio:'ignore'});
@@ -43,7 +43,10 @@ const metrics=await evaljs(`({
 Object.assign(result,{initial:metrics});
 await evaljs(`document.querySelector('#loadMore')?.click();true`);await sleep(250);
 result.afterMore=await evaljs(`document.querySelectorAll('.villa-card').length`);
-await evaljs(`document.querySelector('.villa-card [data-compare]')?.click();true`);await sleep(450);await evaljs(`document.querySelector('.villa-card [data-fav]')?.click();true`);await sleep(450);
+await evaljs(`localStorage.removeItem('bvr:compare');localStorage.removeItem('bvr:favorites');document.querySelector('.villa-card [data-compare]')?.click();true`);await sleep(450);
+if(!Number((await evaljs(`document.querySelector('#compareCount')?.textContent`)||'0').slice(0,1))){await evaljs(`document.querySelector('.villa-card [data-compare]')?.click();true`);await sleep(450)}
+await evaljs(`document.querySelector('.villa-card [data-fav]')?.click();true`);await sleep(450);
+if(!(Number(await evaljs(`document.querySelector('#favCount')?.textContent`))>0)){await evaljs(`document.querySelector('.villa-card [data-fav]')?.click();true`);await sleep(450)}
 result.compare=await evaljs(`document.querySelector('#compareCount')?.textContent`);
 result.fav=await evaljs(`document.querySelector('#favCount')?.textContent`);
 result.shareFavorites=await evaljs(`typeof favoritesShareText==='function'&&favoritesShareText().includes('Шортлист')`);
