@@ -28,6 +28,16 @@ node src/collect.mjs --enrich=80  # глубже обновить детали/�
 - `data/radar.sqlite3` — история, дедупликация, enrichment cache
 - `data/snapshot-YYYY-MM-DD.json` — последний ежедневный снапшот
 
+## Публичный деплой
+
+Публичная версия: https://markihaval.github.io/bali-villa-radar/
+
+- Репозиторий: https://github.com/MarkiHaval/bali-villa-radar
+- Публикация идёт из ветки `gh-pages` через `scripts/deploy-pages.sh`.
+- Почасовой `scripts/update.sh` после сбора данных автоматически публикует свежий `public/` на GitHub Pages.
+- На GitHub Pages картинки идут через `https://images.weserv.nl/?url=...`, потому что serverless backend там нет, а прямой hotlink Bali Villa Hub блокируется.
+- Локально на `127.0.0.1:4173` картинки идут через собственный `/img?u=...` proxy.
+
 ## Почасовое автообновление
 
 ```bash

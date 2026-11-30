@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Readable } from 'node:stream';
+import { pipeline } from 'node:stream/promises';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../public');
 const port = Number(process.env.PORT || 4173);
@@ -43,9 +44,14 @@ async function proxyImage(req,res,url){
   if(contentLength)headers['content-length']=contentLength;
   res.writeHead(200,headers);
   if(req.method==='HEAD'){res.end();return}
-  Readable.fromWeb(upstream.body).pipe(res);
+  await pipeline(Readable.fromWeb(upstream.body),res);
  }catch(error){
-  res.writeHead(504,{'content-type':'text/plain; charset=utf-8'});res.end('image proxy timeout');
+  if(!res.headersSent){
+   res.writeHead(504,{'content-type':'text/plain; charset=utf-8'});
+   res.end('image proxy timeout');
+  }else{
+   res.destroy();
+  }
  }
 }
 

@@ -5,3 +5,6 @@ logs/
 .DS_Store
 .deploy-pages/
 public/.deploy-tmp/
+public/data/listings.json
+public/data/listings.js
+public/data/status.json

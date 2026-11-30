@@ -43,9 +43,10 @@ const metrics=await evaljs(`({
 Object.assign(result,{initial:metrics});
 await evaljs(`document.querySelector('#loadMore')?.click();true`);await sleep(250);
 result.afterMore=await evaljs(`document.querySelectorAll('.villa-card').length`);
-await evaljs(`document.querySelector('[data-compare]')?.click();document.querySelector('[data-fav]')?.click();true`);await sleep(250);
+await evaljs(`document.querySelector('[data-compare]')?.click();true`);await sleep(180);await evaljs(`document.querySelector('[data-fav]')?.click();true`);await sleep(250);
 result.compare=await evaljs(`document.querySelector('#compareCount')?.textContent`);
 result.fav=await evaljs(`document.querySelector('#favCount')?.textContent`);
+result.shareFavorites=await evaljs(`typeof favoritesShareText==='function'&&favoritesShareText().includes('Шортлист')`);
 await evaljs(`document.querySelector('.villa-card [data-open]')?.click();true`);await sleep(350);
 result.drawer=await evaljs(`({open:document.querySelector('#detailDrawer')?.classList.contains('open'),title:document.querySelector('.drawer-title')?.textContent||'',actions:document.querySelectorAll('.drawer-actions a,.drawer-actions button').length})`);
 await evaljs(`document.querySelector('[data-close-drawer]')?.click();true`);await sleep(200);
@@ -58,6 +59,6 @@ for(const ev of events){
  if(ev.method==='Log.entryAdded'&&ev.params.entry.level==='error'&&!/net::|ERR_|Failed to load resource/i.test(ev.params.entry.text))result.errors.push(ev.params.entry.text);
 }
 ws.close();child.kill();await sleep(300);try{fs.rmSync(userDir,{recursive:true,force:true,maxRetries:3,retryDelay:150})}catch{}
-result.pass=result.initial.cards>=30&&result.initial.chips>=8&&result.initial.loadedImgs>=4&&result.initial.placeholders===0&&result.afterMore>result.initial.cards&&result.drawer.open&&Number(result.afterReset)>=Number(result.search)&&result.errors.length===0;
+result.pass=result.initial.cards>=30&&result.initial.chips>=8&&result.initial.loadedImgs>=4&&result.initial.placeholders===0&&result.afterMore>result.initial.cards&&result.drawer.open&&result.shareFavorites===true&&Number(result.afterReset)>=Number(result.search)&&result.errors.length===0;
 console.log(JSON.stringify(result,null,2));
 process.exit(result.pass?0:1);

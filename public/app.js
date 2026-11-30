@@ -164,6 +164,17 @@ function openDrawer(id){
  const cp=$('#drawerContent [data-copy]');if(cp)cp.onclick=()=>copyText(cp.dataset.copy);
 }
 function closeDrawer(){$('#detailDrawer').classList.remove('open');$('#detailDrawer').setAttribute('aria-hidden','true');history.replaceState(null,'','#inventory')}
+function favoritesShareText(){
+ const xs=[...state.favorites].map(id=>state.listings.find(x=>x.id===id)).filter(Boolean);
+ if(!xs.length)return'';
+ return`Шортлист Bali Villa Radar:\n\n${xs.map((x,i)=>`${i+1}. ${x.title}\n${priceLabel(x)} · экв. ${monthlyLabel(x)} · ${displayArea(x)} · спален: ${x.bedrooms||'—'} · score ${fmtInt(x.radarScore||0)}\n${x.url}`).join('\n\n')}`;
+}
+async function copyFavorites(){
+ const text=favoritesShareText();
+ if(!text){toast('Сначала отметь хотя бы одну виллу звёздочкой');return}
+ await navigator.clipboard?.writeText(text);
+ toast('Шортлист скопирован — можно кидать в чат');
+}
 function copyText(text){navigator.clipboard?.writeText(text||'');toast('Контакт скопирован')}
 function toast(text){const t=$('#toast');t.textContent=text;t.classList.add('show');clearTimeout(t._x);t._x=setTimeout(()=>t.classList.remove('show'),2200)}
 function bind(){
@@ -174,6 +185,7 @@ function bind(){
  const reset=()=>{state.query='';state.areas.clear();state.beds.clear();state.budget=500;state.stay='all';state.kind=null;state.onlyContacts=false;state.onlyFavorites=false;state.onlyPhotos=true;state.onlyAvailable=false;state.hideDismissed=true;$('#searchInput').value='';$('#budgetRange').value=500;$('#budgetOut').textContent='∞';$('#onlyPhotos').classList.add('active');$('#onlyContacts').classList.remove('active');$('#onlyAvailable').classList.remove('active');$('#onlyFavorites').classList.remove('active');$('#hideDismissed').classList.add('active');$$('.segmented button').forEach((x,i)=>x.classList.toggle('active',i===0));buildAreaChips();buildBedChips();apply()};$('#resetFilters').onclick=reset;$('#emptyReset').onclick=reset;
  $('#loadMore').onclick=()=>{state.visibleCount+=36;renderCards()};
  $('#refreshBtn').onclick=()=>loadData(true);$('#shortlistBtn').onclick=()=>{state.onlyFavorites=true;$('#onlyFavorites').classList.add('active');apply();$('#inventory').scrollIntoView({behavior:'smooth'})};
+ $('#shareFavoritesBtn').onclick=copyFavorites;
  document.body.addEventListener('click',e=>{
   const fav=e.target.closest('[data-fav]');if(fav){const id=fav.dataset.fav;state.favorites.has(id)?state.favorites.delete(id):state.favorites.add(id);store.set('bvr:favorites',[...state.favorites]);renderCards();renderStatus();return}
   const cmp=e.target.closest('[data-compare]');if(cmp){const id=cmp.dataset.compare;if(state.compare.has(id))state.compare.delete(id);else{if(state.compare.size>=3){toast('В сравнении максимум 3 варианта');return}state.compare.add(id)}store.set('bvr:compare',[...state.compare]);renderCards();renderCompare();return}
