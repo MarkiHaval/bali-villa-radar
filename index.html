@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06080f">
+  <title>Bali Villa Radar — Bukit Command Center</title>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="svg-defs" aria-hidden="true">
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V7a2 2 0 0 1 2-2h6a5 5 0 0 1 5 5v1h3a2 2 0 0 1 2 2v5h-2v-2H5v2H3Zm2-4h14v-1h-4v-3a3 3 0 0 0-3-3H5v7Zm2-5h4v3H7V9Z"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24"><path d="M4 12h16a1 1 0 0 1 1 1 6 6 0 0 1-4.2 5.7l.5 1.3h-2.2l-.4-1H9.3l-.4 1H6.7l.5-1.3A6 6 0 0 1 3 13a1 1 0 0 1 1-1Zm1-2V5.5A2.5 2.5 0 0 1 7.5 3c.83 0 1.58.4 2.03 1.03l1.2-1.2 1.42 1.42-5 5-.14-.14H5Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Zm0-9.5A2.5 2.5 0 1 1 12 7a2.5 2.5 0 0 1 0 5.5Z"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2v8.6l3.6-3.6 2.7 2.7 4.1-4.1L19 14.2V7H5Zm3 3.2A1.7 1.7 0 1 1 8 6.8a1.7 1.7 0 0 1 0 3.4Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 2.9 6.4 6.9.7-5.2 4.7 1.5 6.8L12 17.1 5.9 20.6l1.5-6.8L2.2 9.1l6.9-.7L12 2Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path d="M8 8h12v14H8V8Zm-4 8V2h12v4h-2V4H6v10H4Z"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10.6 13.4a1 1 0 0 1 0-1.4l5-5a3 3 0 1 1 4.2 4.2l-2 2-1.4-1.4 2-2a1 1 0 0 0-1.4-1.4l-5 5a1 1 0 0 1-1.4 0Zm2.8-2.8a1 1 0 0 1 0 1.4l-5 5A3 3 0 0 1 4.2 12.8l2-2 1.4 1.4-2 2a1 1 0 0 0 1.4 1.4l5-5a1 1 0 0 1 1.4 0Z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.2-.4-4.5-1.3l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2 0-.1-.2-.2-.5-.3Z"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="m3.3 2 18 18-1.4 1.4-3.1-3.1A12.5 12.5 0 0 1 12 20C5 20 1 12 1 12a21.7 21.7 0 0 1 5-5.9L1.8 3.3 3.3 2ZM12 18a10 10 0 0 0 3.4-.6l-2.2-2.2a3.5 3.5 0 0 1-4.4-4.4L5 7A19.7 19.7 0 0 0 3.2 12S6.3 18 12 18Zm11-6s-1.5 3-3.8 5l-1.5-1.4a19 19 0 0 0 3-3.6S17.7 6 12 6c-1.3 0-2.5.2-3.6.6L6.9 5A12.2 12.2 0 0 1 12 4c7 0 11 8 11 8Z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 4.6 6 6 6-6L19.4 6l-6 6 6 6-1.4 1.4-6-6-6 6L4.6 18l6-6-6-6L6 4.6Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M13 5h6v6h-2V9.4l-7.3 7.3-1.4-1.4L15.6 8H13V5ZM5 5h5v2H7v10h10v-3h2v5H5V5Z"/></symbol>
+    <symbol id="i-radar" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10h-2a8 8 0 1 1-8-8V2Zm0 4a6 6 0 1 0 6 6h-2a4 4 0 1 1-4-4V6Zm1 1 6.3-3.3 1 1L17 11h-4V7Z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></symbol>
+  </svg>
+
+  <div class="noise" aria-hidden="true"></div>
+  <div class="aurora aurora-a" aria-hidden="true"></div>
+  <div class="aurora aurora-b" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Bali Villa Radar">
+      <span class="brand-mark"><svg><use href="#i-radar"/></svg></span>
+      <span class="brand-copy"><strong>Bali Villa Radar</strong><small>Bukit command center</small></span>
+    </a>
+    <nav class="quick-nav" aria-label="Быстрая навигация">
+      <a href="#inventory">Виллы</a>
+      <a href="#compareDock">Сравнение</a>
+      <a href="#sources">Источники</a>
+    </nav>
+    <div class="top-actions">
+      <div class="live-chip" id="liveChip"><span class="pulse"></span><span>обновление…</span></div>
+      <button class="icon-btn" id="refreshBtn" type="button" title="Перечитать данные"><svg><use href="#i-bolt"/></svg><span>Обновить</span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="scanline"></span> live inventory · Bukit / Uluwatu / Denpasar side</div>
+        <h1>Охотничий радар<br><span>для лучшей виллы на Бали.</span></h1>
+        <p class="hero-text">Автоматический срез реальных предложений: monthly-виллы для жизни, nightly-виллы на первые дни и отели с прямыми контактами. Фильтруй, скрывай мусор, сравнивай финалистов и пиши владельцу без лишних вкладок.</p>
+        <div class="hero-actions">
+          <a class="primary-cta magnetic" href="#inventory"><span>Смотреть лучшие варианты</span><svg><use href="#i-arrow"/></svg></a>
+          <button class="ghost-cta" id="shortlistBtn" type="button"><svg><use href="#i-star"/></svg><span>Избранное</span><b id="favCount">0</b></button>
+        </div>
+        <div class="update-strip">
+          <div><small>Последний обход</small><strong id="lastUpdated">—</strong></div>
+          <div><small>Следующий цикл</small><strong>каждый час</strong></div>
+          <div><small>Прямые контакты</small><strong id="contactCount">—</strong></div>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Метрики радара">
+        <div class="radar-visual"><div class="radar-ring r1"></div><div class="radar-ring r2"></div><div class="radar-ring r3"></div><div class="radar-sweep"></div><div class="radar-dot d1"></div><div class="radar-dot d2"></div><div class="radar-dot d3"></div></div>
+        <div class="metrics-grid">
+          <article class="metric hot"><small>активных объектов</small><strong id="mTotal">0</strong><span>виллы + отели</span></article>
+          <article class="metric"><small>monthly-виллы</small><strong id="mMonthly">0</strong><span>для долгой жизни</span></article>
+          <article class="metric"><small>отели / ночи</small><strong id="mNightly">0</strong><span>мягкая посадка</span></article>
+          <article class="metric"><small>реальных фото</small><strong id="mPhotos">0</strong><span>без голых ссылок</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="control-deck shell" id="inventory">
+      <div class="section-head">
+        <div><span class="kicker">mission control</span><h2>Фильтры охоты</h2></div>
+        <button class="reset-btn" id="resetFilters" type="button">Сбросить всё</button>
+      </div>
+      <div class="control-grid">
+        <label class="search-box"><span>Поиск</span><input id="searchInput" type="search" placeholder="villa, ocean view, pool, bingin…" autocomplete="off"></label>
+        <div class="segmented" role="tablist" aria-label="Тип жилья">
+          <button class="active" data-stay="all" type="button">Все</button>
+          <button data-stay="monthly" type="button">Жить месяц+</button>
+          <button data-stay="nightly" type="button">На ночи</button>
+          <button data-kind="hotel" type="button">Отели</button>
+        </div>
+        <label class="select-box"><span>Сортировка</span><select id="sortSelect"><option value="radar">Radar score</option><option value="priceAsc">Дешевле</option><option value="photos">Больше фото</option><option value="beds">Больше спален</option><option value="newest">Свежее</option></select></label>
+      </div>
+      <div class="filter-row">
+        <div class="filter-group"><span>Локация</span><div class="chip-row" id="areaChips"></div></div>
+        <div class="filter-group compact"><span>Спальни</span><div class="chip-row" id="bedChips"></div></div>
+        <div class="filter-group budget"><span>Бюджет, млн IDR/мес. экв.</span><div class="budget-line"><input id="budgetRange" type="range" min="10" max="500" step="5" value="500"><output id="budgetOut">∞</output></div></div>
+      </div>
+      <div class="toggles-row">
+        <button class="toggle active" id="onlyPhotos" type="button"><span></span>только с фото</button>
+        <button class="toggle" id="onlyContacts" type="button"><span></span>только с прямым контактом</button>
+        <button class="toggle" id="onlyAvailable" type="button"><span></span>доступно сейчас</button>
+        <button class="toggle" id="onlyFavorites" type="button"><span></span>избранное</button>
+        <button class="toggle active" id="hideDismissed" type="button"><span></span>скрывать отмеченный мусор</button>
+      </div>
+    </section>
+
+    <section class="results-shell shell">
+      <div class="results-head">
+        <div><span class="kicker">live results</span><h2><span id="resultCount">0</span> целей на радаре</h2></div>
+        <p id="resultHint">Сначала показываем самые сильные совпадения по цене, фото, контактам и локации.</p>
+      </div>
+      <div class="cards-grid" id="cardsGrid" aria-live="polite"></div>
+      <div class="load-more-wrap"><button class="ghost-cta load-more hidden" id="loadMore" type="button">Показать ещё</button></div>
+      <div class="empty-state hidden" id="emptyState">
+        <div class="empty-orbit"></div>
+        <h3>Радар пуст</h3>
+        <p>Фильтры слишком жёсткие. Ослабь бюджет, локации или поисковый запрос.</p>
+        <button class="primary-cta" id="emptyReset" type="button"><span>Сбросить фильтры</span></button>
+      </div>
+    </section>
+
+    <section class="compare-dock shell" id="compareDock">
+      <div class="section-head slim">
+        <div><span class="kicker">shortlist battle</span><h2>Сравнение финалистов</h2></div>
+        <span class="dock-count" id="compareCount">0/3</span>
+      </div>
+      <div class="compare-grid" id="compareGrid"><div class="compare-placeholder">Нажми «VS» на карточке — здесь появится боевая таблица до трёх вариантов.</div></div>
+    </section>
+
+    <section class="sources shell" id="sources">
+      <div class="section-head slim"><div><span class="kicker">collection mesh</span><h2>Источники и здоровье обхода</h2></div></div>
+      <div class="source-grid" id="sourceGrid"></div>
+    </section>
+  </main>
+
+  <aside class="detail-drawer" id="detailDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <article class="drawer-panel">
+      <button class="drawer-close" type="button" data-close-drawer><svg><use href="#i-x"/></svg></button>
+      <div class="drawer-content" id="drawerContent"></div>
+    </article>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js?v=pages-proxy-3"></script>
+</body>
+</html>
