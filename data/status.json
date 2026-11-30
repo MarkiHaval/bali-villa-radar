@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-30T21:05:45.699Z",
-  "startedAt": "2026-11-30T21:04:58.553Z",
-  "durationMs": 47146,
+  "generatedAt": "2026-11-30T22:06:37.831Z",
+  "startedAt": "2026-11-30T22:05:50.294Z",
+  "durationMs": 47537,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1397,
+    "total": 1398,
     "villas": 813,
     "hotels": 45,
-    "guesthouses": 539,
+    "guesthouses": 540,
     "monthly": 673,
     "nightly": 82,
-    "images": 12525,
+    "images": 12526,
     "areas": 40
   },
   "areas": [
@@ -171,7 +171,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 539,
+      "count": 540,
       "errors": [],
       "ok": true
     }
@@ -266,6 +266,6 @@
       "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
     }
   ],
-  "storedCount": 1249,
-  "runId": 16
+  "storedCount": 1250,
+  "runId": 17
 }
