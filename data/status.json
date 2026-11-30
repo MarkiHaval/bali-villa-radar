@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-30T18:09:44.714Z",
-  "startedAt": "2026-11-30T18:08:53.783Z",
-  "durationMs": 50931,
+  "generatedAt": "2026-11-30T19:04:01.838Z",
+  "startedAt": "2026-11-30T19:03:11.172Z",
+  "durationMs": 50666,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1397,
+    "total": 1398,
     "villas": 813,
     "hotels": 45,
-    "guesthouses": 539,
+    "guesthouses": 540,
     "monthly": 673,
     "nightly": 82,
-    "images": 12525,
+    "images": 12526,
     "areas": 40
   },
   "areas": [
@@ -44,12 +44,12 @@
     "Padang Padang",
     "Padang-padang",
     "Pecatu",
-    "Penestanan",
     "Sanur",
     "Sanur Beach",
     "Seminyak",
     "Sidemen",
     "Sunset Road",
+    "Tropical Escape with Pool & Spa - Sayan",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -171,7 +171,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 539,
+      "count": 540,
       "errors": [],
       "ok": true
     }
@@ -182,7 +182,7 @@
     "candidates": 457,
     "cacheHits": 457,
     "refreshCandidates": 0,
-    "refreshLimit": 12,
+    "refreshLimit": 80,
     "browserRendered": 0,
     "baliCoconutLiving": {
       "enriched": 224,
@@ -266,6 +266,6 @@
       "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
     }
   ],
-  "storedCount": 1249,
-  "runId": 13
+  "storedCount": 1250,
+  "runId": 14
 }
