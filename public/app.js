@@ -58,9 +58,14 @@ function emailLink(item){
  const email=item.contact?.email;if(!email)return null;
  return`mailto:${email}?subject=${encodeURIComponent(`Availability request: ${item.title}`)}&body=${encodeURIComponent(`Hello, I found ${item.title} on Bali Villa Radar. Is it available?`)}`;
 }
+async function loadEmbeddedData(){
+ if(window.BVR_DATA)return;
+ await new Promise(resolve=>{const script=document.createElement('script');script.src='data/listings.js';script.onload=resolve;script.onerror=resolve;document.head.appendChild(script)});
+}
 async function loadData(manual=false){
  let payload=null,status=null;
- try{const stamp=Date.now();const [a,b]=await Promise.all([fetch(`/data/listings.json?v=${stamp}`).then(r=>r.ok?r.json():null),fetch(`/data/status.json?v=${stamp}`).then(r=>r.ok?r.json():null)]);payload=a;status=b}catch{}
+ try{const stamp=Date.now();const [a,b]=await Promise.all([fetch(`data/listings.json?v=${stamp}`).then(r=>r.ok?r.json():null),fetch(`data/status.json?v=${stamp}`).then(r=>r.ok?r.json():null)]);payload=a;status=b}catch{}
+ if(!payload)await loadEmbeddedData();
  if(!payload&&window.BVR_DATA)payload=window.BVR_DATA;if(!status&&window.BVR_STATUS)status=window.BVR_STATUS;
  state.listings=(payload?.listings||[]).filter(x=>x.status!=='inactive');state.status=status||payload?.status||null;
  if(!state.listings.length&&manual)toast('Данных пока нет: первый обход ещё идёт');
