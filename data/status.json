@@ -1,29 +1,39 @@
 {
-  "generatedAt": "2026-11-30T18:03:01.619Z",
-  "startedAt": "2026-11-30T18:02:00.783Z",
-  "durationMs": 60836,
+  "generatedAt": "2026-11-30T18:09:44.714Z",
+  "startedAt": "2026-11-30T18:08:53.783Z",
+  "durationMs": 50931,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1337,
-    "villas": 814,
+    "total": 1397,
+    "villas": 813,
     "hotels": 45,
-    "guesthouses": 478,
-    "monthly": 674,
+    "guesthouses": 539,
+    "monthly": 673,
     "nightly": 82,
-    "images": 12464,
-    "areas": 27
+    "images": 12525,
+    "areas": 40
   },
   "areas": [
     "Amed",
     "Balangan",
+    "Batubelig",
+    "Benoa",
     "Bingin",
+    "Bukit",
     "Canggu",
     "Denpasar",
-    "East Uluwatu",
+    "Dewi Sri",
+    "Dreamland",
+    "Dyanapura",
+    "Echo Beach",
+    "Hotel in By Pass Ngurah Rai",
+    "Imam Bonjol",
     "Jimbaran",
+    "Kartika Plaza",
     "Kintamani",
     "Kuta",
     "Legian",
+    "Legian City Center",
     "Lovina",
     "Melasti",
     "Munduk",
@@ -34,13 +44,16 @@
     "Padang Padang",
     "Padang-padang",
     "Pecatu",
+    "Penestanan",
     "Sanur",
+    "Sanur Beach",
     "Seminyak",
     "Sidemen",
+    "Sunset Road",
     "Ubud",
     "Uluwatu",
-    "Ungasan",
-    "West Uluwatu"
+    "Umalas",
+    "Ungasan"
   ],
   "sources": [
     {
@@ -158,7 +171,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 478,
+      "count": 539,
       "errors": [],
       "ok": true
     }
@@ -169,7 +182,7 @@
     "candidates": 457,
     "cacheHits": 457,
     "refreshCandidates": 0,
-    "refreshLimit": 80,
+    "refreshLimit": 12,
     "browserRendered": 0,
     "baliCoconutLiving": {
       "enriched": 224,
@@ -253,6 +266,6 @@
       "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
     }
   ],
-  "storedCount": 1188,
-  "runId": 12
+  "storedCount": 1249,
+  "runId": 13
 }
