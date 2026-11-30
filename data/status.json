@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T15:59:10.301Z",
-  "startedAt": "2026-11-30T15:58:32.763Z",
-  "durationMs": 37538,
+  "generatedAt": "2026-11-30T17:01:56.268Z",
+  "startedAt": "2026-11-30T16:55:21.069Z",
+  "durationMs": 395199,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 878,
@@ -39,9 +39,24 @@
     },
     {
       "source": "bali-coconut-living",
-      "count": 243,
-      "errors": [],
-      "ok": true
+      "count": 224,
+      "errors": [
+        {
+          "source": "bali-coconut-living",
+          "area": "Uluwatu",
+          "ref": "monthly",
+          "page": 1,
+          "message": "This operation was aborted"
+        },
+        {
+          "source": "bali-coconut-living",
+          "area": "Jimbaran",
+          "ref": "yearly",
+          "page": 4,
+          "message": "This operation was aborted"
+        }
+      ],
+      "ok": false
     },
     {
       "source": "bali-villa-hub",
@@ -83,16 +98,31 @@
     "refreshLimit": 80,
     "browserRendered": 0,
     "baliCoconutLiving": {
-      "enriched": 243,
+      "enriched": 467,
       "errors": [],
-      "candidates": 243,
-      "cacheHits": 235,
-      "refreshCandidates": 8,
+      "candidates": 467,
+      "cacheHits": 446,
+      "refreshCandidates": 21,
       "refreshLimit": 120,
-      "refreshed": 8
+      "refreshed": 21
     }
   },
-  "errors": [],
-  "storedCount": 953,
-  "runId": 8
+  "errors": [
+    {
+      "source": "bali-coconut-living",
+      "area": "Uluwatu",
+      "ref": "monthly",
+      "page": 1,
+      "message": "This operation was aborted"
+    },
+    {
+      "source": "bali-coconut-living",
+      "area": "Jimbaran",
+      "ref": "yearly",
+      "page": 4,
+      "message": "This operation was aborted"
+    }
+  ],
+  "storedCount": 934,
+  "runId": 10
 }
