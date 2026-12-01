@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-01T03:20:29.598Z",
-  "startedAt": "2026-12-01T03:10:09.675Z",
-  "durationMs": 619923,
+  "generatedAt": "2026-12-01T04:21:07.797Z",
+  "startedAt": "2026-12-01T04:20:33.873Z",
+  "durationMs": 33924,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1397,
+    "total": 1399,
     "villas": 813,
     "hotels": 45,
-    "guesthouses": 539,
+    "guesthouses": 541,
     "monthly": 673,
     "nightly": 82,
-    "images": 12525,
+    "images": 12527,
     "areas": 40
   },
   "areas": [
@@ -71,70 +71,70 @@
           "area": "Uluwatu",
           "ref": "monthly",
           "page": 1,
-          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+          "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Uluwatu",
           "ref": "yearly",
           "page": 1,
-          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+          "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Jimbaran",
           "ref": "monthly",
           "page": 1,
-          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+          "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Jimbaran",
           "ref": "yearly",
           "page": 1,
-          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+          "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Nusa Dua",
           "ref": "monthly",
           "page": 1,
-          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+          "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Nusa Dua",
           "ref": "yearly",
           "page": 1,
-          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+          "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Denpasar",
           "ref": "monthly",
           "page": 1,
-          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+          "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Denpasar",
           "ref": "yearly",
           "page": 1,
-          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+          "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Sanur",
           "ref": "monthly",
           "page": 1,
-          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+          "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Sanur",
           "ref": "yearly",
           "page": 1,
-          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+          "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
         }
       ],
       "ok": false
@@ -171,7 +171,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 539,
+      "count": 541,
       "errors": [],
       "ok": true
     }
@@ -200,72 +200,72 @@
       "area": "Uluwatu",
       "ref": "monthly",
       "page": 1,
-      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+      "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Uluwatu",
       "ref": "yearly",
       "page": 1,
-      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+      "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Jimbaran",
       "ref": "monthly",
       "page": 1,
-      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+      "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Jimbaran",
       "ref": "yearly",
       "page": 1,
-      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+      "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Nusa Dua",
       "ref": "monthly",
       "page": 1,
-      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+      "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Nusa Dua",
       "ref": "yearly",
       "page": 1,
-      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+      "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Denpasar",
       "ref": "monthly",
       "page": 1,
-      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+      "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Denpasar",
       "ref": "yearly",
       "page": 1,
-      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+      "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Sanur",
       "ref": "monthly",
       "page": 1,
-      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+      "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Sanur",
       "ref": "yearly",
       "page": 1,
-      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
+      "message": "404 Not Found for https://balicoconutliving.com/property/search/?page=1"
     }
   ],
-  "storedCount": 1249,
-  "runId": 22
+  "storedCount": 1251,
+  "runId": 23
 }
