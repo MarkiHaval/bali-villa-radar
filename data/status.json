@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-01T19:29:20.461Z",
-  "startedAt": "2026-12-01T19:28:59.436Z",
-  "durationMs": 21025,
+  "generatedAt": "2026-12-01T20:29:49.363Z",
+  "startedAt": "2026-12-01T20:29:24.978Z",
+  "durationMs": 24386,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1423,
+    "total": 1422,
     "villas": 837,
     "hotels": 45,
-    "guesthouses": 541,
+    "guesthouses": 540,
     "monthly": 689,
     "nightly": 82,
-    "images": 12796,
+    "images": 12795,
     "areas": 40
   },
   "areas": [
@@ -100,7 +100,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 541,
+      "count": 540,
       "errors": [],
       "ok": true
     }
@@ -124,6 +124,6 @@
     }
   },
   "errors": [],
-  "storedCount": 1500,
-  "runId": 38
+  "storedCount": 1499,
+  "runId": 39
 }
