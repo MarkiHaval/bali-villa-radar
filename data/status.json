@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T21:30:17.381Z",
-  "startedAt": "2026-12-01T21:29:55.081Z",
-  "durationMs": 22300,
+  "generatedAt": "2026-12-01T22:30:42.732Z",
+  "startedAt": "2026-12-01T22:30:22.321Z",
+  "durationMs": 20411,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1421,
@@ -44,12 +44,12 @@
     "Padang Padang",
     "Padang-padang",
     "Pecatu",
-    "Penestanan",
     "Sanur",
     "Sanur Beach",
     "Seminyak",
     "Sidemen",
     "Sunset Road",
+    "Tropical Escape with Pool & Spa - Sayan",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -125,5 +125,5 @@
   },
   "errors": [],
   "storedCount": 1498,
-  "runId": 40
+  "runId": 41
 }
