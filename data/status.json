@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-01T02:10:05.602Z",
-  "startedAt": "2026-12-01T02:09:19.076Z",
-  "durationMs": 46526,
+  "generatedAt": "2026-12-01T03:20:29.598Z",
+  "startedAt": "2026-12-01T03:10:09.675Z",
+  "durationMs": 619923,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1400,
+    "total": 1397,
     "villas": 813,
     "hotels": 45,
-    "guesthouses": 542,
+    "guesthouses": 539,
     "monthly": 673,
     "nightly": 82,
-    "images": 12528,
+    "images": 12525,
     "areas": 40
   },
   "areas": [
@@ -71,70 +71,70 @@
           "area": "Uluwatu",
           "ref": "monthly",
           "page": 1,
-          "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Uluwatu",
           "ref": "yearly",
           "page": 1,
-          "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Jimbaran",
           "ref": "monthly",
           "page": 1,
-          "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Jimbaran",
           "ref": "yearly",
           "page": 1,
-          "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Nusa Dua",
           "ref": "monthly",
           "page": 1,
-          "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Nusa Dua",
           "ref": "yearly",
           "page": 1,
-          "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Denpasar",
           "ref": "monthly",
           "page": 1,
-          "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Denpasar",
           "ref": "yearly",
           "page": 1,
-          "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Sanur",
           "ref": "monthly",
           "page": 1,
-          "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
         },
         {
           "source": "bali-coconut-living",
           "area": "Sanur",
           "ref": "yearly",
           "page": 1,
-          "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+          "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
         }
       ],
       "ok": false
@@ -171,7 +171,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 542,
+      "count": 539,
       "errors": [],
       "ok": true
     }
@@ -200,72 +200,72 @@
       "area": "Uluwatu",
       "ref": "monthly",
       "page": 1,
-      "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Uluwatu",
       "ref": "yearly",
       "page": 1,
-      "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Jimbaran",
       "ref": "monthly",
       "page": 1,
-      "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Jimbaran",
       "ref": "yearly",
       "page": 1,
-      "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Nusa Dua",
       "ref": "monthly",
       "page": 1,
-      "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Nusa Dua",
       "ref": "yearly",
       "page": 1,
-      "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Denpasar",
       "ref": "monthly",
       "page": 1,
-      "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Denpasar",
       "ref": "yearly",
       "page": 1,
-      "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Sanur",
       "ref": "monthly",
       "page": 1,
-      "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
     },
     {
       "source": "bali-coconut-living",
       "area": "Sanur",
       "ref": "yearly",
       "page": 1,
-      "message": "503 Service Unavailable for https://balicoconutliving.com/property/search/?page=1"
+      "message": "522 <none> for https://balicoconutliving.com/property/search/?page=1"
     }
   ],
-  "storedCount": 1252,
-  "runId": 21
+  "storedCount": 1249,
+  "runId": 22
 }
