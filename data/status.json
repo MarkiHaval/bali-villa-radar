@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-01T06:22:09.977Z",
-  "startedAt": "2026-12-01T06:21:48.261Z",
-  "durationMs": 21716,
+  "generatedAt": "2026-12-01T07:22:34.931Z",
+  "startedAt": "2026-12-01T07:22:14.339Z",
+  "durationMs": 20592,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1415,
-    "villas": 831,
+    "total": 1418,
+    "villas": 832,
     "hotels": 45,
-    "guesthouses": 539,
-    "monthly": 683,
+    "guesthouses": 541,
+    "monthly": 684,
     "nightly": 82,
-    "images": 12718,
+    "images": 12745,
     "areas": 40
   },
   "areas": [
@@ -58,7 +58,7 @@
   "sources": [
     {
       "source": "bali-home-immo",
-      "count": 162,
+      "count": 163,
       "errors": [],
       "ok": true
     },
@@ -100,7 +100,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 539,
+      "count": 541,
       "errors": [],
       "ok": true
     }
@@ -124,6 +124,6 @@
     }
   },
   "errors": [],
-  "storedCount": 1493,
-  "runId": 25
+  "storedCount": 1496,
+  "runId": 26
 }
