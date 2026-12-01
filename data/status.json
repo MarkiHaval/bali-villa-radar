@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-01T10:24:43.889Z",
-  "startedAt": "2026-12-01T10:24:06.343Z",
-  "durationMs": 37546,
+  "generatedAt": "2026-12-01T11:25:15.806Z",
+  "startedAt": "2026-12-01T11:24:49.333Z",
+  "durationMs": 26473,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1422,
+    "total": 1421,
     "villas": 837,
     "hotels": 45,
-    "guesthouses": 540,
+    "guesthouses": 539,
     "monthly": 689,
     "nightly": 82,
-    "images": 12795,
+    "images": 12791,
     "areas": 40
   },
   "areas": [
@@ -100,7 +100,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 540,
+      "count": 539,
       "errors": [],
       "ok": true
     }
@@ -109,10 +109,10 @@
     "enriched": 461,
     "errors": [],
     "candidates": 461,
-    "cacheHits": 458,
-    "refreshCandidates": 3,
+    "cacheHits": 461,
+    "refreshCandidates": 0,
     "refreshLimit": 80,
-    "browserRendered": 3,
+    "browserRendered": 0,
     "baliCoconutLiving": {
       "enriched": 243,
       "errors": [],
@@ -124,6 +124,6 @@
     }
   },
   "errors": [],
-  "storedCount": 1499,
-  "runId": 29
+  "storedCount": 1498,
+  "runId": 30
 }
