@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-02T09:35:23.477Z",
-  "startedAt": "2026-12-02T09:35:01.012Z",
-  "durationMs": 22465,
+  "generatedAt": "2026-12-02T10:35:54.370Z",
+  "startedAt": "2026-12-02T10:35:28.961Z",
+  "durationMs": 25409,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1423,
+    "total": 1428,
     "villas": 837,
     "hotels": 45,
-    "guesthouses": 541,
+    "guesthouses": 546,
     "monthly": 689,
     "nightly": 82,
-    "images": 12796,
-    "areas": 40
+    "images": 12802,
+    "areas": 41
   },
   "areas": [
     "Amed",
@@ -50,6 +50,7 @@
     "Seminyak",
     "Sidemen",
     "Sunset Road",
+    "Tropical Escape with Pool & Spa - Sayan",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -100,9 +101,15 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 541,
-      "errors": [],
-      "ok": true
+      "count": 507,
+      "errors": [
+        {
+          "source": "booking-guesthouses",
+          "area": "Uluwatu",
+          "message": "parsed zero listings"
+        }
+      ],
+      "ok": false
     }
   ],
   "enrichment": {
@@ -123,7 +130,13 @@
       "refreshed": 0
     }
   },
-  "errors": [],
-  "storedCount": 1499,
-  "runId": 52
+  "errors": [
+    {
+      "source": "booking-guesthouses",
+      "area": "Uluwatu",
+      "message": "parsed zero listings"
+    }
+  ],
+  "storedCount": 1465,
+  "runId": 53
 }
