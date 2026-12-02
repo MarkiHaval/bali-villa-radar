@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T04:33:18.070Z",
-  "startedAt": "2026-12-02T04:32:57.751Z",
-  "durationMs": 20319,
+  "generatedAt": "2026-12-02T05:33:43.097Z",
+  "startedAt": "2026-12-02T05:33:23.251Z",
+  "durationMs": 19846,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1424,
@@ -58,7 +58,7 @@
   "sources": [
     {
       "source": "bali-home-immo",
-      "count": 163,
+      "count": 162,
       "errors": [],
       "ok": true
     },
@@ -124,6 +124,6 @@
     }
   },
   "errors": [],
-  "storedCount": 1501,
-  "runId": 47
+  "storedCount": 1500,
+  "runId": 48
 }
