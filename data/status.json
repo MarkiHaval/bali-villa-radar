@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-02T10:35:54.370Z",
-  "startedAt": "2026-12-02T10:35:28.961Z",
-  "durationMs": 25409,
+  "generatedAt": "2026-12-02T11:36:20.404Z",
+  "startedAt": "2026-12-02T11:35:59.575Z",
+  "durationMs": 20829,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1428,
+    "total": 1423,
     "villas": 837,
     "hotels": 45,
-    "guesthouses": 546,
+    "guesthouses": 541,
     "monthly": 689,
     "nightly": 82,
-    "images": 12802,
-    "areas": 41
+    "images": 12796,
+    "areas": 40
   },
   "areas": [
     "Amed",
@@ -44,7 +44,6 @@
     "Padang Padang",
     "Padang-padang",
     "Pecatu",
-    "Penestanan",
     "Sanur",
     "Sanur Beach",
     "Seminyak",
@@ -101,15 +100,9 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 507,
-      "errors": [
-        {
-          "source": "booking-guesthouses",
-          "area": "Uluwatu",
-          "message": "parsed zero listings"
-        }
-      ],
-      "ok": false
+      "count": 541,
+      "errors": [],
+      "ok": true
     }
   ],
   "enrichment": {
@@ -130,13 +123,7 @@
       "refreshed": 0
     }
   },
-  "errors": [
-    {
-      "source": "booking-guesthouses",
-      "area": "Uluwatu",
-      "message": "parsed zero listings"
-    }
-  ],
-  "storedCount": 1465,
-  "runId": 53
+  "errors": [],
+  "storedCount": 1499,
+  "runId": 54
 }
