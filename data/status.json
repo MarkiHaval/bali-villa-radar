@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-02T15:39:14.851Z",
-  "startedAt": "2026-12-02T15:38:31.293Z",
-  "durationMs": 43558,
+  "generatedAt": "2026-12-02T16:40:23.856Z",
+  "startedAt": "2026-12-02T16:39:29.107Z",
+  "durationMs": 54749,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1423,
+    "total": 1422,
     "villas": 837,
     "hotels": 45,
-    "guesthouses": 541,
+    "guesthouses": 540,
     "monthly": 689,
     "nightly": 82,
-    "images": 12796,
+    "images": 12795,
     "areas": 40
   },
   "areas": [
@@ -44,12 +44,12 @@
     "Padang Padang",
     "Padang-padang",
     "Pecatu",
-    "Penestanan",
     "Sanur",
     "Sanur Beach",
     "Seminyak",
     "Sidemen",
     "Sunset Road",
+    "Tropical Escape with Pool & Spa - Sayan",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -100,7 +100,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 541,
+      "count": 540,
       "errors": [],
       "ok": true
     }
@@ -118,12 +118,12 @@
       "errors": [],
       "candidates": 243,
       "cacheHits": 243,
-      "refreshCandidates": 0,
+      "refreshCandidates": 243,
       "refreshLimit": 120,
-      "refreshed": 0
+      "refreshed": 120
     }
   },
   "errors": [],
-  "storedCount": 1499,
-  "runId": 58
+  "storedCount": 1498,
+  "runId": 59
 }
