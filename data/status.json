@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-02T18:42:39.177Z",
-  "startedAt": "2026-12-02T18:41:48.242Z",
-  "durationMs": 50935,
+  "generatedAt": "2026-12-02T19:43:08.349Z",
+  "startedAt": "2026-12-02T19:42:47.827Z",
+  "durationMs": 20522,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1420,
-    "villas": 835,
+    "total": 1422,
+    "villas": 837,
     "hotels": 45,
     "guesthouses": 540,
-    "monthly": 687,
+    "monthly": 689,
     "nightly": 82,
-    "images": 12764,
+    "images": 12795,
     "areas": 40
   },
   "areas": [
@@ -70,7 +70,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 459,
+      "count": 461,
       "errors": [],
       "ok": true
     },
@@ -106,10 +106,10 @@
     }
   ],
   "enrichment": {
-    "enriched": 459,
+    "enriched": 461,
     "errors": [],
-    "candidates": 459,
-    "cacheHits": 459,
+    "candidates": 461,
+    "cacheHits": 461,
     "refreshCandidates": 0,
     "refreshLimit": 80,
     "browserRendered": 0,
@@ -118,12 +118,12 @@
       "errors": [],
       "candidates": 243,
       "cacheHits": 243,
-      "refreshCandidates": 3,
+      "refreshCandidates": 0,
       "refreshLimit": 120,
-      "refreshed": 3
+      "refreshed": 0
     }
   },
   "errors": [],
-  "storedCount": 1496,
-  "runId": 61
+  "storedCount": 1498,
+  "runId": 62
 }
