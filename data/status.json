@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-02T22:44:26.537Z",
-  "startedAt": "2026-12-02T22:44:06.475Z",
-  "durationMs": 20062,
+  "generatedAt": "2026-12-03T01:04:07.345Z",
+  "startedAt": "2026-12-03T01:03:42.340Z",
+  "durationMs": 25005,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1423,
+    "total": 1419,
     "villas": 837,
     "hotels": 45,
-    "guesthouses": 541,
-    "monthly": 689,
+    "guesthouses": 537,
+    "monthly": 684,
     "nightly": 82,
-    "images": 12796,
+    "images": 12792,
     "areas": 40
   },
   "areas": [
@@ -27,11 +27,11 @@
     "Dyanapura",
     "Echo Beach",
     "Hotel in By Pass Ngurah Rai",
-    "Imam Bonjol",
     "Jimbaran",
     "Kartika Plaza",
     "Kintamani",
     "Kuta",
+    "Laksmana",
     "Legian",
     "Legian City Center",
     "Lovina",
@@ -76,9 +76,14 @@
     },
     {
       "source": "villa-finder",
-      "count": 18,
-      "errors": [],
-      "ok": true
+      "count": 0,
+      "errors": [
+        {
+          "source": "villa-finder",
+          "message": "451 Unavailable For Legal Reasons for https://r.jina.ai/https://www.villa-bali.com/en/search/bukit-peninsula"
+        }
+      ],
+      "ok": false
     },
     {
       "source": "bali-hotels-association",
@@ -100,7 +105,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 541,
+      "count": 537,
       "errors": [],
       "ok": true
     }
@@ -123,7 +128,12 @@
       "refreshed": 0
     }
   },
-  "errors": [],
-  "storedCount": 1499,
-  "runId": 65
+  "errors": [
+    {
+      "source": "villa-finder",
+      "message": "451 Unavailable For Legal Reasons for https://r.jina.ai/https://www.villa-bali.com/en/search/bukit-peninsula"
+    }
+  ],
+  "storedCount": 1477,
+  "runId": 67
 }
