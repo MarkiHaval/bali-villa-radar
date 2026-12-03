@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T14:09:53.129Z",
-  "startedAt": "2026-12-03T14:09:30.329Z",
-  "durationMs": 22800,
+  "generatedAt": "2026-12-03T15:10:20.602Z",
+  "startedAt": "2026-12-03T15:09:59.922Z",
+  "durationMs": 20680,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1419,
@@ -125,5 +125,5 @@
   },
   "errors": [],
   "storedCount": 1496,
-  "runId": 80
+  "runId": 81
 }
