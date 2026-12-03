@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-03T06:06:07.966Z",
-  "startedAt": "2026-12-03T06:05:48.199Z",
-  "durationMs": 19767,
+  "generatedAt": "2026-12-03T07:06:47.208Z",
+  "startedAt": "2026-12-03T07:06:12.608Z",
+  "durationMs": 34600,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1418,
+    "total": 1419,
     "villas": 836,
     "hotels": 45,
-    "guesthouses": 537,
+    "guesthouses": 538,
     "monthly": 681,
     "nightly": 82,
-    "images": 12786,
+    "images": 12787,
     "areas": 40
   },
   "areas": [
@@ -44,12 +44,12 @@
     "Padang Padang",
     "Padang-padang",
     "Pecatu",
+    "Penestanan",
     "Sanur",
     "Sanur Beach",
     "Seminyak",
     "Sidemen",
     "Sunset Road",
-    "Tropical Escape with Pool & Spa - Sayan",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -105,7 +105,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 537,
+      "count": 538,
       "errors": [],
       "ok": true
     }
@@ -134,6 +134,6 @@
       "message": "451 Unavailable For Legal Reasons for https://r.jina.ai/https://www.villa-bali.com/en/search/bukit-peninsula"
     }
   ],
-  "storedCount": 1477,
-  "runId": 72
+  "storedCount": 1478,
+  "runId": 73
 }
