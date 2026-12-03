@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-03T15:10:20.602Z",
-  "startedAt": "2026-12-03T15:09:59.922Z",
-  "durationMs": 20680,
+  "generatedAt": "2026-12-03T16:11:39.673Z",
+  "startedAt": "2026-12-03T16:10:25.446Z",
+  "durationMs": 74227,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1419,
-    "villas": 836,
+    "total": 1420,
+    "villas": 837,
     "hotels": 45,
     "guesthouses": 538,
-    "monthly": 688,
+    "monthly": 689,
     "nightly": 82,
-    "images": 12787,
+    "images": 12814,
     "areas": 40
   },
   "areas": [
@@ -70,7 +70,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 461,
+      "count": 462,
       "errors": [],
       "ok": true
     },
@@ -106,13 +106,13 @@
     }
   ],
   "enrichment": {
-    "enriched": 461,
+    "enriched": 462,
     "errors": [],
-    "candidates": 461,
-    "cacheHits": 461,
-    "refreshCandidates": 0,
+    "candidates": 462,
+    "cacheHits": 409,
+    "refreshCandidates": 53,
     "refreshLimit": 80,
-    "browserRendered": 0,
+    "browserRendered": 53,
     "baliCoconutLiving": {
       "enriched": 243,
       "errors": [],
@@ -124,6 +124,6 @@
     }
   },
   "errors": [],
-  "storedCount": 1496,
-  "runId": 81
+  "storedCount": 1497,
+  "runId": 82
 }
