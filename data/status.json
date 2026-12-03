@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-03T02:04:32.202Z",
-  "startedAt": "2026-12-03T02:04:12.649Z",
-  "durationMs": 19553,
+  "generatedAt": "2026-12-03T03:04:56.818Z",
+  "startedAt": "2026-12-03T03:04:36.421Z",
+  "durationMs": 20397,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1419,
-    "villas": 837,
+    "total": 1420,
+    "villas": 836,
     "hotels": 45,
-    "guesthouses": 537,
-    "monthly": 681,
+    "guesthouses": 539,
+    "monthly": 678,
     "nightly": 82,
-    "images": 12792,
+    "images": 12788,
     "areas": 40
   },
   "areas": [
@@ -105,7 +105,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 537,
+      "count": 539,
       "errors": [],
       "ok": true
     }
@@ -134,6 +134,6 @@
       "message": "451 Unavailable For Legal Reasons for https://r.jina.ai/https://www.villa-bali.com/en/search/bukit-peninsula"
     }
   ],
-  "storedCount": 1477,
-  "runId": 68
+  "storedCount": 1479,
+  "runId": 69
 }
