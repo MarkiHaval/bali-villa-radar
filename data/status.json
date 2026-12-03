@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T01:04:07.345Z",
-  "startedAt": "2026-12-03T01:03:42.340Z",
-  "durationMs": 25005,
+  "generatedAt": "2026-12-03T02:04:32.202Z",
+  "startedAt": "2026-12-03T02:04:12.649Z",
+  "durationMs": 19553,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1419,
     "villas": 837,
     "hotels": 45,
     "guesthouses": 537,
-    "monthly": 684,
+    "monthly": 681,
     "nightly": 82,
     "images": 12792,
     "areas": 40
@@ -135,5 +135,5 @@
     }
   ],
   "storedCount": 1477,
-  "runId": 67
+  "runId": 68
 }
