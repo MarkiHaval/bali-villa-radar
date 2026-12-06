@@ -23,8 +23,15 @@
     'pecatu': [-8.8265, 115.1260, 0.0085],
     'ungasan': [-8.8240, 115.1585, 0.0090],
     'melasti': [-8.8395, 115.1605, 0.0045],
+    'pandawa': [-8.8385, 115.1825, 0.0055],
+    'kutuh': [-8.8295, 115.1825, 0.0065],
     'jimbaran': [-8.7910, 115.1710, 0.0095],
+    'puri gading': [-8.8035, 115.1665, 0.0045],
+    'taman griya': [-8.7955, 115.1820, 0.0045],
+    'kedonganan': [-8.7630, 115.1730, 0.0040],
     'nusa dua': [-8.7950, 115.2130, 0.0095],
+    'kampial': [-8.8130, 115.1975, 0.0055],
+    'sawangan': [-8.8235, 115.2135, 0.0055],
     'benoa': [-8.7645, 115.2190, 0.0032],
     'tanjung benoa': [-8.7615, 115.2200, 0.0032],
     'bukit': [-8.8140, 115.1490, 0.0110],
@@ -154,6 +161,10 @@
   function shortPinPrice(item) {
     const p = item.price || {};
     if (p.amount) {
+      if (p.period === 'year' && item.monthlyIdr) {
+        const eq = Math.round(item.monthlyIdr / 1_000_000);
+        return `~${eq} млн/г`;
+      }
       const cur = p.currency || 'IDR';
       if (cur === 'IDR') {
         if (p.amount >= 1_000_000) {

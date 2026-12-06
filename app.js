@@ -19,7 +19,7 @@ const relTime=iso=>{
  if(mins<1)return'только что';if(mins<60)return`${mins} мин назад`;return`${Math.round(mins/60)} ч назад`;
 };
 const placeholder=()=>`data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#13213f"/><stop offset="1" stop-color="#07101f"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#g)"/><circle cx="710" cy="130" r="160" fill="#4cffd6" opacity=".08"/><text x="44" y="555" fill="#64748b" font-family="Arial" font-size="30">Bali Villa Radar</text></svg>`)}`
-const imageProxyHosts=new Set(['d2m45uogmhoov.cloudfront.net','bali-home-immo.com','balicoconutliving.com','a0.muscache.com','www.balihotelsassociation.com','www.balifamilyvillas.com','cf-img.villa-finder.com','www.baliluxuryvillas.com','cf.bstatic.com']);
+const imageProxyHosts=new Set(['d2m45uogmhoov.cloudfront.net','bali-home-immo.com','balicoconutliving.com','a0.muscache.com','www.balihotelsassociation.com','www.balifamilyvillas.com','cf-img.villa-finder.com','www.baliluxuryvillas.com','cf.bstatic.com','picture.rumah123.com','www.balilongtermrentals.com']);
 const isLocalRadarHost=['127.0.0.1','localhost'].includes(location.hostname);
 const imageSrc=(src)=>{
  if(!src)return placeholder();
@@ -76,14 +76,38 @@ function icon(n){return`<svg aria-hidden="true"><use href="#i-${n}"/></svg>`}
 function normalizeArea(x){return(x?.subarea||x?.area||'Без района').replace(/\s+/g,' ').trim()}
 function areaGroup(item){
  const raw=normalizeArea(item).toLowerCase();
- if(raw.includes('bingin'))return'Bingin';if(raw.includes('ungasan')||raw.includes('melasti'))return'Ungasan';if(raw.includes('jimbaran'))return'Jimbaran';
- if(raw.includes('balangan'))return'Balangan';if(raw.includes('pecatu'))return'Pecatu';if(raw.includes('nusa dua'))return'Nusa Dua';
+ if(raw.includes('bingin'))return'Bingin';if(raw.includes('ungasan')||raw.includes('melasti')||raw.includes('pandawa')||raw.includes('kutuh'))return'Ungasan';if(raw.includes('jimbaran')||raw.includes('puri gading')||raw.includes('taman griya')||raw.includes('kedonganan'))return'Jimbaran';
+ if(raw.includes('balangan'))return'Balangan';if(raw.includes('pecatu'))return'Pecatu';if(raw.includes('nusa dua')||raw.includes('kampial')||raw.includes('sawangan')||raw.includes('benoa'))return'Nusa Dua';
  if(raw.includes('sanur'))return'Sanur';if(raw.includes('nusa penida'))return'Nusa Penida';if(raw.includes('nusa lembongan'))return'Nusa Lembongan';
  if(raw.includes('ubud'))return'Ubud';if(raw.includes('canggu'))return'Canggu';if(raw.includes('seminyak'))return'Seminyak';if(raw.includes('legian'))return'Legian';
  if(raw.includes('amed'))return'Amed';if(raw.includes('lovina'))return'Lovina';if(raw.includes('sidemen'))return'Sidemen';if(raw.includes('munduk'))return'Munduk';if(raw.includes('kintamani'))return'Kintamani';
  if(raw.includes('kuta'))return'Kuta';if(raw.includes('denpasar'))return'Denpasar';
- if(raw.includes('padang')||raw.includes('nyang')||raw.includes('uluwatu'))return'Uluwatu';
+ if(raw.includes('padang')||raw.includes('nyang')||raw.includes('dreamland')||raw.includes('uluwatu'))return'Uluwatu';
  return normalizeArea(item);
+}
+function parseAvailTs(raw){
+ const s=String(raw||'').trim();if(!s)return NaN;
+ const dmy=s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+ if(dmy)return Date.UTC(Number(dmy[3]),Number(dmy[2])-1,Number(dmy[1]));
+ const cleaned=s.replace(/^(?:available\s+)?from\s+/i,'').trim();
+ const ts=Date.parse(cleaned);
+ return Number.isFinite(ts)?ts:NaN;
+}
+function availabilityInfo(item){
+ const raw=String(item?.availableFrom||'').trim();
+ if(!raw)return{now:false,future:false,label:''};
+ const low=raw.toLowerCase();
+ if(low.includes('now')||low.includes('сейчас')||low.includes('immediate')||low.includes('ready'))return{now:true,future:false,label:'Свободна сейчас'};
+ const ts=parseAvailTs(raw);
+ if(Number.isFinite(ts)){
+  const nowTs=Date.now();
+  if(ts<=nowTs+3*86_400_000){
+   const futureDays=Math.ceil((ts-nowTs)/86_400_000);
+   return{now:true,future:false,label:futureDays<=0?'Свободна сейчас':`Через ${futureDays} дн.`};
+  }
+  return{now:false,future:true,label:`С ${raw}`};
+ }
+ return{now:false,future:false,label:raw};
 }
 function displayArea(item){return[normalizeArea(item),item.area&&item.area!==normalizeArea(item)?item.area:null].filter(Boolean)[0]||'Bukit'}
 function featureList(item){const rating=(item.badges||[]).filter(x=>String(x).startsWith('★'));const xs=(item.features||[]).filter(x=>!['pool','wifi'].includes(x)||true);const merged=[...rating,...xs];return merged.length?merged.slice(0,4):(item.badges||[]).slice(0,3)}
@@ -155,10 +179,10 @@ function apply(opts={}){
   if(!state.kind&&state.stay!=='all'&&item.stay!==state.stay)return false;
   if(state.areas.size&&![...state.areas].some(a=>areaGroup(item)===a))return false;
   if(!matchBed(item))return false;
-  if(state.budget<500&&item.monthlyIdr&&item.monthlyIdr>state.budget*1_000_000)return false;
+  if(state.budget<500){if(!item.monthlyIdr){if(item.kind!=='guesthouse')return false}else if(item.monthlyIdr>state.budget*1_000_000)return false}
   if(state.onlyPhotos&&!(item.images||[]).length)return false;
   if(state.onlyContacts&&!hasContact(item))return false;
-  if(state.onlyAvailable&&!String(item.availableFrom||'').toLowerCase().includes('now'))return false;
+  if(state.onlyAvailable&&!availabilityInfo(item).now)return false;
   if(state.onlyFavorites&&!state.favorites.has(item.id))return false;
   if(state.hideDismissed&&state.dismissed.has(item.id))return false;
   if(mapCtrl&&!mapCtrl.matchesMapFilters(item))return false;
@@ -190,7 +214,7 @@ function cardHtml(item,cardIdx=0){
   </div>
   <div class="card-body"><div class="price-line"><div class="price-main">${esc(priceLabel(item))}<small>${esc(monthlyLabel(item))}</small></div><div class="price-alt">${item.priceVariants?.length?`${item.priceVariants.length} цены у источников`:item.minimumStay?esc(item.minimumStay):item.priceNote?esc(item.priceNote.split(',')[0]):''}</div></div>
    <h3 class="villa-title" data-open="${esc(item.id)}">${esc(item.title)}</h3>
-   <div class="meta-line"><span>${icon('pin')}${esc(displayArea(item))}</span><span>${icon('bed')}${item.bedrooms?`${item.bedrooms} сп.`:'спальни —'}</span><span>${icon('bath')}${item.bathrooms?`${item.bathrooms} ванн.`:'ванны —'}</span></div>
+   <div class="meta-line"><span>${icon('pin')}${esc(displayArea(item))}</span><span>${icon('bed')}${item.bedrooms?`${item.bedrooms} сп.`:'спальни —'}</span><span>${icon('bath')}${item.bathrooms?`${item.bathrooms} ванн.`:'ванны —'}</span>${availabilityInfo(item).now?`<span class="avail-now-tag">● ${esc(availabilityInfo(item).label)}</span>`:''}</div>
    <div class="feature-row">${feats.map(f=>`<span class="feature">${esc(String(f).replaceAll('-',' '))}</span>`).join('')}</div>
    <div class="card-actions"><a class="action-btn primary" href="${esc(item.url)}" target="_blank" rel="noopener">${icon('link')}Открыть</a>
     ${wa?`<a class="round-btn" href="${esc(wa)}" target="_blank" rel="noopener" title="WhatsApp">${icon('wa')}</a>`:item.contact?.email?`<a class="round-btn" href="${esc(emailLink(item))}" title="Написать email">@</a>`:`<button class="round-btn" data-copy="${esc(item.url)}" title="Скопировать ссылку">${icon('copy')}</button>`}
@@ -423,6 +447,21 @@ function bind(){
  $('#budgetRange').addEventListener('input',e=>{state.budget=Number(e.target.value);$('#budgetOut').textContent=state.budget>=500?'∞':`${state.budget} млн`;apply()});
  const toggles=[['onlyPhotos','onlyPhotos'],['onlyContacts','onlyContacts'],['onlyAvailable','onlyAvailable'],['onlyFavorites','onlyFavorites'],['hideDismissed','hideDismissed']];toggles.forEach(([id,key])=>$('#'+id).onclick=e=>{state[key]=!state[key];e.currentTarget.classList.toggle('active',state[key]);apply({fitMap:key==='onlyFavorites'})});
  const reset=()=>{state.query='';state.areas.clear();state.beds.clear();state.budget=500;state.stay='all';state.kind=null;state.onlyContacts=false;state.onlyFavorites=false;state.onlyPhotos=true;state.onlyAvailable=false;state.hideDismissed=true;state.selectedMapId=null;if(state.sort==='distance'){state.sort='radar';$('#sortSelect').value='radar'}$('#searchInput').value='';$('#budgetRange').value=500;$('#budgetOut').textContent='∞';$('#onlyPhotos').classList.add('active');$('#onlyContacts').classList.remove('active');$('#onlyAvailable').classList.remove('active');$('#onlyFavorites').classList.remove('active');$('#hideDismissed').classList.add('active');$$('.segmented button').forEach((x,i)=>x.classList.toggle('active',i===0));mapCtrl?.resetMapFilters(true);buildAreaChips();buildBedChips();apply({fitMap:true})};$('#resetFilters').onclick=reset;$('#emptyReset').onclick=reset;
+ $('#presetBukit3br')?.addEventListener('click',()=>{
+  state.query='';state.stay='all';state.kind=null;
+  state.areas=new Set(['Uluwatu','Pecatu','Ungasan','Bingin','Balangan','Jimbaran','Nusa Dua']);
+  state.beds=new Set(['3']);
+  state.budget=40;
+  state.onlyPhotos=true;state.onlyContacts=false;state.onlyFavorites=false;state.onlyAvailable=true;state.hideDismissed=true;
+  $('#searchInput').value='';$('#budgetRange').value=40;$('#budgetOut').textContent='40 млн';
+  $('#onlyPhotos').classList.add('active');$('#onlyContacts').classList.remove('active');$('#onlyAvailable').classList.add('active');$('#onlyFavorites').classList.remove('active');$('#hideDismissed').classList.add('active');
+  $$('.segmented button').forEach((x,i)=>x.classList.toggle('active',i===0));
+  mapCtrl?.resetMapFilters(true);
+  buildAreaChips();buildBedChips();
+  apply();
+  mapCtrl?.jumpToZone('bukit');
+  toast('Пресет: Букит · 3 спальни · до 40 млн · свободно сейчас');
+ });
  $('#loadMore').onclick=()=>{state.visibleCount+=36;renderCards()};
  $('#refreshBtn').onclick=()=>loadData(true);$('#shortlistBtn').onclick=()=>{state.onlyFavorites=true;$('#onlyFavorites').classList.add('active');apply({fitMap:true});$('#inventory').scrollIntoView({behavior:'smooth'})};
  $('#shareFavoritesBtn').onclick=copyFavorites;

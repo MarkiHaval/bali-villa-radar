@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-06T04:01:22.378Z",
-  "startedAt": "2026-12-06T04:00:23.831Z",
-  "durationMs": 58547,
+  "generatedAt": "2026-12-06T04:28:30.338Z",
+  "startedAt": "2026-12-06T04:27:41.061Z",
+  "durationMs": 49277,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1419,
-    "villas": 842,
+    "total": 1846,
+    "villas": 1269,
     "hotels": 45,
     "guesthouses": 532,
-    "monthly": 694,
-    "nightly": 82,
-    "images": 12863,
-    "areas": 40
+    "monthly": 850,
+    "nightly": 83,
+    "images": 17251,
+    "areas": 47
   },
   "areas": [
     "Amed",
@@ -28,9 +28,12 @@
     "Echo Beach",
     "Hotel in By Pass Ngurah Rai",
     "Jimbaran",
+    "Kampial",
     "Kartika Plaza",
+    "Kedonganan",
     "Kintamani",
     "Kuta",
+    "Kutuh",
     "Laksmana",
     "Legian",
     "Legian City Center",
@@ -43,12 +46,16 @@
     "Nyang Nyang",
     "Padang Padang",
     "Padang-padang",
+    "Pandawa",
     "Pecatu",
+    "Puri Gading",
     "Sanur",
     "Sanur Beach",
+    "Sawangan",
     "Seminyak",
     "Sidemen",
     "Sunset Road",
+    "Taman Griya",
     "Tropical Escape with Pool & Spa - Sayan",
     "Ubud",
     "Uluwatu",
@@ -58,19 +65,19 @@
   "sources": [
     {
       "source": "bali-home-immo",
-      "count": 162,
+      "count": 359,
       "errors": [],
       "ok": true
     },
     {
       "source": "bali-coconut-living",
-      "count": 243,
+      "count": 257,
       "errors": [],
       "ok": true
     },
     {
       "source": "bali-villa-hub",
-      "count": 464,
+      "count": 496,
       "errors": [],
       "ok": true
     },
@@ -103,27 +110,61 @@
       "count": 532,
       "errors": [],
       "ok": true
+    },
+    {
+      "source": "rumah123",
+      "count": 225,
+      "errors": [
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
+          "message": "429 Too Many Requests for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
+        },
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1",
+          "message": "429 Too Many Requests for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1"
+        }
+      ],
+      "ok": false
+    },
+    {
+      "source": "bali-long-term-rentals",
+      "count": 28,
+      "errors": [],
+      "ok": true
     }
   ],
   "enrichment": {
-    "enriched": 464,
+    "enriched": 496,
     "errors": [],
-    "candidates": 464,
-    "cacheHits": 464,
-    "refreshCandidates": 0,
-    "refreshLimit": 80,
-    "browserRendered": 0,
+    "candidates": 496,
+    "cacheHits": 478,
+    "refreshCandidates": 18,
+    "refreshLimit": 40,
+    "browserRendered": 18,
     "baliCoconutLiving": {
-      "enriched": 243,
+      "enriched": 257,
       "errors": [],
-      "candidates": 243,
+      "candidates": 257,
       "cacheHits": 243,
-      "refreshCandidates": 123,
+      "refreshCandidates": 17,
       "refreshLimit": 120,
-      "refreshed": 120
+      "refreshed": 17
     }
   },
-  "errors": [],
-  "storedCount": 1493,
-  "runId": 97
+  "errors": [
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
+      "message": "429 Too Many Requests for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
+    },
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1",
+      "message": "429 Too Many Requests for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1"
+    }
+  ],
+  "storedCount": 1989,
+  "runId": 98
 }

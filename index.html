@@ -7,8 +7,8 @@
   <title>Bali Villa Radar — Bali Stay Command Center</title>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="styles.css?v=map-5">
-  <link rel="stylesheet" href="map.css?v=map-5">
+  <link rel="stylesheet" href="styles.css?v=map-6">
+  <link rel="stylesheet" href="map.css?v=map-6">
 </head>
 <body>
   <svg class="svg-defs" aria-hidden="true">
@@ -85,7 +85,11 @@
     <section class="control-deck shell" id="inventory">
       <div class="section-head">
         <div><span class="kicker">mission control</span><h2>Фильтры охоты</h2></div>
-        <button class="reset-btn" id="resetFilters" type="button">Сбросить всё</button>
+        <div class="deck-head-actions">
+          <button class="preset-btn" id="presetBukit3br" type="button" title="Выставить: Букит, 3 спальни, до 40 млн, свободно сейчас">🎯 Букит · 3 сп · ≤40 млн · сейчас</button>
+          <a class="fb-quick-btn" href="https://www.facebook.com/marketplace/category/propertyrentals?exact=false&amp;latitude=-8.812&amp;longitude=115.145&amp;radius=14&amp;maxPrice=40000000" target="_blank" rel="noopener" title="Открыть поиск аренды на Facebook Marketplace по Букиту (логин в FB)">FB Marketplace (Букит) ↗</a>
+          <button class="reset-btn" id="resetFilters" type="button">Сбросить всё</button>
+        </div>
       </div>
       <div class="control-grid">
         <label class="search-box"><span>Поиск</span><input id="searchInput" type="search" placeholder="villa, guesthouse, ubud, bingin…" autocomplete="off"></label>
@@ -184,7 +188,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="assets/vendor/leaflet/leaflet.js"></script>
-  <script src="map.js?v=map-5"></script>
-  <script src="app.js?v=map-5"></script>
+  <script src="map.js?v=map-6"></script>
+  <script src="app.js?v=map-6"></script>
 </body>
 </html>
