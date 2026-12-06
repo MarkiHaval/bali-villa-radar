@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-06T04:28:30.338Z",
-  "startedAt": "2026-12-06T04:27:41.061Z",
-  "durationMs": 49277,
+  "generatedAt": "2026-12-06T05:01:53.440Z",
+  "startedAt": "2026-12-06T05:01:26.683Z",
+  "durationMs": 26757,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1846,
-    "villas": 1269,
+    "total": 1842,
+    "villas": 1263,
     "hotels": 45,
-    "guesthouses": 532,
-    "monthly": 850,
-    "nightly": 83,
-    "images": 17251,
+    "guesthouses": 534,
+    "monthly": 846,
+    "nightly": 84,
+    "images": 17228,
     "areas": 47
   },
   "areas": [
@@ -107,26 +107,15 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 532,
+      "count": 534,
       "errors": [],
       "ok": true
     },
     {
       "source": "rumah123",
-      "count": 225,
-      "errors": [
-        {
-          "source": "rumah123",
-          "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
-          "message": "429 Too Many Requests for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
-        },
-        {
-          "source": "rumah123",
-          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1",
-          "message": "429 Too Many Requests for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1"
-        }
-      ],
-      "ok": false
+      "count": 217,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "bali-long-term-rentals",
@@ -139,32 +128,21 @@
     "enriched": 496,
     "errors": [],
     "candidates": 496,
-    "cacheHits": 478,
-    "refreshCandidates": 18,
-    "refreshLimit": 40,
-    "browserRendered": 18,
+    "cacheHits": 496,
+    "refreshCandidates": 0,
+    "refreshLimit": 80,
+    "browserRendered": 0,
     "baliCoconutLiving": {
       "enriched": 257,
       "errors": [],
       "candidates": 257,
-      "cacheHits": 243,
-      "refreshCandidates": 17,
+      "cacheHits": 257,
+      "refreshCandidates": 0,
       "refreshLimit": 120,
-      "refreshed": 17
+      "refreshed": 0
     }
   },
-  "errors": [
-    {
-      "source": "rumah123",
-      "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
-      "message": "429 Too Many Requests for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
-    },
-    {
-      "source": "rumah123",
-      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1",
-      "message": "429 Too Many Requests for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1"
-    }
-  ],
-  "storedCount": 1989,
-  "runId": 98
+  "errors": [],
+  "storedCount": 1983,
+  "runId": 99
 }
