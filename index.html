@@ -6,7 +6,9 @@
   <meta name="theme-color" content="#06080f">
   <title>Bali Villa Radar — Bali Stay Command Center</title>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css?v=map-2">
+  <link rel="stylesheet" href="map.css?v=map-2">
 </head>
 <body>
   <svg class="svg-defs" aria-hidden="true">
@@ -23,6 +25,9 @@
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M13 5h6v6h-2V9.4l-7.3 7.3-1.4-1.4L15.6 8H13V5ZM5 5h5v2H7v10h10v-3h2v5H5V5Z"/></symbol>
     <symbol id="i-radar" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10h-2a8 8 0 1 1-8-8V2Zm0 4a6 6 0 1 0 6 6h-2a4 4 0 1 1-4-4V6Zm1 1 6.3-3.3 1 1L17 11h-4V7Z"/></symbol>
     <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M9.5 3.3 3.7 5.6A1 1 0 0 0 3 6.5v13.2a1 1 0 0 0 1.4.9l5.1-2.1 5 2.2 5.8-2.3a1 1 0 0 0 .7-.9V4.3a1 1 0 0 0-1.4-.9l-5.1 2.1-5-2.2Zm-.5 2.5 4 1.8v10.6l-4-1.8V5.8Zm-4 1.4 2-.8v10.7l-2 .8V7.2Zm12 .7 2-.8v10.7l-2 .8V7.9Z"/></symbol>
+    <symbol id="i-split" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2v12h7V6H4Zm9 0v12h7V6h-7Z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></symbol>
   </svg>
 
   <div class="noise" aria-hidden="true"></div>
@@ -37,6 +42,7 @@
     </a>
     <nav class="quick-nav" aria-label="Быстрая навигация">
       <a href="#inventory">Жильё</a>
+      <a href="#resultsSection" id="navMapLink">Карта</a>
       <a href="#compareDock">Сравнение</a>
       <a href="#sources">Источники</a>
     </nav>
@@ -54,6 +60,7 @@
         <p class="hero-text">Автоматический срез реальных предложений: monthly-виллы для жизни, nightly-виллы на первые дни, отели с прямыми контактами и проверенные гестхаусы по всему острову. Фильтруй, скрывай мусор, сравнивай финалистов и кидай шортлист в чат.</p>
         <div class="hero-actions">
           <a class="primary-cta magnetic" href="#inventory"><span>Смотреть лучшие варианты</span><svg><use href="#i-arrow"/></svg></a>
+          <button class="ghost-cta" id="openMapHeroBtn" type="button"><svg><use href="#i-map"/></svg><span>Выбрать на карте</span></button>
           <button class="ghost-cta" id="shortlistBtn" type="button"><svg><use href="#i-star"/></svg><span>Избранное</span><b id="favCount">0</b></button>
           <button class="ghost-cta" id="shareFavoritesBtn" type="button"><svg><use href="#i-copy"/></svg><span>Шортлист в чат</span></button>
         </div>
@@ -88,7 +95,7 @@
           <button data-kind="hotel" type="button">Отели</button>
           <button data-kind="guesthouse" type="button">Гестхаусы</button>
         </div>
-        <label class="select-box"><span>Сортировка</span><select id="sortSelect"><option value="radar">Radar score</option><option value="priceAsc">Дешевле</option><option value="photos">Больше фото</option><option value="beds">Больше спален</option><option value="newest">Свежее</option></select></label>
+        <label class="select-box"><span>Сортировка</span><select id="sortSelect"><option value="radar">Radar score</option><option value="priceAsc">Дешевле</option><option value="photos">Больше фото</option><option value="beds">Больше спален</option><option value="newest">Свежее</option><option value="distance">Ближе к точке на карте</option></select></label>
       </div>
       <div class="filter-row">
         <div class="filter-group"><span>Локация</span><div class="chip-row" id="areaChips"></div></div>
@@ -104,18 +111,31 @@
       </div>
     </section>
 
-    <section class="results-shell shell">
+    <section class="results-shell shell" id="resultsSection">
       <div class="results-head">
         <div><span class="kicker">live results</span><h2><span id="resultCount">0</span> целей на радаре</h2></div>
-        <p id="resultHint">Сначала показываем самые сильные совпадения по цене, фото, контактам и локации.</p>
+        <div class="results-head-right">
+          <p id="resultHint">Сначала показываем самые сильные совпадения по цене, фото, контактам и локации.</p>
+          <div class="view-switcher" role="tablist" aria-label="Режим просмотра">
+            <button class="active" data-view-mode="split" type="button"><svg><use href="#i-split"/></svg><span>Карта + список</span></button>
+            <button data-view-mode="map" type="button"><svg><use href="#i-map"/></svg><span>Карта</span></button>
+            <button data-view-mode="grid" type="button"><svg><use href="#i-grid"/></svg><span>Сетка</span></button>
+          </div>
+        </div>
       </div>
-      <div class="cards-grid" id="cardsGrid" aria-live="polite"></div>
-      <div class="load-more-wrap"><button class="ghost-cta load-more hidden" id="loadMore" type="button">Показать ещё</button></div>
-      <div class="empty-state hidden" id="emptyState">
-        <div class="empty-orbit"></div>
-        <h3>Радар пуст</h3>
-        <p>Фильтры слишком жёсткие. Ослабь бюджет, локации или поисковый запрос.</p>
-        <button class="primary-cta" id="emptyReset" type="button"><span>Сбросить фильтры</span></button>
+      <div class="active-map-filters hidden" id="activeMapFilters"></div>
+      <div class="results-workspace" id="resultsWorkspace" data-view="split">
+        <div class="cards-column">
+          <div class="cards-grid" id="cardsGrid" aria-live="polite"></div>
+          <div class="load-more-wrap"><button class="ghost-cta load-more hidden" id="loadMore" type="button">Показать ещё</button></div>
+          <div class="empty-state hidden" id="emptyState">
+            <div class="empty-orbit"></div>
+            <h3>Радар пуст</h3>
+            <p>Фильтры слишком жёсткие. Ослабь бюджет, локации, зону карты или поисковый запрос.</p>
+            <button class="primary-cta" id="emptyReset" type="button"><span>Сбросить фильтры</span></button>
+          </div>
+        </div>
+        <aside class="map-stage" id="mapStage" aria-label="Интерактивная карта вилл на Бали"></aside>
       </div>
     </section>
 
@@ -143,6 +163,8 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=guesthouses-1"></script>
+  <script src="assets/vendor/leaflet/leaflet.js"></script>
+  <script src="map.js?v=map-2"></script>
+  <script src="app.js?v=map-2"></script>
 </body>
 </html>
