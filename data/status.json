@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T03:00:18.803Z",
-  "startedAt": "2026-12-06T02:59:26.980Z",
-  "durationMs": 51823,
+  "generatedAt": "2026-12-06T04:01:22.378Z",
+  "startedAt": "2026-12-06T04:00:23.831Z",
+  "durationMs": 58547,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1419,
@@ -109,21 +109,21 @@
     "enriched": 464,
     "errors": [],
     "candidates": 464,
-    "cacheHits": 432,
-    "refreshCandidates": 32,
+    "cacheHits": 464,
+    "refreshCandidates": 0,
     "refreshLimit": 80,
-    "browserRendered": 32,
+    "browserRendered": 0,
     "baliCoconutLiving": {
       "enriched": 243,
       "errors": [],
       "candidates": 243,
-      "cacheHits": 242,
-      "refreshCandidates": 243,
+      "cacheHits": 243,
+      "refreshCandidates": 123,
       "refreshLimit": 120,
       "refreshed": 120
     }
   },
   "errors": [],
   "storedCount": 1493,
-  "runId": 96
+  "runId": 97
 }

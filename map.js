@@ -417,6 +417,7 @@
           <div class="map-preview-media" data-open="${esc(item.id)}">
             <img src="${esc(hooks.imageSrc(hooks.imgFor(item)))}" alt="${esc(item.title)}" data-lid="${esc(item.id)}" data-idx="${idx}" referrerpolicy="no-referrer">
             <span class="map-preview-score">${Math.round(item.radarScore || 0)}</span>
+            <button type="button" class="map-preview-expand" data-lightbox-open="${esc(item.id)}" title="Открыть фото на весь экран"><svg aria-hidden="true"><use href="#i-expand"/></svg></button>
             ${imgs.length > 1 ? `<div class="map-preview-nav"><button type="button" data-map-img-prev aria-label="Предыдущее фото">&#8249;</button><button type="button" data-map-img-next aria-label="Следующее фото">&#8250;</button></div>` : ''}
             <span class="map-preview-photos">${imgs.length} фото</span>
           </div>

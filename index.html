@@ -7,8 +7,8 @@
   <title>Bali Villa Radar — Bali Stay Command Center</title>
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="styles.css?v=map-2">
-  <link rel="stylesheet" href="map.css?v=map-2">
+  <link rel="stylesheet" href="styles.css?v=map-5">
+  <link rel="stylesheet" href="map.css?v=map-5">
 </head>
 <body>
   <svg class="svg-defs" aria-hidden="true">
@@ -28,6 +28,7 @@
     <symbol id="i-map" viewBox="0 0 24 24"><path d="M9.5 3.3 3.7 5.6A1 1 0 0 0 3 6.5v13.2a1 1 0 0 0 1.4.9l5.1-2.1 5 2.2 5.8-2.3a1 1 0 0 0 .7-.9V4.3a1 1 0 0 0-1.4-.9l-5.1 2.1-5-2.2Zm-.5 2.5 4 1.8v10.6l-4-1.8V5.8Zm-4 1.4 2-.8v10.7l-2 .8V7.2Zm12 .7 2-.8v10.7l-2 .8V7.9Z"/></symbol>
     <symbol id="i-split" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2v12h7V6H4Zm9 0v12h7V6h-7Z"/></symbol>
     <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5v2H6v3H4Zm14-3h-3V4h5v5h-2V6ZM6 15v3h3v2H4v-5h2Zm12 3v-3h2v5h-5v-2h3Z"/></symbol>
   </svg>
 
   <div class="noise" aria-hidden="true"></div>
@@ -161,10 +162,29 @@
     </article>
   </aside>
 
+  <div class="photo-lightbox" id="photoLightbox" aria-hidden="true" role="dialog" aria-label="Просмотр фото на весь экран">
+    <div class="lb-topbar">
+      <div class="lb-info">
+        <strong id="lbTitle"></strong>
+        <span id="lbCounter"></span>
+      </div>
+      <div class="lb-tools">
+        <button class="lb-tool-btn" id="lbZoomBtn" type="button" title="Приблизить (или клик по фото)">1×</button>
+        <button class="lb-close" id="lbCloseBtn" type="button" aria-label="Закрыть"><svg><use href="#i-x"/></svg></button>
+      </div>
+    </div>
+    <div class="lb-stage" id="lbStage">
+      <button class="lb-arrow lb-prev" id="lbPrevBtn" type="button" aria-label="Предыдущее фото">&#8249;</button>
+      <div class="lb-img-wrap" id="lbImgWrap"><img id="lbImg" alt="" referrerpolicy="no-referrer"></div>
+      <button class="lb-arrow lb-next" id="lbNextBtn" type="button" aria-label="Следующее фото">&#8250;</button>
+    </div>
+    <div class="lb-thumbs" id="lbThumbs"></div>
+  </div>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="assets/vendor/leaflet/leaflet.js"></script>
-  <script src="map.js?v=map-2"></script>
-  <script src="app.js?v=map-2"></script>
+  <script src="map.js?v=map-5"></script>
+  <script src="app.js?v=map-5"></script>
 </body>
 </html>
