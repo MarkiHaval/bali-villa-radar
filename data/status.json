@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T08:57:58.410Z",
-  "startedAt": "2026-12-07T08:57:17.347Z",
-  "durationMs": 41063,
+  "generatedAt": "2026-12-07T10:00:55.979Z",
+  "startedAt": "2026-12-07T09:58:03.418Z",
+  "durationMs": 172561,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1847,
-    "villas": 1265,
+    "total": 1846,
+    "villas": 1264,
     "hotels": 45,
     "guesthouses": 537,
-    "monthly": 845,
+    "monthly": 844,
     "nightly": 84,
-    "images": 17209,
+    "images": 17213,
     "areas": 47
   },
   "areas": [
@@ -94,27 +94,27 @@
         {
           "source": "bali-hotels-association",
           "area": "Uluwatu",
-          "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=uluwatu"
+          "message": "fetch failed"
         },
         {
           "source": "bali-hotels-association",
           "area": "Jimbaran",
-          "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=jimbaran"
+          "message": "fetch failed"
         },
         {
           "source": "bali-hotels-association",
           "area": "Nusa Dua",
-          "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=nusadua"
+          "message": "fetch failed"
         },
         {
           "source": "bali-hotels-association",
           "area": "Sanur",
-          "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=sanur"
+          "message": "fetch failed"
         },
         {
           "source": "bali-hotels-association",
           "area": "Kuta",
-          "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=kuta"
+          "message": "fetch failed"
         }
       ],
       "ok": false
@@ -139,7 +139,7 @@
     },
     {
       "source": "rumah123",
-      "count": 218,
+      "count": 219,
       "errors": [],
       "ok": true
     },
@@ -172,29 +172,29 @@
     {
       "source": "bali-hotels-association",
       "area": "Uluwatu",
-      "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=uluwatu"
+      "message": "fetch failed"
     },
     {
       "source": "bali-hotels-association",
       "area": "Jimbaran",
-      "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=jimbaran"
+      "message": "fetch failed"
     },
     {
       "source": "bali-hotels-association",
       "area": "Nusa Dua",
-      "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=nusadua"
+      "message": "fetch failed"
     },
     {
       "source": "bali-hotels-association",
       "area": "Sanur",
-      "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=sanur"
+      "message": "fetch failed"
     },
     {
       "source": "bali-hotels-association",
       "area": "Kuta",
-      "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=kuta"
+      "message": "fetch failed"
     }
   ],
-  "storedCount": 1938,
-  "runId": 104
+  "storedCount": 1939,
+  "runId": 105
 }
