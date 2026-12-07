@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-07T15:47:15.401Z",
-  "startedAt": "2026-12-07T15:37:04.385Z",
-  "durationMs": 611016,
+  "generatedAt": "2026-12-07T16:49:20.168Z",
+  "startedAt": "2026-12-07T16:47:21.399Z",
+  "durationMs": 118769,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1816,
-    "villas": 1235,
+    "total": 1647,
+    "villas": 1067,
     "hotels": 45,
-    "guesthouses": 536,
-    "monthly": 813,
-    "nightly": 84,
-    "images": 16596,
-    "areas": 47
+    "guesthouses": 535,
+    "monthly": 816,
+    "nightly": 82,
+    "images": 16430,
+    "areas": 46
   },
   "areas": [
     "Amed",
@@ -30,7 +30,6 @@
     "Jimbaran",
     "Kampial",
     "Kartika Plaza",
-    "Kedonganan",
     "Kintamani",
     "Kuta",
     "Kutuh",
@@ -77,7 +76,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 449,
+      "count": 493,
       "errors": [],
       "ok": true
     },
@@ -107,18 +106,18 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 536,
+      "count": 535,
       "errors": [],
       "ok": true
     },
     {
       "source": "rumah123",
-      "count": 20,
+      "count": 0,
       "errors": [
         {
           "source": "rumah123",
-          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=2",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=2"
+          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
         },
         {
           "source": "rumah123",
@@ -161,13 +160,13 @@
     }
   ],
   "enrichment": {
-    "enriched": 449,
+    "enriched": 493,
     "errors": [],
-    "candidates": 449,
-    "cacheHits": 449,
-    "refreshCandidates": 51,
+    "candidates": 493,
+    "cacheHits": 493,
+    "refreshCandidates": 328,
     "refreshLimit": 80,
-    "browserRendered": 51,
+    "browserRendered": 80,
     "baliCoconutLiving": {
       "enriched": 257,
       "errors": [],
@@ -181,8 +180,8 @@
   "errors": [
     {
       "source": "rumah123",
-      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=2",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=2"
+      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
     },
     {
       "source": "rumah123",
@@ -215,6 +214,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1740,
-  "runId": 109
+  "storedCount": 1763,
+  "runId": 110
 }
