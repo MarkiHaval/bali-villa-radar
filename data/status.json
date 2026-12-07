@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T16:49:20.168Z",
-  "startedAt": "2026-12-07T16:47:21.399Z",
-  "durationMs": 118769,
+  "generatedAt": "2026-12-07T17:51:08.762Z",
+  "startedAt": "2026-12-07T17:49:27.771Z",
+  "durationMs": 100991,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1647,
+    "total": 1648,
     "villas": 1067,
     "hotels": 45,
-    "guesthouses": 535,
+    "guesthouses": 536,
     "monthly": 816,
     "nightly": 82,
-    "images": 16430,
+    "images": 16433,
     "areas": 46
   },
   "areas": [
@@ -47,7 +47,6 @@
     "Padang-padang",
     "Pandawa",
     "Pecatu",
-    "Penestanan",
     "Puri Gading",
     "Sanur",
     "Sanur Beach",
@@ -56,6 +55,7 @@
     "Sidemen",
     "Sunset Road",
     "Taman Griya",
+    "Tropical Escape with Pool & Spa - Sayan",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -106,7 +106,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 535,
+      "count": 536,
       "errors": [],
       "ok": true
     },
@@ -164,7 +164,7 @@
     "errors": [],
     "candidates": 493,
     "cacheHits": 493,
-    "refreshCandidates": 328,
+    "refreshCandidates": 248,
     "refreshLimit": 80,
     "browserRendered": 80,
     "baliCoconutLiving": {
@@ -214,6 +214,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1763,
-  "runId": 110
+  "storedCount": 1764,
+  "runId": 111
 }
