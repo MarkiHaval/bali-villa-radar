@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T21:56:11.532Z",
-  "startedAt": "2026-12-07T21:55:26.305Z",
-  "durationMs": 45227,
+  "generatedAt": "2026-12-07T22:57:00.789Z",
+  "startedAt": "2026-12-07T22:56:18.149Z",
+  "durationMs": 42640,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1648,
+    "total": 1647,
     "villas": 1067,
     "hotels": 45,
-    "guesthouses": 536,
+    "guesthouses": 535,
     "monthly": 816,
     "nightly": 82,
-    "images": 16466,
+    "images": 16465,
     "areas": 46
   },
   "areas": [
@@ -106,7 +106,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 536,
+      "count": 535,
       "errors": [],
       "ok": true
     },
@@ -214,6 +214,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1764,
-  "runId": 115
+  "storedCount": 1763,
+  "runId": 116
 }
