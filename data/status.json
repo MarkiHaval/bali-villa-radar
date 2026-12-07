@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T12:06:47.644Z",
-  "startedAt": "2026-12-07T12:03:56.748Z",
-  "durationMs": 170896,
+  "generatedAt": "2026-12-07T13:07:24.381Z",
+  "startedAt": "2026-12-07T13:06:52.582Z",
+  "durationMs": 31799,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1828,
-    "villas": 1246,
+    "total": 1847,
+    "villas": 1266,
     "hotels": 45,
-    "guesthouses": 537,
-    "monthly": 842,
-    "nightly": 83,
-    "images": 17145,
+    "guesthouses": 536,
+    "monthly": 844,
+    "nightly": 84,
+    "images": 17224,
     "areas": 47
   },
   "areas": [
@@ -89,35 +89,9 @@
     },
     {
       "source": "bali-hotels-association",
-      "count": 0,
-      "errors": [
-        {
-          "source": "bali-hotels-association",
-          "area": "Uluwatu",
-          "message": "fetch failed"
-        },
-        {
-          "source": "bali-hotels-association",
-          "area": "Jimbaran",
-          "message": "fetch failed"
-        },
-        {
-          "source": "bali-hotels-association",
-          "area": "Nusa Dua",
-          "message": "fetch failed"
-        },
-        {
-          "source": "bali-hotels-association",
-          "area": "Sanur",
-          "message": "fetch failed"
-        },
-        {
-          "source": "bali-hotels-association",
-          "area": "Kuta",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 45,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "bali-family-villas",
@@ -133,13 +107,13 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 537,
+      "count": 536,
       "errors": [],
       "ok": true
     },
     {
       "source": "rumah123",
-      "count": 202,
+      "count": 222,
       "errors": [],
       "ok": true
     },
@@ -168,33 +142,7 @@
       "refreshed": 0
     }
   },
-  "errors": [
-    {
-      "source": "bali-hotels-association",
-      "area": "Uluwatu",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-hotels-association",
-      "area": "Jimbaran",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-hotels-association",
-      "area": "Nusa Dua",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-hotels-association",
-      "area": "Sanur",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-hotels-association",
-      "area": "Kuta",
-      "message": "fetch failed"
-    }
-  ],
-  "storedCount": 1922,
-  "runId": 107
+  "errors": [],
+  "storedCount": 1986,
+  "runId": 108
 }
