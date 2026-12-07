@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T19:54:24.119Z",
-  "startedAt": "2026-12-07T19:52:57.836Z",
-  "durationMs": 86283,
+  "generatedAt": "2026-12-07T20:55:20.738Z",
+  "startedAt": "2026-12-07T20:54:30.043Z",
+  "durationMs": 50695,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1647,
@@ -47,6 +47,7 @@
     "Padang-padang",
     "Pandawa",
     "Pecatu",
+    "Penestanan",
     "Puri Gading",
     "Sanur",
     "Sanur Beach",
@@ -55,7 +56,6 @@
     "Sidemen",
     "Sunset Road",
     "Taman Griya",
-    "Tropical Escape with Pool & Spa - Sayan",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -164,9 +164,9 @@
     "errors": [],
     "candidates": 493,
     "cacheHits": 493,
-    "refreshCandidates": 88,
+    "refreshCandidates": 8,
     "refreshLimit": 80,
-    "browserRendered": 80,
+    "browserRendered": 8,
     "baliCoconutLiving": {
       "enriched": 257,
       "errors": [],
@@ -215,5 +215,5 @@
     }
   ],
   "storedCount": 1763,
-  "runId": 113
+  "runId": 114
 }
