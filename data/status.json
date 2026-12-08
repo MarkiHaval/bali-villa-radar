@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-08T19:13:34.899Z",
-  "startedAt": "2026-12-08T19:12:49.174Z",
-  "durationMs": 45725,
+  "generatedAt": "2026-12-08T20:14:31.532Z",
+  "startedAt": "2026-12-08T20:13:41.259Z",
+  "durationMs": 50273,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1865,
-    "villas": 1283,
+    "total": 1861,
+    "villas": 1282,
     "hotels": 46,
-    "guesthouses": 536,
-    "monthly": 857,
+    "guesthouses": 533,
+    "monthly": 856,
     "nightly": 85,
-    "images": 17587,
+    "images": 17565,
     "areas": 47
   },
   "areas": [
@@ -77,15 +77,20 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 506,
+      "count": 505,
       "errors": [],
       "ok": true
     },
     {
       "source": "villa-finder",
-      "count": 18,
-      "errors": [],
-      "ok": true
+      "count": 0,
+      "errors": [
+        {
+          "source": "villa-finder",
+          "message": "fetch failed"
+        }
+      ],
+      "ok": false
     },
     {
       "source": "bali-hotels-association",
@@ -107,7 +112,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 536,
+      "count": 533,
       "errors": [],
       "ok": true
     },
@@ -123,7 +128,7 @@
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
+          "message": "fetch failed"
         },
         {
           "source": "rumah123",
@@ -138,7 +143,7 @@
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1"
+          "message": "fetch failed"
         },
         {
           "source": "rumah123",
@@ -161,10 +166,10 @@
     }
   ],
   "enrichment": {
-    "enriched": 506,
+    "enriched": 505,
     "errors": [],
-    "candidates": 506,
-    "cacheHits": 506,
+    "candidates": 505,
+    "cacheHits": 505,
     "refreshCandidates": 0,
     "refreshLimit": 80,
     "browserRendered": 0,
@@ -180,6 +185,10 @@
   },
   "errors": [
     {
+      "source": "villa-finder",
+      "message": "fetch failed"
+    },
+    {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
@@ -187,7 +196,7 @@
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
+      "message": "fetch failed"
     },
     {
       "source": "rumah123",
@@ -202,7 +211,7 @@
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1"
+      "message": "fetch failed"
     },
     {
       "source": "rumah123",
@@ -215,6 +224,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1781,
-  "runId": 136
+  "storedCount": 1759,
+  "runId": 137
 }
