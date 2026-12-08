@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T23:57:51.196Z",
-  "startedAt": "2026-12-07T23:57:06.404Z",
-  "durationMs": 44792,
+  "generatedAt": "2026-12-08T00:58:55.469Z",
+  "startedAt": "2026-12-08T00:57:57.060Z",
+  "durationMs": 58409,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1648,
+    "total": 1647,
     "villas": 1067,
     "hotels": 45,
-    "guesthouses": 536,
+    "guesthouses": 535,
     "monthly": 816,
     "nightly": 82,
-    "images": 16466,
+    "images": 16465,
     "areas": 46
   },
   "areas": [
@@ -47,6 +47,7 @@
     "Padang-padang",
     "Pandawa",
     "Pecatu",
+    "Penestanan",
     "Puri Gading",
     "Sanur",
     "Sanur Beach",
@@ -55,7 +56,6 @@
     "Sidemen",
     "Sunset Road",
     "Taman Griya",
-    "Tropical Escape with Pool & Spa - Sayan",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -106,7 +106,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 536,
+      "count": 535,
       "errors": [],
       "ok": true
     },
@@ -117,7 +117,7 @@
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
+          "message": "fetch failed"
         },
         {
           "source": "rumah123",
@@ -154,9 +154,15 @@
     },
     {
       "source": "bali-long-term-rentals",
-      "count": 27,
-      "errors": [],
-      "ok": true
+      "count": 26,
+      "errors": [
+        {
+          "source": "bali-long-term-rentals",
+          "url": "https://www.balilongtermrentals.com/area/uluwatu/",
+          "message": "fetch failed"
+        }
+      ],
+      "ok": false
     }
   ],
   "enrichment": {
@@ -181,7 +187,7 @@
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
+      "message": "fetch failed"
     },
     {
       "source": "rumah123",
@@ -212,8 +218,13 @@
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
+    },
+    {
+      "source": "bali-long-term-rentals",
+      "url": "https://www.balilongtermrentals.com/area/uluwatu/",
+      "message": "fetch failed"
     }
   ],
-  "storedCount": 1764,
-  "runId": 117
+  "storedCount": 1762,
+  "runId": 118
 }
