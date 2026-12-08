@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-08T07:05:26.136Z",
-  "startedAt": "2026-12-08T07:04:52.955Z",
-  "durationMs": 33181,
+  "generatedAt": "2026-12-08T08:06:01.319Z",
+  "startedAt": "2026-12-08T08:05:32.157Z",
+  "durationMs": 29162,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1853,
-    "villas": 1272,
+    "total": 1854,
+    "villas": 1273,
     "hotels": 45,
     "guesthouses": 536,
     "monthly": 847,
     "nightly": 84,
-    "images": 17412,
+    "images": 17429,
     "areas": 47
   },
   "areas": [
@@ -65,7 +65,7 @@
   "sources": [
     {
       "source": "bali-home-immo",
-      "count": 361,
+      "count": 362,
       "errors": [],
       "ok": true
     },
@@ -143,6 +143,6 @@
     }
   },
   "errors": [],
-  "storedCount": 1992,
-  "runId": 124
+  "storedCount": 1993,
+  "runId": 125
 }
