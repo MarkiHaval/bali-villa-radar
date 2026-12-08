@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-08T08:06:01.319Z",
-  "startedAt": "2026-12-08T08:05:32.157Z",
-  "durationMs": 29162,
+  "generatedAt": "2026-12-08T09:06:40.045Z",
+  "startedAt": "2026-12-08T09:06:05.616Z",
+  "durationMs": 34429,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1854,
-    "villas": 1273,
+    "total": 1858,
+    "villas": 1276,
     "hotels": 45,
-    "guesthouses": 536,
-    "monthly": 847,
+    "guesthouses": 537,
+    "monthly": 850,
     "nightly": 84,
-    "images": 17429,
+    "images": 17494,
     "areas": 47
   },
   "areas": [
@@ -77,7 +77,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 497,
+      "count": 500,
       "errors": [],
       "ok": true
     },
@@ -107,7 +107,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 536,
+      "count": 537,
       "errors": [],
       "ok": true
     },
@@ -125,13 +125,13 @@
     }
   ],
   "enrichment": {
-    "enriched": 497,
+    "enriched": 500,
     "errors": [],
-    "candidates": 497,
-    "cacheHits": 497,
-    "refreshCandidates": 0,
+    "candidates": 500,
+    "cacheHits": 494,
+    "refreshCandidates": 8,
     "refreshLimit": 80,
-    "browserRendered": 0,
+    "browserRendered": 8,
     "baliCoconutLiving": {
       "enriched": 257,
       "errors": [],
@@ -143,6 +143,6 @@
     }
   },
   "errors": [],
-  "storedCount": 1993,
-  "runId": 125
+  "storedCount": 1997,
+  "runId": 126
 }
