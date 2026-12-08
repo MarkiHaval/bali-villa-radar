@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T17:11:54.641Z",
-  "startedAt": "2026-12-08T17:11:20.991Z",
-  "durationMs": 33650,
+  "generatedAt": "2026-12-08T18:12:42.916Z",
+  "startedAt": "2026-12-08T18:11:59.862Z",
+  "durationMs": 43054,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1865,
@@ -10,7 +10,7 @@
     "guesthouses": 536,
     "monthly": 857,
     "nightly": 85,
-    "images": 17587,
+    "images": 17585,
     "areas": 47
   },
   "areas": [
@@ -113,9 +113,45 @@
     },
     {
       "source": "rumah123",
-      "count": 223,
-      "errors": [],
-      "ok": true
+      "count": 0,
+      "errors": [
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
+        },
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
+        },
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1",
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1"
+        },
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1",
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1"
+        },
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1",
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1"
+        },
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1",
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1"
+        },
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
+        }
+      ],
+      "ok": false
     },
     {
       "source": "bali-long-term-rentals",
@@ -129,9 +165,9 @@
     "errors": [],
     "candidates": 506,
     "cacheHits": 506,
-    "refreshCandidates": 1,
+    "refreshCandidates": 0,
     "refreshLimit": 80,
-    "browserRendered": 1,
+    "browserRendered": 0,
     "baliCoconutLiving": {
       "enriched": 257,
       "errors": [],
@@ -142,7 +178,43 @@
       "refreshed": 0
     }
   },
-  "errors": [],
-  "storedCount": 2004,
-  "runId": 134
+  "errors": [
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
+    },
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
+    },
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1",
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1"
+    },
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1",
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1"
+    },
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1",
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1"
+    },
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1",
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1"
+    },
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
+    }
+  ],
+  "storedCount": 1781,
+  "runId": 135
 }
