@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T03:01:24.321Z",
-  "startedAt": "2026-12-08T03:00:11.595Z",
-  "durationMs": 72726,
+  "generatedAt": "2026-12-08T04:02:46.132Z",
+  "startedAt": "2026-12-08T04:01:30.150Z",
+  "durationMs": 75982,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1648,
@@ -10,7 +10,7 @@
     "guesthouses": 536,
     "monthly": 816,
     "nightly": 82,
-    "images": 16466,
+    "images": 16476,
     "areas": 46
   },
   "areas": [
@@ -215,5 +215,5 @@
     }
   ],
   "storedCount": 1764,
-  "runId": 120
+  "runId": 121
 }
