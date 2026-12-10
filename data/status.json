@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T04:53:35.973Z",
-  "startedAt": "2026-12-10T04:52:20.596Z",
-  "durationMs": 75377,
+  "generatedAt": "2026-12-10T05:54:39.741Z",
+  "startedAt": "2026-12-10T05:53:42.586Z",
+  "durationMs": 57155,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1841,
@@ -10,7 +10,7 @@
     "guesthouses": 535,
     "monthly": 835,
     "nightly": 85,
-    "images": 17124,
+    "images": 17130,
     "areas": 46
   },
   "areas": [
@@ -172,9 +172,9 @@
       "errors": [],
       "candidates": 257,
       "cacheHits": 257,
-      "refreshCandidates": 120,
+      "refreshCandidates": 17,
       "refreshLimit": 120,
-      "refreshed": 120
+      "refreshed": 17
     }
   },
   "errors": [
@@ -215,5 +215,5 @@
     }
   ],
   "storedCount": 1758,
-  "runId": 146
+  "runId": 147
 }
