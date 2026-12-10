@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-10T16:02:10.005Z",
-  "startedAt": "2026-12-10T16:01:40.681Z",
-  "durationMs": 29324,
+  "generatedAt": "2026-12-10T17:02:52.664Z",
+  "startedAt": "2026-12-10T17:02:16.176Z",
+  "durationMs": 36488,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1744,
-    "villas": 1162,
+    "total": 1783,
+    "villas": 1201,
     "hotels": 46,
     "guesthouses": 536,
-    "monthly": 830,
+    "monthly": 832,
     "nightly": 84,
-    "images": 16798,
+    "images": 16955,
     "areas": 46
   },
   "areas": [
@@ -112,7 +112,7 @@
     },
     {
       "source": "rumah123",
-      "count": 122,
+      "count": 162,
       "errors": [],
       "ok": true
     },
@@ -128,9 +128,9 @@
     "errors": [],
     "candidates": 488,
     "cacheHits": 488,
-    "refreshCandidates": 0,
+    "refreshCandidates": 21,
     "refreshLimit": 80,
-    "browserRendered": 0,
+    "browserRendered": 21,
     "baliCoconutLiving": {
       "enriched": 257,
       "errors": [],
@@ -142,6 +142,6 @@
     }
   },
   "errors": [],
-  "storedCount": 1882,
-  "runId": 157
+  "storedCount": 1922,
+  "runId": 158
 }
