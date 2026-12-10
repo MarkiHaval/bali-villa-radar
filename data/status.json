@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-10T05:54:39.741Z",
-  "startedAt": "2026-12-10T05:53:42.586Z",
-  "durationMs": 57155,
+  "generatedAt": "2026-12-10T06:55:50.836Z",
+  "startedAt": "2026-12-10T06:54:45.618Z",
+  "durationMs": 65218,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1841,
-    "villas": 1260,
+    "total": 1845,
+    "villas": 1263,
     "hotels": 46,
-    "guesthouses": 535,
-    "monthly": 835,
+    "guesthouses": 536,
+    "monthly": 838,
     "nightly": 85,
-    "images": 17130,
+    "images": 17189,
     "areas": 46
   },
   "areas": [
@@ -76,7 +76,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 486,
+      "count": 488,
       "errors": [],
       "ok": true
     },
@@ -106,7 +106,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 535,
+      "count": 536,
       "errors": [],
       "ok": true
     },
@@ -160,21 +160,21 @@
     }
   ],
   "enrichment": {
-    "enriched": 486,
+    "enriched": 488,
     "errors": [],
-    "candidates": 486,
-    "cacheHits": 486,
-    "refreshCandidates": 0,
+    "candidates": 488,
+    "cacheHits": 478,
+    "refreshCandidates": 12,
     "refreshLimit": 80,
-    "browserRendered": 0,
+    "browserRendered": 12,
     "baliCoconutLiving": {
       "enriched": 257,
       "errors": [],
       "candidates": 257,
       "cacheHits": 257,
-      "refreshCandidates": 17,
+      "refreshCandidates": 0,
       "refreshLimit": 120,
-      "refreshed": 17
+      "refreshed": 0
     }
   },
   "errors": [
@@ -214,6 +214,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1758,
-  "runId": 147
+  "storedCount": 1761,
+  "runId": 148
 }
