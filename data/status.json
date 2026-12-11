@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-11T08:11:20.510Z",
-  "startedAt": "2026-12-11T08:10:49.079Z",
-  "durationMs": 31431,
+  "generatedAt": "2026-12-11T09:11:52.697Z",
+  "startedAt": "2026-12-11T09:11:25.220Z",
+  "durationMs": 27477,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1766,
-    "villas": 1186,
+    "total": 1786,
+    "villas": 1206,
     "hotels": 46,
     "guesthouses": 534,
-    "monthly": 832,
+    "monthly": 833,
     "nightly": 84,
-    "images": 17027,
+    "images": 17114,
     "areas": 46
   },
   "areas": [
@@ -64,7 +64,7 @@
   "sources": [
     {
       "source": "bali-home-immo",
-      "count": 361,
+      "count": 362,
       "errors": [],
       "ok": true
     },
@@ -112,7 +112,7 @@
     },
     {
       "source": "rumah123",
-      "count": 144,
+      "count": 164,
       "errors": [],
       "ok": true
     },
@@ -127,10 +127,10 @@
     "enriched": 494,
     "errors": [],
     "candidates": 494,
-    "cacheHits": 492,
-    "refreshCandidates": 3,
+    "cacheHits": 494,
+    "refreshCandidates": 0,
     "refreshLimit": 80,
-    "browserRendered": 3,
+    "browserRendered": 0,
     "baliCoconutLiving": {
       "enriched": 257,
       "errors": [],
@@ -142,6 +142,6 @@
     }
   },
   "errors": [],
-  "storedCount": 1909,
-  "runId": 173
+  "storedCount": 1930,
+  "runId": 174
 }
