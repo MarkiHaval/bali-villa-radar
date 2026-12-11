@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-11T02:07:39.458Z",
-  "startedAt": "2026-12-11T02:07:11.261Z",
-  "durationMs": 28197,
+  "generatedAt": "2026-12-11T03:08:12.357Z",
+  "startedAt": "2026-12-11T03:07:44.010Z",
+  "durationMs": 28347,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1744,
-    "villas": 1162,
+    "total": 1823,
+    "villas": 1241,
     "hotels": 46,
     "guesthouses": 536,
-    "monthly": 830,
+    "monthly": 836,
     "nightly": 84,
-    "images": 16798,
-    "areas": 46
+    "images": 17110,
+    "areas": 47
   },
   "areas": [
     "Amed",
@@ -55,6 +55,7 @@
     "Sidemen",
     "Sunset Road",
     "Taman Griya",
+    "Tanjung Benoa",
     "Tropical Escape with Pool & Spa - Sayan",
     "Ubud",
     "Uluwatu",
@@ -112,7 +113,7 @@
     },
     {
       "source": "rumah123",
-      "count": 122,
+      "count": 202,
       "errors": [],
       "ok": true
     },
@@ -142,6 +143,6 @@
     }
   },
   "errors": [],
-  "storedCount": 1882,
-  "runId": 167
+  "storedCount": 1962,
+  "runId": 168
 }
