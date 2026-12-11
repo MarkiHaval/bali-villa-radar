@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-11T12:13:30.186Z",
-  "startedAt": "2026-12-11T12:13:03.191Z",
-  "durationMs": 26995,
+  "generatedAt": "2026-12-11T13:14:01.233Z",
+  "startedAt": "2026-12-11T13:13:34.828Z",
+  "durationMs": 26405,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1748,
-    "villas": 1167,
+    "total": 1825,
+    "villas": 1246,
     "hotels": 46,
-    "guesthouses": 535,
-    "monthly": 832,
+    "guesthouses": 533,
+    "monthly": 839,
     "nightly": 84,
-    "images": 16959,
-    "areas": 46
+    "images": 17265,
+    "areas": 47
   },
   "areas": [
     "Amed",
@@ -56,6 +56,7 @@
     "Sidemen",
     "Sunset Road",
     "Taman Griya",
+    "Tanjung Benoa",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -106,13 +107,13 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 535,
+      "count": 533,
       "errors": [],
       "ok": true
     },
     {
       "source": "rumah123",
-      "count": 124,
+      "count": 204,
       "errors": [],
       "ok": true
     },
@@ -142,6 +143,6 @@
     }
   },
   "errors": [],
-  "storedCount": 1891,
-  "runId": 177
+  "storedCount": 1969,
+  "runId": 178
 }
