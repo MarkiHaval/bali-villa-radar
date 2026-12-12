@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-11T14:18:09.915Z",
-  "startedAt": "2026-12-11T14:17:39.232Z",
-  "durationMs": 30683,
+  "generatedAt": "2026-12-12T16:22:27.855Z",
+  "startedAt": "2026-12-12T16:20:33.082Z",
+  "durationMs": 114773,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1767,
-    "villas": 1187,
+    "total": 1824,
+    "villas": 1242,
     "hotels": 46,
-    "guesthouses": 534,
-    "monthly": 833,
+    "guesthouses": 536,
+    "monthly": 831,
     "nightly": 84,
-    "images": 17039,
+    "images": 17179,
     "areas": 46
   },
   "areas": [
@@ -47,7 +47,6 @@
     "Padang-padang",
     "Pandawa",
     "Pecatu",
-    "Penestanan",
     "Puri Gading",
     "Sanur",
     "Sanur Beach",
@@ -56,6 +55,7 @@
     "Sidemen",
     "Sunset Road",
     "Taman Griya",
+    "Tanjung Benoa",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -76,7 +76,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 494,
+      "count": 509,
       "errors": [],
       "ok": true
     },
@@ -106,13 +106,13 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 534,
+      "count": 536,
       "errors": [],
       "ok": true
     },
     {
       "source": "rumah123",
-      "count": 144,
+      "count": 204,
       "errors": [],
       "ok": true
     },
@@ -124,24 +124,24 @@
     }
   ],
   "enrichment": {
-    "enriched": 494,
+    "enriched": 509,
     "errors": [],
-    "candidates": 494,
-    "cacheHits": 494,
-    "refreshCandidates": 0,
+    "candidates": 509,
+    "cacheHits": 447,
+    "refreshCandidates": 72,
     "refreshLimit": 80,
-    "browserRendered": 0,
+    "browserRendered": 72,
     "baliCoconutLiving": {
       "enriched": 257,
       "errors": [],
       "candidates": 257,
       "cacheHits": 257,
-      "refreshCandidates": 0,
+      "refreshCandidates": 257,
       "refreshLimit": 120,
-      "refreshed": 0
+      "refreshed": 120
     }
   },
   "errors": [],
-  "storedCount": 1910,
-  "runId": 179
+  "storedCount": 1987,
+  "runId": 181
 }
