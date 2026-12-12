@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-12T16:22:27.855Z",
-  "startedAt": "2026-12-12T16:20:33.082Z",
-  "durationMs": 114773,
+  "generatedAt": "2026-12-12T17:23:13.848Z",
+  "startedAt": "2026-12-12T17:22:32.912Z",
+  "durationMs": 40936,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1824,
-    "villas": 1242,
+    "total": 1763,
+    "villas": 1182,
     "hotels": 46,
-    "guesthouses": 536,
-    "monthly": 831,
+    "guesthouses": 535,
+    "monthly": 826,
     "nightly": 84,
-    "images": 17179,
-    "areas": 46
+    "images": 16954,
+    "areas": 45
   },
   "areas": [
     "Amed",
@@ -55,7 +55,6 @@
     "Sidemen",
     "Sunset Road",
     "Taman Griya",
-    "Tanjung Benoa",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -106,13 +105,13 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 536,
+      "count": 535,
       "errors": [],
       "ok": true
     },
     {
       "source": "rumah123",
-      "count": 204,
+      "count": 144,
       "errors": [],
       "ok": true
     },
@@ -127,21 +126,21 @@
     "enriched": 509,
     "errors": [],
     "candidates": 509,
-    "cacheHits": 447,
-    "refreshCandidates": 72,
+    "cacheHits": 509,
+    "refreshCandidates": 0,
     "refreshLimit": 80,
-    "browserRendered": 72,
+    "browserRendered": 0,
     "baliCoconutLiving": {
       "enriched": 257,
       "errors": [],
       "candidates": 257,
       "cacheHits": 257,
-      "refreshCandidates": 257,
+      "refreshCandidates": 137,
       "refreshLimit": 120,
       "refreshed": 120
     }
   },
   "errors": [],
-  "storedCount": 1987,
-  "runId": 181
+  "storedCount": 1926,
+  "runId": 182
 }
