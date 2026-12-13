@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-13T22:27:46.548Z",
-  "startedAt": "2026-12-13T22:27:16.604Z",
-  "durationMs": 29944,
+  "generatedAt": "2026-12-13T23:28:17.299Z",
+  "startedAt": "2026-12-13T23:27:51.079Z",
+  "durationMs": 26220,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1801,
-    "villas": 1221,
+    "total": 1841,
+    "villas": 1261,
     "hotels": 46,
     "guesthouses": 534,
-    "monthly": 826,
+    "monthly": 833,
     "nightly": 84,
-    "images": 17108,
-    "areas": 44
+    "images": 17262,
+    "areas": 45
   },
   "areas": [
     "Amed",
@@ -54,6 +54,7 @@
     "Sidemen",
     "Sunset Road",
     "Taman Griya",
+    "Tanjung Benoa",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -86,9 +87,35 @@
     },
     {
       "source": "bali-hotels-association",
-      "count": 46,
-      "errors": [],
-      "ok": true
+      "count": 0,
+      "errors": [
+        {
+          "source": "bali-hotels-association",
+          "area": "Uluwatu",
+          "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=uluwatu"
+        },
+        {
+          "source": "bali-hotels-association",
+          "area": "Jimbaran",
+          "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=jimbaran"
+        },
+        {
+          "source": "bali-hotels-association",
+          "area": "Nusa Dua",
+          "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=nusadua"
+        },
+        {
+          "source": "bali-hotels-association",
+          "area": "Sanur",
+          "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=sanur"
+        },
+        {
+          "source": "bali-hotels-association",
+          "area": "Kuta",
+          "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=kuta"
+        }
+      ],
+      "ok": false
     },
     {
       "source": "bali-family-villas",
@@ -110,7 +137,7 @@
     },
     {
       "source": "rumah123",
-      "count": 183,
+      "count": 223,
       "errors": [],
       "ok": true
     },
@@ -139,7 +166,33 @@
       "refreshed": 0
     }
   },
-  "errors": [],
-  "storedCount": 1964,
-  "runId": 193
+  "errors": [
+    {
+      "source": "bali-hotels-association",
+      "area": "Uluwatu",
+      "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=uluwatu"
+    },
+    {
+      "source": "bali-hotels-association",
+      "area": "Jimbaran",
+      "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=jimbaran"
+    },
+    {
+      "source": "bali-hotels-association",
+      "area": "Nusa Dua",
+      "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=nusadua"
+    },
+    {
+      "source": "bali-hotels-association",
+      "area": "Sanur",
+      "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=sanur"
+    },
+    {
+      "source": "bali-hotels-association",
+      "area": "Kuta",
+      "message": "502 Bad Gateway for https://www.balihotelsassociation.com/our-hotel-and-resorts/?location=kuta"
+    }
+  ],
+  "storedCount": 1958,
+  "runId": 194
 }
