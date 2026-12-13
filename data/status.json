@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-13T21:27:11.683Z",
-  "startedAt": "2026-12-13T21:26:01.640Z",
-  "durationMs": 70043,
+  "generatedAt": "2026-12-13T22:27:46.548Z",
+  "startedAt": "2026-12-13T22:27:16.604Z",
+  "durationMs": 29944,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1840,
-    "villas": 1261,
+    "total": 1801,
+    "villas": 1221,
     "hotels": 46,
-    "guesthouses": 533,
-    "monthly": 833,
+    "guesthouses": 534,
+    "monthly": 826,
     "nightly": 84,
-    "images": 17261,
-    "areas": 46
+    "images": 17108,
+    "areas": 44
   },
   "areas": [
     "Amed",
@@ -33,7 +33,6 @@
     "Kintamani",
     "Kuta",
     "Kutuh",
-    "Laksmana",
     "Legian",
     "Legian City Center",
     "Lovina",
@@ -55,7 +54,6 @@
     "Sidemen",
     "Sunset Road",
     "Taman Griya",
-    "Tanjung Benoa",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -106,13 +104,13 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 533,
+      "count": 534,
       "errors": [],
       "ok": true
     },
     {
       "source": "rumah123",
-      "count": 223,
+      "count": 183,
       "errors": [],
       "ok": true
     },
@@ -142,6 +140,6 @@
     }
   },
   "errors": [],
-  "storedCount": 2003,
-  "runId": 192
+  "storedCount": 1964,
+  "runId": 193
 }
