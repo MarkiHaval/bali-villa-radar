@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T15:07:07.650Z",
-  "startedAt": "2026-12-13T15:06:12.176Z",
-  "durationMs": 55474,
+  "generatedAt": "2026-12-13T16:10:49.106Z",
+  "startedAt": "2026-12-13T16:07:16.612Z",
+  "durationMs": 212494,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1841,
@@ -70,9 +70,17 @@
     },
     {
       "source": "bali-coconut-living",
-      "count": 257,
-      "errors": [],
-      "ok": true
+      "count": 243,
+      "errors": [
+        {
+          "source": "bali-coconut-living",
+          "area": "Sanur",
+          "ref": "yearly",
+          "page": 7,
+          "message": "fetch failed"
+        }
+      ],
+      "ok": false
     },
     {
       "source": "bali-villa-hub",
@@ -112,15 +120,42 @@
     },
     {
       "source": "rumah123",
-      "count": 224,
-      "errors": [],
-      "ok": true
+      "count": 74,
+      "errors": [
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
+          "message": "fetch failed"
+        },
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1",
+          "message": "fetch failed"
+        },
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1",
+          "message": "fetch failed"
+        },
+        {
+          "source": "rumah123",
+          "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
+          "message": "fetch failed"
+        }
+      ],
+      "ok": false
     },
     {
       "source": "bali-long-term-rentals",
-      "count": 26,
-      "errors": [],
-      "ok": true
+      "count": 25,
+      "errors": [
+        {
+          "source": "bali-long-term-rentals",
+          "url": "https://www.balilongtermrentals.com/area/uluwatu/",
+          "message": "fetch failed"
+        }
+      ],
+      "ok": false
     }
   ],
   "enrichment": {
@@ -128,20 +163,53 @@
     "errors": [],
     "candidates": 509,
     "cacheHits": 509,
-    "refreshCandidates": 1,
+    "refreshCandidates": 0,
     "refreshLimit": 80,
-    "browserRendered": 1,
+    "browserRendered": 0,
     "baliCoconutLiving": {
-      "enriched": 257,
+      "enriched": 500,
       "errors": [],
-      "candidates": 257,
-      "cacheHits": 257,
+      "candidates": 500,
+      "cacheHits": 500,
       "refreshCandidates": 0,
       "refreshLimit": 120,
       "refreshed": 0
     }
   },
-  "errors": [],
-  "storedCount": 2005,
-  "runId": 186
+  "errors": [
+    {
+      "source": "bali-coconut-living",
+      "area": "Sanur",
+      "ref": "yearly",
+      "page": 7,
+      "message": "fetch failed"
+    },
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
+      "message": "fetch failed"
+    },
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1",
+      "message": "fetch failed"
+    },
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1",
+      "message": "fetch failed"
+    },
+    {
+      "source": "rumah123",
+      "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-long-term-rentals",
+      "url": "https://www.balilongtermrentals.com/area/uluwatu/",
+      "message": "fetch failed"
+    }
+  ],
+  "storedCount": 1840,
+  "runId": 187
 }
