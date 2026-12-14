@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-14T20:24:48.794Z",
-  "startedAt": "2026-12-14T20:23:37.910Z",
-  "durationMs": 70885,
+  "generatedAt": "2026-12-14T21:25:51.894Z",
+  "startedAt": "2026-12-14T21:24:55.666Z",
+  "durationMs": 56228,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1844,
+    "total": 1843,
     "villas": 1258,
     "hotels": 46,
-    "guesthouses": 540,
+    "guesthouses": 539,
     "monthly": 836,
     "nightly": 84,
-    "images": 17254,
+    "images": 17253,
     "areas": 45
   },
   "areas": [
@@ -105,7 +105,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 540,
+      "count": 539,
       "errors": [],
       "ok": true
     },
@@ -163,9 +163,9 @@
     "errors": [],
     "candidates": 509,
     "cacheHits": 509,
-    "refreshCandidates": 55,
+    "refreshCandidates": 7,
     "refreshLimit": 80,
-    "browserRendered": 55,
+    "browserRendered": 7,
     "baliCoconutLiving": {
       "enriched": 258,
       "errors": [],
@@ -213,6 +213,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1784,
-  "runId": 214
+  "storedCount": 1783,
+  "runId": 215
 }
