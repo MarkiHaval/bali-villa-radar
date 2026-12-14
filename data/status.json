@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T01:29:25.840Z",
-  "startedAt": "2026-12-14T01:28:53.408Z",
-  "durationMs": 32432,
+  "generatedAt": "2026-12-14T02:30:01.722Z",
+  "startedAt": "2026-12-14T02:29:30.371Z",
+  "durationMs": 31351,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1841,
+    "total": 1843,
     "villas": 1261,
     "hotels": 46,
-    "guesthouses": 534,
+    "guesthouses": 536,
     "monthly": 834,
     "nightly": 84,
-    "images": 17262,
-    "areas": 45
+    "images": 17264,
+    "areas": 46
   },
   "areas": [
     "Amed",
@@ -33,6 +33,7 @@
     "Kintamani",
     "Kuta",
     "Kutuh",
+    "Laksmana",
     "Legian",
     "Legian City Center",
     "Lovina",
@@ -105,7 +106,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 534,
+      "count": 536,
       "errors": [],
       "ok": true
     },
@@ -141,6 +142,6 @@
     }
   },
   "errors": [],
-  "storedCount": 2004,
-  "runId": 196
+  "storedCount": 2006,
+  "runId": 197
 }
