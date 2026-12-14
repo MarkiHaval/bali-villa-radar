@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-14T10:37:49.353Z",
-  "startedAt": "2026-12-14T10:36:33.215Z",
-  "durationMs": 76138,
+  "generatedAt": "2026-12-14T11:43:08.393Z",
+  "startedAt": "2026-12-14T11:37:55.989Z",
+  "durationMs": 312404,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1842,
-    "villas": 1258,
+    "total": 1796,
+    "villas": 1212,
     "hotels": 46,
     "guesthouses": 538,
-    "monthly": 836,
+    "monthly": 791,
     "nightly": 84,
-    "images": 17238,
+    "images": 16378,
     "areas": 45
   },
   "areas": [
@@ -69,13 +69,28 @@
     },
     {
       "source": "bali-coconut-living",
-      "count": 258,
-      "errors": [],
-      "ok": true
+      "count": 232,
+      "errors": [
+        {
+          "source": "bali-coconut-living",
+          "area": "Jimbaran",
+          "ref": "yearly",
+          "page": 2,
+          "message": "This operation was aborted"
+        },
+        {
+          "source": "bali-coconut-living",
+          "area": "Nusa Dua",
+          "ref": "monthly",
+          "page": 1,
+          "message": "fetch failed"
+        }
+      ],
+      "ok": false
     },
     {
       "source": "bali-villa-hub",
-      "count": 509,
+      "count": 457,
       "errors": [],
       "ok": true
     },
@@ -159,24 +174,79 @@
     }
   ],
   "enrichment": {
-    "enriched": 509,
+    "enriched": 457,
     "errors": [],
-    "candidates": 509,
-    "cacheHits": 509,
+    "candidates": 457,
+    "cacheHits": 457,
     "refreshCandidates": 0,
     "refreshLimit": 80,
     "browserRendered": 0,
     "baliCoconutLiving": {
-      "enriched": 258,
-      "errors": [],
-      "candidates": 258,
-      "cacheHits": 258,
-      "refreshCandidates": 0,
+      "enriched": 483,
+      "errors": [
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/6655-V003-6165/Villa-Champa-Telu",
+          "message": "This operation was aborted"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/2010-V003-1961/Villa-Gandalf-Nusa-Dua",
+          "message": "This operation was aborted"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/4280-V003-3956/Villa-Nusa-1",
+          "message": "522 <none> for https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/4280-V003-3956/Villa-Nusa-1"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/5421-V003-4995/Villa-Sinaloa",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/5000-V003-4590/Villa-Dharmawangsa",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/6617-V003-6127/Plagoo-Apartment-1",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/6618-V009-6128/Plagoo-Apartment-2",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/2428-V013-2365/Villa-Joya",
+          "message": "fetch failed"
+        }
+      ],
+      "candidates": 490,
+      "cacheHits": 480,
+      "refreshCandidates": 11,
       "refreshLimit": 120,
-      "refreshed": 0
+      "refreshed": 11
     }
   },
   "errors": [
+    {
+      "source": "bali-coconut-living",
+      "area": "Jimbaran",
+      "ref": "yearly",
+      "page": 2,
+      "message": "This operation was aborted"
+    },
+    {
+      "source": "bali-coconut-living",
+      "area": "Nusa Dua",
+      "ref": "monthly",
+      "page": 1,
+      "message": "fetch failed"
+    },
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
@@ -211,8 +281,48 @@
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/6655-V003-6165/Villa-Champa-Telu",
+      "message": "This operation was aborted"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/2010-V003-1961/Villa-Gandalf-Nusa-Dua",
+      "message": "This operation was aborted"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/4280-V003-3956/Villa-Nusa-1",
+      "message": "522 <none> for https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/4280-V003-3956/Villa-Nusa-1"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/5421-V003-4995/Villa-Sinaloa",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/5000-V003-4590/Villa-Dharmawangsa",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/6617-V003-6127/Plagoo-Apartment-1",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/6618-V009-6128/Plagoo-Apartment-2",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/2428-V013-2365/Villa-Joya",
+      "message": "fetch failed"
     }
   ],
-  "storedCount": 1782,
-  "runId": 205
+  "storedCount": 1704,
+  "runId": 206
 }
