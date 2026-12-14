@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-14T07:34:22.223Z",
-  "startedAt": "2026-12-14T07:33:29.420Z",
-  "durationMs": 52803,
+  "generatedAt": "2026-12-14T08:35:15.277Z",
+  "startedAt": "2026-12-14T08:34:31.922Z",
+  "durationMs": 43355,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1844,
-    "villas": 1260,
+    "total": 1842,
+    "villas": 1259,
     "hotels": 46,
-    "guesthouses": 538,
+    "guesthouses": 537,
     "monthly": 836,
     "nightly": 84,
-    "images": 17240,
+    "images": 17238,
     "areas": 45
   },
   "areas": [
@@ -105,7 +105,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 538,
+      "count": 537,
       "errors": [],
       "ok": true
     },
@@ -153,7 +153,7 @@
     },
     {
       "source": "bali-long-term-rentals",
-      "count": 26,
+      "count": 25,
       "errors": [],
       "ok": true
     }
@@ -170,10 +170,10 @@
       "enriched": 258,
       "errors": [],
       "candidates": 258,
-      "cacheHits": 257,
-      "refreshCandidates": 1,
+      "cacheHits": 258,
+      "refreshCandidates": 0,
       "refreshLimit": 120,
-      "refreshed": 1
+      "refreshed": 0
     }
   },
   "errors": [
@@ -213,6 +213,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1784,
-  "runId": 202
+  "storedCount": 1782,
+  "runId": 203
 }
