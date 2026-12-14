@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-14T06:33:23.254Z",
-  "startedAt": "2026-12-14T06:32:07.878Z",
-  "durationMs": 75376,
+  "generatedAt": "2026-12-14T07:34:22.223Z",
+  "startedAt": "2026-12-14T07:33:29.420Z",
+  "durationMs": 52803,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1843,
-    "villas": 1259,
+    "total": 1844,
+    "villas": 1260,
     "hotels": 46,
     "guesthouses": 538,
-    "monthly": 835,
+    "monthly": 836,
     "nightly": 84,
-    "images": 17230,
+    "images": 17240,
     "areas": 45
   },
   "areas": [
@@ -69,7 +69,7 @@
     },
     {
       "source": "bali-coconut-living",
-      "count": 257,
+      "count": 258,
       "errors": [],
       "ok": true
     },
@@ -81,14 +81,9 @@
     },
     {
       "source": "villa-finder",
-      "count": 0,
-      "errors": [
-        {
-          "source": "villa-finder",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 18,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "bali-hotels-association",
@@ -121,12 +116,12 @@
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
-          "message": "fetch failed"
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
         },
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-          "message": "fetch failed"
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
         },
         {
           "source": "rumah123",
@@ -151,27 +146,16 @@
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
-          "message": "fetch failed"
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
         }
       ],
       "ok": false
     },
     {
       "source": "bali-long-term-rentals",
-      "count": 17,
-      "errors": [
-        {
-          "source": "bali-long-term-rentals",
-          "url": "https://www.balilongtermrentals.com/area/uluwatu/",
-          "message": "fetch failed"
-        },
-        {
-          "source": "bali-long-term-rentals",
-          "url": "https://www.balilongtermrentals.com/area/ungasan/",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 26,
+      "errors": [],
+      "ok": true
     }
   ],
   "enrichment": {
@@ -183,29 +167,25 @@
     "refreshLimit": 80,
     "browserRendered": 0,
     "baliCoconutLiving": {
-      "enriched": 257,
+      "enriched": 258,
       "errors": [],
-      "candidates": 257,
+      "candidates": 258,
       "cacheHits": 257,
-      "refreshCandidates": 0,
+      "refreshCandidates": 1,
       "refreshLimit": 120,
-      "refreshed": 0
+      "refreshed": 1
     }
   },
   "errors": [
     {
-      "source": "villa-finder",
-      "message": "fetch failed"
-    },
-    {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
-      "message": "fetch failed"
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
     },
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-      "message": "fetch failed"
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
     },
     {
       "source": "rumah123",
@@ -230,19 +210,9 @@
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-long-term-rentals",
-      "url": "https://www.balilongtermrentals.com/area/uluwatu/",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-long-term-rentals",
-      "url": "https://www.balilongtermrentals.com/area/ungasan/",
-      "message": "fetch failed"
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1756,
-  "runId": 201
+  "storedCount": 1784,
+  "runId": 202
 }
