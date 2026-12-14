@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-14T16:06:11.225Z",
-  "startedAt": "2026-12-14T16:02:18.840Z",
-  "durationMs": 232385,
+  "generatedAt": "2026-12-14T17:12:55.882Z",
+  "startedAt": "2026-12-14T17:06:25.915Z",
+  "durationMs": 389967,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1843,
-    "villas": 1258,
+    "total": 1736,
+    "villas": 1150,
     "hotels": 46,
-    "guesthouses": 539,
-    "monthly": 837,
+    "guesthouses": 540,
+    "monthly": 758,
     "nightly": 84,
-    "images": 17247,
+    "images": 15859,
     "areas": 45
   },
   "areas": [
@@ -63,7 +63,7 @@
   "sources": [
     {
       "source": "bali-home-immo",
-      "count": 309,
+      "count": 304,
       "errors": [
         {
           "source": "bali-home-immo",
@@ -82,13 +82,19 @@
           "area": "monthly/pandawa",
           "page": 1,
           "message": "fetch failed"
+        },
+        {
+          "source": "bali-home-immo",
+          "area": "monthly/jimbaran",
+          "page": 1,
+          "message": "fetch failed"
         }
       ],
       "ok": false
     },
     {
       "source": "bali-coconut-living",
-      "count": 209,
+      "count": 133,
       "errors": [
         {
           "source": "bali-coconut-living",
@@ -103,21 +109,29 @@
           "ref": "yearly",
           "page": 1,
           "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living",
+          "area": "Jimbaran",
+          "ref": "monthly",
+          "page": 1,
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living",
+          "area": "Jimbaran",
+          "ref": "yearly",
+          "page": 1,
+          "message": "fetch failed"
         }
       ],
       "ok": false
     },
     {
       "source": "bali-villa-hub",
-      "count": 449,
-      "errors": [
-        {
-          "source": "bali-villa-hub",
-          "category": "long-term-villa-rentals-ungasan",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 497,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "villa-finder",
@@ -138,29 +152,19 @@
     },
     {
       "source": "bali-family-villas",
-      "count": 0,
-      "errors": [
-        {
-          "source": "bali-family-villas",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 22,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "bali-luxury-villas",
-      "count": 0,
-      "errors": [
-        {
-          "source": "bali-luxury-villas",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 7,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "booking-guesthouses",
-      "count": 539,
+      "count": 540,
       "errors": [],
       "ok": true
     },
@@ -186,29 +190,29 @@
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1",
-          "message": "fetch failed"
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1"
         },
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1"
+          "message": "fetch failed"
         },
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1"
+          "message": "fetch failed"
         },
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
+          "message": "fetch failed"
         }
       ],
       "ok": false
     },
     {
       "source": "bali-long-term-rentals",
-      "count": 8,
+      "count": 9,
       "errors": [
         {
           "source": "bali-long-term-rentals",
@@ -224,32 +228,118 @@
           "source": "bali-long-term-rentals",
           "url": "https://www.balilongtermrentals.com/area/jimbaran/",
           "message": "fetch failed"
-        },
-        {
-          "source": "bali-long-term-rentals",
-          "url": "https://www.balilongtermrentals.com/area/bingin/",
-          "message": "fetch failed"
         }
       ],
       "ok": false
     }
   ],
   "enrichment": {
-    "enriched": 958,
+    "enriched": 497,
     "errors": [],
-    "candidates": 958,
-    "cacheHits": 958,
-    "refreshCandidates": 60,
+    "candidates": 497,
+    "cacheHits": 497,
+    "refreshCandidates": 53,
     "refreshLimit": 80,
-    "browserRendered": 31,
+    "browserRendered": 53,
     "baliCoconutLiving": {
-      "enriched": 467,
-      "errors": [],
-      "candidates": 467,
-      "cacheHits": 467,
-      "refreshCandidates": 0,
+      "enriched": 342,
+      "errors": [
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Jimbaran/5814-V013-5373/Manhattan-Villa-Ungasan",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Jimbaran/3317-V014-3152/Villa-Kimi-2",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Jimbaran/2424-V013-2361/Pineberry-Villa-2",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Sanur/5780-V012-5339/Villa-Welas-Asih-Sanur",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Sanur/6707-V012-6217/Villa-Manyar-Sanur",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Sanur/5719-V012-5280/Villa-Hangtuah-2",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Sanur/6122-V012-5662/Villa-Carolina",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/6004-V005-5549/Villa-Season-2",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Sanur/2371-V012-2314/Villa-Lokasari-7",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Sanur/6778-V012-6287/Villa-Manyar-Sanur2",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Jimbaran/6794-V013-6302/Villa-Brandon",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Nusa-Dua/6656-V003-6166/Villa-Champa-Enem",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Jimbaran/5453-V013-5026/Villa-Tidar-2",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Jimbaran/6006-V005-5551/Villa-Maiden",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Jimbaran/5983-V013-5531/Villa-Ruro",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Jimbaran/2302-V013-2248/Villa-Camar",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Jimbaran/6665-V013-6175/Villa-Ariska",
+          "message": "fetch failed"
+        },
+        {
+          "source": "bali-coconut-living-detail",
+          "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Nusa-Dua/6655-V003-6165/Villa-Champa-Telu",
+          "message": "fetch failed"
+        }
+      ],
+      "candidates": 342,
+      "cacheHits": 342,
+      "refreshCandidates": 155,
       "refreshLimit": 120,
-      "refreshed": 0
+      "refreshed": 120
     }
   },
   "errors": [
@@ -272,6 +362,12 @@
       "message": "fetch failed"
     },
     {
+      "source": "bali-home-immo",
+      "area": "monthly/jimbaran",
+      "page": 1,
+      "message": "fetch failed"
+    },
+    {
       "source": "bali-coconut-living",
       "area": "Uluwatu",
       "ref": "monthly",
@@ -286,20 +382,21 @@
       "message": "fetch failed"
     },
     {
-      "source": "bali-villa-hub",
-      "category": "long-term-villa-rentals-ungasan",
+      "source": "bali-coconut-living",
+      "area": "Jimbaran",
+      "ref": "monthly",
+      "page": 1,
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living",
+      "area": "Jimbaran",
+      "ref": "yearly",
+      "page": 1,
       "message": "fetch failed"
     },
     {
       "source": "villa-finder",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-family-villas",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-luxury-villas",
       "message": "fetch failed"
     },
     {
@@ -320,22 +417,22 @@
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1",
-      "message": "fetch failed"
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1"
     },
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1"
+      "message": "fetch failed"
     },
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1"
+      "message": "fetch failed"
     },
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
+      "message": "fetch failed"
     },
     {
       "source": "bali-long-term-rentals",
@@ -353,11 +450,96 @@
       "message": "fetch failed"
     },
     {
-      "source": "bali-long-term-rentals",
-      "url": "https://www.balilongtermrentals.com/area/bingin/",
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Jimbaran/5814-V013-5373/Manhattan-Villa-Ungasan",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Jimbaran/3317-V014-3152/Villa-Kimi-2",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Jimbaran/2424-V013-2361/Pineberry-Villa-2",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Sanur/5780-V012-5339/Villa-Welas-Asih-Sanur",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Sanur/6707-V012-6217/Villa-Manyar-Sanur",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Sanur/5719-V012-5280/Villa-Hangtuah-2",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Sanur/6122-V012-5662/Villa-Carolina",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Nusa-Dua/6004-V005-5549/Villa-Season-2",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Sanur/2371-V012-2314/Villa-Lokasari-7",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Sanur/6778-V012-6287/Villa-Manyar-Sanur2",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Jimbaran/6794-V013-6302/Villa-Brandon",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Nusa-Dua/6656-V003-6166/Villa-Champa-Enem",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Jimbaran/5453-V013-5026/Villa-Tidar-2",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-yearly-rental/Jimbaran/6006-V005-5551/Villa-Maiden",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Jimbaran/5983-V013-5531/Villa-Ruro",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Jimbaran/2302-V013-2248/Villa-Camar",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Jimbaran/6665-V013-6175/Villa-Ariska",
+      "message": "fetch failed"
+    },
+    {
+      "source": "bali-coconut-living-detail",
+      "url": "https://balicoconutliving.com/bali-villa-monthly-rental/Nusa-Dua/6655-V003-6165/Villa-Champa-Telu",
       "message": "fetch failed"
     }
   ],
-  "storedCount": 1560,
-  "runId": 210
+  "storedCount": 1558,
+  "runId": 211
 }
