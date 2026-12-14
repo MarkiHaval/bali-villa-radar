@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-14T09:36:23.743Z",
-  "startedAt": "2026-12-14T09:35:22.413Z",
-  "durationMs": 61330,
+  "generatedAt": "2026-12-14T10:37:49.353Z",
+  "startedAt": "2026-12-14T10:36:33.215Z",
+  "durationMs": 76138,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1835,
-    "villas": 1251,
+    "total": 1842,
+    "villas": 1258,
     "hotels": 46,
     "guesthouses": 538,
-    "monthly": 829,
+    "monthly": 836,
     "nightly": 84,
-    "images": 17107,
+    "images": 17238,
     "areas": 45
   },
   "areas": [
@@ -75,7 +75,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 501,
+      "count": 509,
       "errors": [],
       "ok": true
     },
@@ -141,7 +141,7 @@
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1",
-          "message": "fetch failed"
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1"
         },
         {
           "source": "rumah123",
@@ -159,10 +159,10 @@
     }
   ],
   "enrichment": {
-    "enriched": 501,
+    "enriched": 509,
     "errors": [],
-    "candidates": 501,
-    "cacheHits": 501,
+    "candidates": 509,
+    "cacheHits": 509,
     "refreshCandidates": 0,
     "refreshLimit": 80,
     "browserRendered": 0,
@@ -205,7 +205,7 @@
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1",
-      "message": "fetch failed"
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/jimbaran/rumah/?sort=posted-desc&page=1"
     },
     {
       "source": "rumah123",
@@ -213,6 +213,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1774,
-  "runId": 204
+  "storedCount": 1782,
+  "runId": 205
 }
