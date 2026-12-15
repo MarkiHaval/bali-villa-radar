@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T00:28:19.650Z",
-  "startedAt": "2026-12-15T00:27:32.791Z",
-  "durationMs": 46859,
+  "generatedAt": "2026-12-15T01:29:33.478Z",
+  "startedAt": "2026-12-15T01:28:27.305Z",
+  "durationMs": 66173,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1844,
@@ -10,8 +10,8 @@
     "guesthouses": 540,
     "monthly": 836,
     "nightly": 84,
-    "images": 17254,
-    "areas": 45
+    "images": 17244,
+    "areas": 46
   },
   "areas": [
     "Amed",
@@ -33,6 +33,7 @@
     "Kintamani",
     "Kuta",
     "Kutuh",
+    "Laksmana",
     "Legian",
     "Legian City Center",
     "Lovina",
@@ -63,7 +64,7 @@
   "sources": [
     {
       "source": "bali-home-immo",
-      "count": 360,
+      "count": 359,
       "errors": [],
       "ok": true
     },
@@ -213,6 +214,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1784,
-  "runId": 218
+  "storedCount": 1783,
+  "runId": 219
 }
