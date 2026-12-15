@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-15T13:06:06.210Z",
-  "startedAt": "2026-12-15T13:03:05.957Z",
-  "durationMs": 180253,
+  "generatedAt": "2026-12-15T14:07:09.915Z",
+  "startedAt": "2026-12-15T14:06:16.234Z",
+  "durationMs": 53681,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1766,
-    "villas": 1180,
+    "total": 1844,
+    "villas": 1258,
     "hotels": 46,
     "guesthouses": 540,
-    "monthly": 761,
+    "monthly": 837,
     "nightly": 84,
-    "images": 15895,
+    "images": 17238,
     "areas": 46
   },
   "areas": [
@@ -76,7 +76,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 413,
+      "count": 509,
       "errors": [],
       "ok": true
     },
@@ -117,7 +117,7 @@
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
-          "message": "fetch failed"
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
         },
         {
           "source": "rumah123",
@@ -147,7 +147,7 @@
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
-          "message": "fetch failed"
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
         }
       ],
       "ok": false
@@ -160,13 +160,13 @@
     }
   ],
   "enrichment": {
-    "enriched": 413,
+    "enriched": 509,
     "errors": [],
-    "candidates": 413,
-    "cacheHits": 413,
-    "refreshCandidates": 0,
+    "candidates": 509,
+    "cacheHits": 509,
+    "refreshCandidates": 1,
     "refreshLimit": 80,
-    "browserRendered": 0,
+    "browserRendered": 1,
     "baliCoconutLiving": {
       "enriched": 258,
       "errors": [],
@@ -181,7 +181,7 @@
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
-      "message": "fetch failed"
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
     },
     {
       "source": "rumah123",
@@ -211,9 +211,9 @@
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1",
-      "message": "fetch failed"
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1688,
-  "runId": 230
+  "storedCount": 1784,
+  "runId": 231
 }
