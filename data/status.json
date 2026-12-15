@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T04:50:54.234Z",
-  "startedAt": "2026-12-15T04:50:11.386Z",
-  "durationMs": 42848,
+  "generatedAt": "2026-12-15T05:51:51.434Z",
+  "startedAt": "2026-12-15T05:51:01.959Z",
+  "durationMs": 49475,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1846,
@@ -164,9 +164,9 @@
     "errors": [],
     "candidates": 509,
     "cacheHits": 509,
-    "refreshCandidates": 0,
+    "refreshCandidates": 16,
     "refreshLimit": 80,
-    "browserRendered": 0,
+    "browserRendered": 16,
     "baliCoconutLiving": {
       "enriched": 258,
       "errors": [],
@@ -215,5 +215,5 @@
     }
   ],
   "storedCount": 1784,
-  "runId": 222
+  "runId": 223
 }
