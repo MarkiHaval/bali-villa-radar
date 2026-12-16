@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T11:31:05.730Z",
-  "startedAt": "2026-12-16T11:29:58.614Z",
-  "durationMs": 67116,
+  "generatedAt": "2026-12-16T12:35:00.313Z",
+  "startedAt": "2026-12-16T12:31:13.171Z",
+  "durationMs": 227142,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1802,
-    "villas": 1213,
+    "total": 1765,
+    "villas": 1169,
     "hotels": 46,
-    "guesthouses": 543,
-    "monthly": 793,
+    "guesthouses": 550,
+    "monthly": 750,
     "nightly": 84,
-    "images": 16441,
+    "images": 15763,
     "areas": 46
   },
   "areas": [
@@ -76,7 +76,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 457,
+      "count": 401,
       "errors": [],
       "ok": true
     },
@@ -106,9 +106,45 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 543,
-      "errors": [],
-      "ok": true
+      "count": 333,
+      "errors": [
+        {
+          "source": "booking-guesthouses",
+          "area": "Uluwatu",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Nusa Penida",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Sanur",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Jimbaran",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Sidemen",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Kuta",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Munduk",
+          "message": "parsed zero listings"
+        }
+      ],
+      "ok": false
     },
     {
       "source": "rumah123",
@@ -160,10 +196,10 @@
     }
   ],
   "enrichment": {
-    "enriched": 457,
+    "enriched": 401,
     "errors": [],
-    "candidates": 457,
-    "cacheHits": 457,
+    "candidates": 401,
+    "cacheHits": 401,
     "refreshCandidates": 0,
     "refreshLimit": 80,
     "browserRendered": 0,
@@ -178,6 +214,41 @@
     }
   },
   "errors": [
+    {
+      "source": "booking-guesthouses",
+      "area": "Uluwatu",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Nusa Penida",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Sanur",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Jimbaran",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Sidemen",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Kuta",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Munduk",
+      "message": "parsed zero listings"
+    },
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
@@ -214,6 +285,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1737,
-  "runId": 243
+  "storedCount": 1471,
+  "runId": 244
 }
