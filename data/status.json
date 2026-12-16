@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-16T12:35:00.313Z",
-  "startedAt": "2026-12-16T12:31:13.171Z",
-  "durationMs": 227142,
+  "generatedAt": "2026-12-16T13:36:15.176Z",
+  "startedAt": "2026-12-16T13:35:12.476Z",
+  "durationMs": 62700,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1765,
-    "villas": 1169,
+    "total": 1770,
+    "villas": 1226,
     "hotels": 46,
-    "guesthouses": 550,
-    "monthly": 750,
+    "guesthouses": 498,
+    "monthly": 806,
     "nightly": 84,
-    "images": 15763,
-    "areas": 46
+    "images": 16708,
+    "areas": 45
   },
   "areas": [
     "Amed",
@@ -28,7 +28,6 @@
     "Echo Beach",
     "Jimbaran",
     "Kampial",
-    "Kartika Plaza",
     "Kedonganan",
     "Kintamani",
     "Kuta",
@@ -76,7 +75,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 401,
+      "count": 471,
       "errors": [],
       "ok": true
     },
@@ -106,18 +105,8 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 333,
+      "count": 393,
       "errors": [
-        {
-          "source": "booking-guesthouses",
-          "area": "Uluwatu",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Nusa Penida",
-          "message": "parsed zero listings"
-        },
         {
           "source": "booking-guesthouses",
           "area": "Sanur",
@@ -125,12 +114,12 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Jimbaran",
+          "area": "Seminyak",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Sidemen",
+          "area": "Nusa Lembongan",
           "message": "parsed zero listings"
         },
         {
@@ -140,7 +129,7 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Munduk",
+          "area": "Lovina",
           "message": "parsed zero listings"
         }
       ],
@@ -196,10 +185,10 @@
     }
   ],
   "enrichment": {
-    "enriched": 401,
+    "enriched": 471,
     "errors": [],
-    "candidates": 401,
-    "cacheHits": 401,
+    "candidates": 471,
+    "cacheHits": 471,
     "refreshCandidates": 0,
     "refreshLimit": 80,
     "browserRendered": 0,
@@ -216,27 +205,17 @@
   "errors": [
     {
       "source": "booking-guesthouses",
-      "area": "Uluwatu",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Nusa Penida",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
       "area": "Sanur",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Jimbaran",
+      "area": "Seminyak",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Sidemen",
+      "area": "Nusa Lembongan",
       "message": "parsed zero listings"
     },
     {
@@ -246,7 +225,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Munduk",
+      "area": "Lovina",
       "message": "parsed zero listings"
     },
     {
@@ -285,6 +264,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1471,
-  "runId": 244
+  "storedCount": 1601,
+  "runId": 245
 }
