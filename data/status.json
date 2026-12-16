@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T16:39:35.134Z",
-  "startedAt": "2026-12-16T16:38:47.391Z",
-  "durationMs": 47743,
+  "generatedAt": "2026-12-16T17:40:54.267Z",
+  "startedAt": "2026-12-16T17:39:43.154Z",
+  "durationMs": 71113,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1823,
+    "total": 1822,
     "villas": 1259,
     "hotels": 46,
-    "guesthouses": 518,
+    "guesthouses": 517,
     "monthly": 839,
     "nightly": 84,
-    "images": 17247,
+    "images": 17248,
     "areas": 47
   },
   "areas": [
@@ -107,21 +107,36 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 444,
+      "count": 362,
       "errors": [
         {
           "source": "booking-guesthouses",
-          "area": "Canggu",
+          "area": "Nusa Penida",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Nusa Dua",
+          "area": "Sanur",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Kuta",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Lovina",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
           "area": "Munduk",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Kintamani",
           "message": "parsed zero listings"
         }
       ],
@@ -189,25 +204,40 @@
       "errors": [],
       "candidates": 259,
       "cacheHits": 259,
-      "refreshCandidates": 0,
+      "refreshCandidates": 87,
       "refreshLimit": 120,
-      "refreshed": 0
+      "refreshed": 87
     }
   },
   "errors": [
     {
       "source": "booking-guesthouses",
-      "area": "Canggu",
+      "area": "Nusa Penida",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Nusa Dua",
+      "area": "Sanur",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Kuta",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Lovina",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
       "area": "Munduk",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Kintamani",
       "message": "parsed zero listings"
     },
     {
@@ -246,6 +276,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1690,
-  "runId": 248
+  "storedCount": 1608,
+  "runId": 249
 }
