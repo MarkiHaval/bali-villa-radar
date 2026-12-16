@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T07:27:31.510Z",
-  "startedAt": "2026-12-16T07:26:47.164Z",
-  "durationMs": 44346,
+  "generatedAt": "2026-12-16T08:28:19.055Z",
+  "startedAt": "2026-12-16T08:27:37.314Z",
+  "durationMs": 41741,
   "nextRunHint": "hourly via launchd",
   "counts": {
     "total": 1847,
@@ -172,9 +172,9 @@
       "errors": [],
       "candidates": 258,
       "cacheHits": 258,
-      "refreshCandidates": 0,
+      "refreshCandidates": 1,
       "refreshLimit": 120,
-      "refreshed": 0
+      "refreshed": 1
     }
   },
   "errors": [
@@ -215,5 +215,5 @@
     }
   ],
   "storedCount": 1787,
-  "runId": 239
+  "runId": 240
 }
