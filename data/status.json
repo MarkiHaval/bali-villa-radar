@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T08:28:19.055Z",
-  "startedAt": "2026-12-16T08:27:37.314Z",
-  "durationMs": 41741,
+  "generatedAt": "2026-12-16T09:29:04.144Z",
+  "startedAt": "2026-12-16T09:28:25.063Z",
+  "durationMs": 39081,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1847,
-    "villas": 1258,
+    "total": 1848,
+    "villas": 1259,
     "hotels": 46,
     "guesthouses": 543,
-    "monthly": 837,
+    "monthly": 839,
     "nightly": 84,
-    "images": 17242,
+    "images": 17272,
     "areas": 46
   },
   "areas": [
@@ -64,13 +64,13 @@
   "sources": [
     {
       "source": "bali-home-immo",
-      "count": 360,
+      "count": 361,
       "errors": [],
       "ok": true
     },
     {
       "source": "bali-coconut-living",
-      "count": 258,
+      "count": 259,
       "errors": [],
       "ok": true
     },
@@ -168,9 +168,9 @@
     "refreshLimit": 80,
     "browserRendered": 0,
     "baliCoconutLiving": {
-      "enriched": 258,
+      "enriched": 259,
       "errors": [],
-      "candidates": 258,
+      "candidates": 259,
       "cacheHits": 258,
       "refreshCandidates": 1,
       "refreshLimit": 120,
@@ -214,6 +214,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1787,
-  "runId": 240
+  "storedCount": 1789,
+  "runId": 241
 }
