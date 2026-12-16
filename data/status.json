@@ -1,27 +1,24 @@
 {
-  "generatedAt": "2026-12-16T14:37:42.238Z",
-  "startedAt": "2026-12-16T14:36:26.034Z",
-  "durationMs": 76205,
+  "generatedAt": "2026-12-16T15:38:40.496Z",
+  "startedAt": "2026-12-16T15:37:48.862Z",
+  "durationMs": 51634,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1793,
+    "total": 1663,
     "villas": 1259,
     "hotels": 46,
-    "guesthouses": 488,
+    "guesthouses": 358,
     "monthly": 839,
     "nightly": 84,
-    "images": 17220,
-    "areas": 42
+    "images": 17087,
+    "areas": 39
   },
   "areas": [
-    "Amed",
     "Balangan",
     "Benoa",
     "Bingin",
-    "Bukit",
     "Canggu",
     "Denpasar",
-    "Dewi Sri",
     "Dreamland",
     "Echo Beach",
     "Jimbaran",
@@ -102,11 +99,16 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 318,
+      "count": 248,
       "errors": [
         {
           "source": "booking-guesthouses",
-          "area": "Uluwatu",
+          "area": "Ubud",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Sanur",
           "message": "parsed zero listings"
         },
         {
@@ -127,6 +129,11 @@
         {
           "source": "booking-guesthouses",
           "area": "Amed",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Sidemen",
           "message": "parsed zero listings"
         },
         {
@@ -212,7 +219,12 @@
   "errors": [
     {
       "source": "booking-guesthouses",
-      "area": "Uluwatu",
+      "area": "Ubud",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Sanur",
       "message": "parsed zero listings"
     },
     {
@@ -233,6 +245,11 @@
     {
       "source": "booking-guesthouses",
       "area": "Amed",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Sidemen",
       "message": "parsed zero listings"
     },
     {
@@ -281,6 +298,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1564,
-  "runId": 246
+  "storedCount": 1494,
+  "runId": 247
 }
