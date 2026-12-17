@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17T08:56:16.312Z",
-  "startedAt": "2026-12-17T08:55:33.478Z",
-  "durationMs": 42834,
+  "generatedAt": "2026-12-17T09:57:02.489Z",
+  "startedAt": "2026-12-17T09:56:22.871Z",
+  "durationMs": 39618,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1657,
+    "total": 1683,
     "villas": 1258,
     "hotels": 46,
-    "guesthouses": 353,
+    "guesthouses": 379,
     "monthly": 839,
     "nightly": 84,
-    "images": 17073,
-    "areas": 41
+    "images": 17099,
+    "areas": 44
   },
   "areas": [
     "Amed",
@@ -21,9 +21,11 @@
     "Bingin",
     "Bukit",
     "Denpasar",
+    "Dewi Sri",
     "Dreamland",
     "Dyanapura",
     "Hotel in By Pass Ngurah Rai",
+    "Imam Bonjol",
     "Jimbaran",
     "Kampial",
     "Kedonganan",
@@ -32,6 +34,7 @@
     "Kutuh",
     "Laksmana",
     "Legian",
+    "Legian City Center",
     "Lovina",
     "Melasti",
     "Munduk",
@@ -101,7 +104,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 286,
+      "count": 317,
       "errors": [
         {
           "source": "booking-guesthouses",
@@ -115,12 +118,12 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Uluwatu",
+          "area": "Nusa Penida",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Sanur",
+          "area": "Sidemen",
           "message": "parsed zero listings"
         },
         {
@@ -136,11 +139,6 @@
         {
           "source": "booking-guesthouses",
           "area": "Munduk",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Legian",
           "message": "parsed zero listings"
         }
       ],
@@ -226,12 +224,12 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Uluwatu",
+      "area": "Nusa Penida",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Sanur",
+      "area": "Sidemen",
       "message": "parsed zero listings"
     },
     {
@@ -247,11 +245,6 @@
     {
       "source": "booking-guesthouses",
       "area": "Munduk",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Legian",
       "message": "parsed zero listings"
     },
     {
@@ -290,6 +283,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1531,
-  "runId": 264
+  "storedCount": 1562,
+  "runId": 265
 }
