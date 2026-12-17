@@ -1,36 +1,38 @@
 {
-  "generatedAt": "2026-12-17T15:04:19.547Z",
-  "startedAt": "2026-12-17T15:03:27.438Z",
-  "durationMs": 52109,
+  "generatedAt": "2026-12-17T16:06:10.341Z",
+  "startedAt": "2026-12-17T16:04:27.128Z",
+  "durationMs": 103213,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1800,
+    "total": 1730,
     "villas": 1258,
     "hotels": 46,
-    "guesthouses": 496,
+    "guesthouses": 426,
     "monthly": 839,
     "nightly": 84,
-    "images": 17219,
-    "areas": 42
+    "images": 17145,
+    "areas": 44
   },
   "areas": [
     "Amed",
     "Balangan",
+    "Batubelig",
     "Benoa",
     "Bingin",
     "Bukit",
     "Canggu",
     "Denpasar",
     "Dreamland",
+    "Dyanapura",
     "Echo Beach",
     "Hotel in By Pass Ngurah Rai",
     "Jimbaran",
     "Kampial",
     "Kartika Plaza",
     "Kedonganan",
-    "Kintamani",
     "Kuta",
     "Kutuh",
+    "Laksmana",
     "Legian",
     "Legian City Center",
     "Lovina",
@@ -48,10 +50,10 @@
     "Sanur",
     "Sanur Beach",
     "Sawangan",
-    "Sidemen",
+    "Seminyak",
+    "Sunset Road",
     "Taman Griya",
     "Tanjung Benoa",
-    "Tuban",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -102,21 +104,36 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 367,
+      "count": 245,
       "errors": [
         {
           "source": "booking-guesthouses",
-          "area": "Seminyak",
+          "area": "Ubud",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Jimbaran",
+          "area": "Nusa Penida",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Nusa Lembongan",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
           "area": "Sidemen",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Nusa Dua",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Kuta",
           "message": "parsed zero listings"
         },
         {
@@ -149,7 +166,7 @@
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
+          "message": "fetch failed"
         },
         {
           "source": "rumah123",
@@ -207,17 +224,32 @@
   "errors": [
     {
       "source": "booking-guesthouses",
-      "area": "Seminyak",
+      "area": "Ubud",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Jimbaran",
+      "area": "Nusa Penida",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Nusa Lembongan",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
       "area": "Sidemen",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Nusa Dua",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Kuta",
       "message": "parsed zero listings"
     },
     {
@@ -243,7 +275,7 @@
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
+      "message": "fetch failed"
     },
     {
       "source": "rumah123",
@@ -271,6 +303,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1612,
-  "runId": 270
+  "storedCount": 1490,
+  "runId": 271
 }
