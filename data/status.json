@@ -1,22 +1,20 @@
 {
-  "generatedAt": "2026-12-17T04:52:47.147Z",
-  "startedAt": "2026-12-17T04:52:00.578Z",
-  "durationMs": 46569,
+  "generatedAt": "2026-12-17T05:53:36.371Z",
+  "startedAt": "2026-12-17T05:52:52.938Z",
+  "durationMs": 43433,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1801,
+    "total": 1687,
     "villas": 1259,
     "hotels": 46,
-    "guesthouses": 496,
+    "guesthouses": 382,
     "monthly": 840,
     "nightly": 84,
-    "images": 17226,
-    "areas": 47
+    "images": 17113,
+    "areas": 41
   },
   "areas": [
-    "Amed",
     "Balangan",
-    "Batubelig",
     "Benoa",
     "Bingin",
     "Bukit",
@@ -24,17 +22,15 @@
     "Denpasar",
     "Dewi Sri",
     "Dreamland",
-    "Dyanapura",
     "Echo Beach",
     "Hotel in By Pass Ngurah Rai",
     "Imam Bonjol",
     "Jimbaran",
     "Kampial",
+    "Kartika Plaza",
     "Kedonganan",
-    "Kintamani",
     "Kuta",
     "Kutuh",
-    "Laksmana",
     "Legian",
     "Legian City Center",
     "Lovina",
@@ -52,11 +48,9 @@
     "Sanur",
     "Sanur Beach",
     "Sawangan",
-    "Seminyak",
-    "Sidemen",
-    "Sunset Road",
     "Taman Griya",
     "Tanjung Benoa",
+    "Tuban",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -107,21 +101,21 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 257,
+      "count": 285,
       "errors": [
         {
           "source": "booking-guesthouses",
-          "area": "Uluwatu",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Nusa Penida",
+          "area": "Ubud",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
           "area": "Seminyak",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Jimbaran",
           "message": "parsed zero listings"
         },
         {
@@ -141,17 +135,12 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Kuta",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Lovina",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
           "area": "Kintamani",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Legian",
           "message": "parsed zero listings"
         }
       ],
@@ -211,9 +200,9 @@
     "errors": [],
     "candidates": 509,
     "cacheHits": 509,
-    "refreshCandidates": 6,
+    "refreshCandidates": 0,
     "refreshLimit": 80,
-    "browserRendered": 6,
+    "browserRendered": 0,
     "baliCoconutLiving": {
       "enriched": 259,
       "errors": [],
@@ -227,17 +216,17 @@
   "errors": [
     {
       "source": "booking-guesthouses",
-      "area": "Uluwatu",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Nusa Penida",
+      "area": "Ubud",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
       "area": "Seminyak",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Jimbaran",
       "message": "parsed zero listings"
     },
     {
@@ -257,17 +246,12 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Kuta",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Lovina",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
       "area": "Kintamani",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Legian",
       "message": "parsed zero listings"
     },
     {
@@ -306,6 +290,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1503,
-  "runId": 260
+  "storedCount": 1531,
+  "runId": 261
 }
