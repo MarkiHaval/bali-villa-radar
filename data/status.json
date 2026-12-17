@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-17T16:06:10.341Z",
-  "startedAt": "2026-12-17T16:04:27.128Z",
-  "durationMs": 103213,
+  "generatedAt": "2026-12-17T17:07:39.958Z",
+  "startedAt": "2026-12-17T17:06:19.950Z",
+  "durationMs": 80008,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1730,
+    "total": 1747,
     "villas": 1258,
     "hotels": 46,
-    "guesthouses": 426,
+    "guesthouses": 443,
     "monthly": 839,
     "nightly": 84,
-    "images": 17145,
+    "images": 17163,
     "areas": 44
   },
   "areas": [
@@ -30,6 +30,7 @@
     "Kampial",
     "Kartika Plaza",
     "Kedonganan",
+    "Kintamani",
     "Kuta",
     "Kutuh",
     "Laksmana",
@@ -39,7 +40,6 @@
     "Melasti",
     "Munduk",
     "Nusa Dua",
-    "Nusa Lembongan",
     "Nusa Penida",
     "Nyang Nyang",
     "Padang Padang",
@@ -51,10 +51,10 @@
     "Sanur Beach",
     "Sawangan",
     "Seminyak",
+    "Sidemen",
     "Sunset Road",
     "Taman Griya",
     "Tanjung Benoa",
-    "Ubud",
     "Uluwatu",
     "Umalas",
     "Ungasan"
@@ -104,7 +104,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 245,
+      "count": 369,
       "errors": [
         {
           "source": "booking-guesthouses",
@@ -113,7 +113,7 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Nusa Penida",
+          "area": "Canggu",
           "message": "parsed zero listings"
         },
         {
@@ -123,27 +123,7 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Sidemen",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Nusa Dua",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Kuta",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Lovina",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Kintamani",
+          "area": "Amed",
           "message": "parsed zero listings"
         },
         {
@@ -166,7 +146,7 @@
         {
           "source": "rumah123",
           "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-          "message": "fetch failed"
+          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
         },
         {
           "source": "rumah123",
@@ -208,9 +188,9 @@
     "errors": [],
     "candidates": 509,
     "cacheHits": 509,
-    "refreshCandidates": 0,
+    "refreshCandidates": 17,
     "refreshLimit": 80,
-    "browserRendered": 0,
+    "browserRendered": 17,
     "baliCoconutLiving": {
       "enriched": 259,
       "errors": [],
@@ -229,7 +209,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Nusa Penida",
+      "area": "Canggu",
       "message": "parsed zero listings"
     },
     {
@@ -239,27 +219,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Sidemen",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Nusa Dua",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Kuta",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Lovina",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Kintamani",
+      "area": "Amed",
       "message": "parsed zero listings"
     },
     {
@@ -275,7 +235,7 @@
     {
       "source": "rumah123",
       "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-      "message": "fetch failed"
+      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
     },
     {
       "source": "rumah123",
@@ -303,6 +263,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1490,
-  "runId": 271
+  "storedCount": 1614,
+  "runId": 272
 }
