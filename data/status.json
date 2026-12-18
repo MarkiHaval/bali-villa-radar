@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-18T14:41:23.088Z",
-  "startedAt": "2026-12-18T14:40:30.591Z",
-  "durationMs": 52497,
+  "generatedAt": "2026-12-18T15:42:19.946Z",
+  "startedAt": "2026-12-18T15:41:30.193Z",
+  "durationMs": 49753,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1781,
+    "total": 1794,
     "villas": 1285,
     "hotels": 46,
-    "guesthouses": 450,
+    "guesthouses": 463,
     "monthly": 867,
     "nightly": 84,
-    "images": 16566,
-    "areas": 48
+    "images": 16582,
+    "areas": 47
   },
   "areas": [
     "Amed",
@@ -22,12 +22,10 @@
     "Bukit",
     "Canggu",
     "Denpasar",
-    "Dewi Sri",
     "Dreamland",
     "Dyanapura",
     "Echo Beach",
     "Hotel in By Pass Ngurah Rai",
-    "Imam Bonjol",
     "Jimbaran",
     "Kampial",
     "Kartika Plaza",
@@ -54,6 +52,7 @@
     "Sanur Beach",
     "Sawangan",
     "Seminyak",
+    "Sidemen",
     "Sunset Road",
     "Taman Griya",
     "Tanjung Benoa",
@@ -108,8 +107,18 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 298,
+      "count": 273,
       "errors": [
+        {
+          "source": "booking-guesthouses",
+          "area": "Ubud",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Canggu",
+          "message": "parsed zero listings"
+        },
         {
           "source": "booking-guesthouses",
           "area": "Uluwatu",
@@ -117,32 +126,22 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Nusa Penida",
+          "area": "Jimbaran",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Sanur",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Seminyak",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Sidemen",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Nusa Dua",
+          "area": "Nusa Lembongan",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
           "area": "Lovina",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Kintamani",
           "message": "parsed zero listings"
         },
         {
@@ -206,10 +205,10 @@
     "enriched": 506,
     "errors": [],
     "candidates": 506,
-    "cacheHits": 500,
-    "refreshCandidates": 11,
+    "cacheHits": 506,
+    "refreshCandidates": 0,
     "refreshLimit": 80,
-    "browserRendered": 11,
+    "browserRendered": 0,
     "baliCoconutLiving": {
       "enriched": 259,
       "errors": [],
@@ -223,37 +222,37 @@
   "errors": [
     {
       "source": "booking-guesthouses",
+      "area": "Ubud",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Canggu",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
       "area": "Uluwatu",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Nusa Penida",
+      "area": "Jimbaran",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Sanur",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Seminyak",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Sidemen",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Nusa Dua",
+      "area": "Nusa Lembongan",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
       "area": "Lovina",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Kintamani",
       "message": "parsed zero listings"
     },
     {
@@ -297,6 +296,6 @@
       "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/nusa-dua/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1542,
-  "runId": 293
+  "storedCount": 1517,
+  "runId": 294
 }
