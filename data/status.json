@@ -1,39 +1,40 @@
 {
-  "generatedAt": "2026-12-18T17:45:04.601Z",
-  "startedAt": "2026-12-18T17:43:22.076Z",
-  "durationMs": 102525,
+  "generatedAt": "2026-12-18T18:45:49.580Z",
+  "startedAt": "2026-12-18T18:45:10.026Z",
+  "durationMs": 39554,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1641,
-    "villas": 1312,
+    "total": 1689,
+    "villas": 1283,
     "hotels": 46,
-    "guesthouses": 283,
-    "monthly": 869,
+    "guesthouses": 360,
+    "monthly": 865,
     "nightly": 85,
-    "images": 16510,
-    "areas": 35
+    "images": 16454,
+    "areas": 39
   },
   "areas": [
     "Amed",
     "Balangan",
+    "Batubelig",
     "Benoa",
     "Bingin",
     "Denpasar",
-    "Dewi Sri",
     "Dreamland",
-    "Imam Bonjol",
+    "Dyanapura",
     "Jimbaran",
     "Kampial",
     "Kedonganan",
     "Kintamani",
     "Kuta",
     "Kutuh",
+    "Laksmana",
     "Legian",
-    "Legian City Center",
     "Lovina",
     "Melasti",
     "Munduk",
     "Nusa Dua",
+    "Nusa Penida",
     "Nyang Nyang",
     "Padang Padang",
     "Padang-padang",
@@ -43,9 +44,12 @@
     "Sanur",
     "Sanur Beach",
     "Sawangan",
+    "Seminyak",
     "Sidemen",
+    "Sunset Road",
     "Taman Griya",
     "Tanjung Benoa",
+    "Ubud",
     "Uluwatu",
     "Umalas",
     "Ungasan"
@@ -95,13 +99,8 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 101,
+      "count": 328,
       "errors": [
-        {
-          "source": "booking-guesthouses",
-          "area": "Ubud",
-          "message": "parsed zero listings"
-        },
         {
           "source": "booking-guesthouses",
           "area": "Canggu",
@@ -110,21 +109,6 @@
         {
           "source": "booking-guesthouses",
           "area": "Uluwatu",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Nusa Penida",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Sanur",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Seminyak",
           "message": "parsed zero listings"
         },
         {
@@ -139,22 +123,12 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Nusa Dua",
+          "area": "Sidemen",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
           "area": "Kuta",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Lovina",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Kintamani",
           "message": "parsed zero listings"
         },
         {
@@ -167,35 +141,9 @@
     },
     {
       "source": "rumah123",
-      "count": 80,
-      "errors": [
-        {
-          "source": "rumah123",
-          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
-        },
-        {
-          "source": "rumah123",
-          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
-        },
-        {
-          "source": "rumah123",
-          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1"
-        },
-        {
-          "source": "rumah123",
-          "url": "https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1"
-        },
-        {
-          "source": "rumah123",
-          "url": "https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1",
-          "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1"
-        }
-      ],
-      "ok": false
+      "count": 220,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "bali-long-term-rentals",
@@ -217,17 +165,12 @@
       "errors": [],
       "candidates": 259,
       "cacheHits": 259,
-      "refreshCandidates": 87,
+      "refreshCandidates": 120,
       "refreshLimit": 120,
-      "refreshed": 87
+      "refreshed": 120
     }
   },
   "errors": [
-    {
-      "source": "booking-guesthouses",
-      "area": "Ubud",
-      "message": "parsed zero listings"
-    },
     {
       "source": "booking-guesthouses",
       "area": "Canggu",
@@ -236,21 +179,6 @@
     {
       "source": "booking-guesthouses",
       "area": "Uluwatu",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Nusa Penida",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Sanur",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Seminyak",
       "message": "parsed zero listings"
     },
     {
@@ -265,7 +193,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Nusa Dua",
+      "area": "Sidemen",
       "message": "parsed zero listings"
     },
     {
@@ -275,45 +203,10 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Lovina",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Kintamani",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
       "area": "Legian",
       "message": "parsed zero listings"
-    },
-    {
-      "source": "rumah123",
-      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1"
-    },
-    {
-      "source": "rumah123",
-      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1"
-    },
-    {
-      "source": "rumah123",
-      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1"
-    },
-    {
-      "source": "rumah123",
-      "url": "https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/uluwatu/rumah/?sort=posted-desc&page=1"
-    },
-    {
-      "source": "rumah123",
-      "url": "https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1",
-      "message": "403 Forbidden for https://www.rumah123.com/sewa/badung/ungasan/rumah/?sort=posted-desc&page=1"
     }
   ],
-  "storedCount": 1425,
-  "runId": 296
+  "storedCount": 1792,
+  "runId": 297
 }
