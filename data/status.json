@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-18T21:48:47.655Z",
-  "startedAt": "2026-12-18T21:47:11.466Z",
-  "durationMs": 96189,
+  "generatedAt": "2026-12-18T22:49:23.443Z",
+  "startedAt": "2026-12-18T22:48:56.504Z",
+  "durationMs": 26939,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1714,
-    "villas": 1284,
+    "total": 1671,
+    "villas": 1222,
     "hotels": 46,
-    "guesthouses": 384,
-    "monthly": 868,
-    "nightly": 85,
-    "images": 16483,
-    "areas": 39
+    "guesthouses": 403,
+    "monthly": 855,
+    "nightly": 84,
+    "images": 16321,
+    "areas": 38
   },
   "areas": [
     "Amed",
@@ -19,16 +19,16 @@
     "Benoa",
     "Bingin",
     "Bukit",
-    "Canggu",
     "Denpasar",
     "Dewi Sri",
     "Dreamland",
-    "Echo Beach",
     "Hotel in By Pass Ngurah Rai",
     "Imam Bonjol",
     "Jimbaran",
     "Kampial",
+    "Kartika Plaza",
     "Kedonganan",
+    "Kintamani",
     "Kuta",
     "Kutuh",
     "Legian",
@@ -48,7 +48,6 @@
     "Sawangan",
     "Sidemen",
     "Taman Griya",
-    "Tanjung Benoa",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -57,117 +56,68 @@
   "sources": [
     {
       "source": "bali-home-immo",
-      "count": 316,
-      "errors": [
-        {
-          "source": "bali-home-immo",
-          "area": "monthly/uluwatu",
-          "page": 1,
-          "message": "fetch failed"
-        },
-        {
-          "source": "bali-home-immo",
-          "area": "monthly/ungasan",
-          "page": 1,
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 362,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "bali-coconut-living",
-      "count": 210,
-      "errors": [
-        {
-          "source": "bali-coconut-living",
-          "area": "Uluwatu",
-          "ref": "monthly",
-          "page": 1,
-          "message": "fetch failed"
-        },
-        {
-          "source": "bali-coconut-living",
-          "area": "Uluwatu",
-          "ref": "yearly",
-          "page": 1,
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 259,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "bali-villa-hub",
-      "count": 507,
+      "count": 506,
       "errors": [],
       "ok": true
     },
     {
       "source": "villa-finder",
-      "count": 0,
-      "errors": [
-        {
-          "source": "villa-finder",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 18,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "bali-hotels-association",
-      "count": 30,
-      "errors": [
-        {
-          "source": "bali-hotels-association",
-          "area": "Uluwatu",
-          "message": "fetch failed"
-        },
-        {
-          "source": "bali-hotels-association",
-          "area": "Jimbaran",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 46,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "bali-family-villas",
-      "count": 0,
-      "errors": [
-        {
-          "source": "bali-family-villas",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 22,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "bali-luxury-villas",
-      "count": 0,
-      "errors": [
-        {
-          "source": "bali-luxury-villas",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 7,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "booking-guesthouses",
-      "count": 169,
+      "count": 268,
       "errors": [
         {
           "source": "booking-guesthouses",
-          "area": "Ubud",
-          "message": "fetch failed"
+          "area": "Canggu",
+          "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Canggu",
-          "message": "fetch failed"
+          "area": "Uluwatu",
+          "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
           "area": "Nusa Penida",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Sanur",
           "message": "parsed zero listings"
         },
         {
@@ -182,32 +132,12 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Amed",
+          "area": "Sidemen",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Nusa Dua",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Kuta",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Lovina",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Kintamani",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Legian",
+          "area": "Munduk",
           "message": "parsed zero listings"
         }
       ],
@@ -215,62 +145,30 @@
     },
     {
       "source": "rumah123",
-      "count": 142,
-      "errors": [
-        {
-          "source": "rumah123",
-          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
-          "message": "fetch failed"
-        },
-        {
-          "source": "rumah123",
-          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-          "message": "fetch failed"
-        },
-        {
-          "source": "rumah123",
-          "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 180,
+      "errors": [],
+      "ok": true
     },
     {
       "source": "bali-long-term-rentals",
       "count": 2,
-      "errors": [
-        {
-          "source": "bali-long-term-rentals",
-          "url": "https://www.balilongtermrentals.com/area/uluwatu/",
-          "message": "fetch failed"
-        },
-        {
-          "source": "bali-long-term-rentals",
-          "url": "https://www.balilongtermrentals.com/area/ungasan/",
-          "message": "fetch failed"
-        },
-        {
-          "source": "bali-long-term-rentals",
-          "url": "https://www.balilongtermrentals.com/area/jimbaran/",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "errors": [],
+      "ok": true
     }
   ],
   "enrichment": {
-    "enriched": 507,
+    "enriched": 506,
     "errors": [],
-    "candidates": 507,
-    "cacheHits": 507,
+    "candidates": 506,
+    "cacheHits": 506,
     "refreshCandidates": 0,
     "refreshLimit": 80,
     "browserRendered": 0,
     "baliCoconutLiving": {
-      "enriched": 469,
+      "enriched": 259,
       "errors": [],
-      "candidates": 469,
-      "cacheHits": 469,
+      "candidates": 259,
+      "cacheHits": 259,
       "refreshCandidates": 0,
       "refreshLimit": 120,
       "refreshed": 0
@@ -278,66 +176,23 @@
   },
   "errors": [
     {
-      "source": "bali-home-immo",
-      "area": "monthly/uluwatu",
-      "page": 1,
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-home-immo",
-      "area": "monthly/ungasan",
-      "page": 1,
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-coconut-living",
-      "area": "Uluwatu",
-      "ref": "monthly",
-      "page": 1,
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-coconut-living",
-      "area": "Uluwatu",
-      "ref": "yearly",
-      "page": 1,
-      "message": "fetch failed"
-    },
-    {
-      "source": "villa-finder",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-hotels-association",
-      "area": "Uluwatu",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-hotels-association",
-      "area": "Jimbaran",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-family-villas",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-luxury-villas",
-      "message": "fetch failed"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Ubud",
-      "message": "fetch failed"
-    },
-    {
       "source": "booking-guesthouses",
       "area": "Canggu",
-      "message": "fetch failed"
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Uluwatu",
+      "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
       "area": "Nusa Penida",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Sanur",
       "message": "parsed zero listings"
     },
     {
@@ -352,65 +207,15 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Amed",
+      "area": "Sidemen",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Nusa Dua",
+      "area": "Munduk",
       "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Kuta",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Lovina",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Kintamani",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Legian",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "rumah123",
-      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?sort=posted-desc&page=1",
-      "message": "fetch failed"
-    },
-    {
-      "source": "rumah123",
-      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?bedroom=3&maxPrice=480000000&sort=posted-desc&page=1",
-      "message": "fetch failed"
-    },
-    {
-      "source": "rumah123",
-      "url": "https://www.rumah123.com/sewa/badung/kuta-selatan/rumah/?q=bulanan&sort=posted-desc&page=1",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-long-term-rentals",
-      "url": "https://www.balilongtermrentals.com/area/uluwatu/",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-long-term-rentals",
-      "url": "https://www.balilongtermrentals.com/area/ungasan/",
-      "message": "fetch failed"
-    },
-    {
-      "source": "bali-long-term-rentals",
-      "url": "https://www.balilongtermrentals.com/area/jimbaran/",
-      "message": "fetch failed"
     }
   ],
-  "storedCount": 1376,
-  "runId": 300
+  "storedCount": 1670,
+  "runId": 301
 }
