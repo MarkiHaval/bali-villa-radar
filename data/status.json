@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-19T02:54:01.295Z",
-  "startedAt": "2026-12-19T02:53:12.549Z",
-  "durationMs": 48746,
+  "generatedAt": "2026-12-19T03:54:33.939Z",
+  "startedAt": "2026-12-19T03:54:06.092Z",
+  "durationMs": 27847,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1811,
-    "villas": 1281,
+    "total": 1782,
+    "villas": 1284,
     "hotels": 46,
-    "guesthouses": 484,
-    "monthly": 867,
-    "nightly": 85,
-    "images": 16578,
+    "guesthouses": 452,
+    "monthly": 865,
+    "nightly": 86,
+    "images": 16547,
     "areas": 48
   },
   "areas": [
@@ -96,7 +96,7 @@
     },
     {
       "source": "bali-family-villas",
-      "count": 22,
+      "count": 23,
       "errors": [],
       "ok": true
     },
@@ -108,8 +108,13 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 355,
+      "count": 330,
       "errors": [
+        {
+          "source": "booking-guesthouses",
+          "area": "Canggu",
+          "message": "parsed zero listings"
+        },
         {
           "source": "booking-guesthouses",
           "area": "Uluwatu",
@@ -127,17 +132,17 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Seminyak",
+          "area": "Amed",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Sidemen",
+          "area": "Kuta",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Lovina",
+          "area": "Legian",
           "message": "parsed zero listings"
         }
       ],
@@ -177,6 +182,11 @@
   "errors": [
     {
       "source": "booking-guesthouses",
+      "area": "Canggu",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
       "area": "Uluwatu",
       "message": "parsed zero listings"
     },
@@ -192,20 +202,20 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Seminyak",
+      "area": "Amed",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Sidemen",
+      "area": "Kuta",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Lovina",
+      "area": "Legian",
       "message": "parsed zero listings"
     }
   ],
-  "storedCount": 1819,
-  "runId": 305
+  "storedCount": 1795,
+  "runId": 306
 }
