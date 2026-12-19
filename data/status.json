@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-19T05:55:43.538Z",
-  "startedAt": "2026-12-19T05:55:11.355Z",
-  "durationMs": 32183,
+  "generatedAt": "2026-12-19T06:56:18.879Z",
+  "startedAt": "2026-12-19T06:55:48.481Z",
+  "durationMs": 30398,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1787,
+    "total": 1785,
     "villas": 1284,
     "hotels": 46,
-    "guesthouses": 457,
+    "guesthouses": 455,
     "monthly": 864,
     "nightly": 86,
-    "images": 16554,
-    "areas": 43
+    "images": 16552,
+    "areas": 42
   },
   "areas": [
     "Amed",
@@ -35,7 +35,6 @@
     "Kutuh",
     "Legian",
     "Legian City Center",
-    "Lovina",
     "Melasti",
     "Munduk",
     "Nusa Dua",
@@ -103,21 +102,16 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 330,
+      "count": 280,
       "errors": [
         {
           "source": "booking-guesthouses",
-          "area": "Uluwatu",
+          "area": "Ubud",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Nusa Penida",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Sanur",
+          "area": "Canggu",
           "message": "parsed zero listings"
         },
         {
@@ -127,17 +121,27 @@
         },
         {
           "source": "booking-guesthouses",
+          "area": "Amed",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Sidemen",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
           "area": "Nusa Dua",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Lovina",
+          "area": "Kuta",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Legian",
+          "area": "Lovina",
           "message": "parsed zero listings"
         }
       ],
@@ -177,17 +181,12 @@
   "errors": [
     {
       "source": "booking-guesthouses",
-      "area": "Uluwatu",
+      "area": "Ubud",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Nusa Penida",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Sanur",
+      "area": "Canggu",
       "message": "parsed zero listings"
     },
     {
@@ -197,20 +196,30 @@
     },
     {
       "source": "booking-guesthouses",
+      "area": "Amed",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Sidemen",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
       "area": "Nusa Dua",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Kuta",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
       "area": "Lovina",
       "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Legian",
-      "message": "parsed zero listings"
     }
   ],
-  "storedCount": 1795,
-  "runId": 308
+  "storedCount": 1745,
+  "runId": 309
 }
