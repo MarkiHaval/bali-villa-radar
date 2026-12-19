@@ -1,21 +1,20 @@
 {
-  "generatedAt": "2026-12-19T08:57:26.392Z",
-  "startedAt": "2026-12-19T08:56:58.278Z",
-  "durationMs": 28114,
+  "generatedAt": "2026-12-19T09:57:58.288Z",
+  "startedAt": "2026-12-19T09:57:30.751Z",
+  "durationMs": 27537,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1674,
-    "villas": 1226,
+    "total": 1645,
+    "villas": 1187,
     "hotels": 46,
-    "guesthouses": 402,
-    "monthly": 858,
+    "guesthouses": 412,
+    "monthly": 856,
     "nightly": 85,
-    "images": 16270,
-    "areas": 45
+    "images": 16131,
+    "areas": 41
   },
   "areas": [
     "Balangan",
-    "Batubelig",
     "Benoa",
     "Bingin",
     "Bukit",
@@ -23,7 +22,6 @@
     "Denpasar",
     "Dewi Sri",
     "Dreamland",
-    "Dyanapura",
     "Echo Beach",
     "Hotel in By Pass Ngurah Rai",
     "Imam Bonjol",
@@ -34,7 +32,6 @@
     "Kintamani",
     "Kuta",
     "Kutuh",
-    "Laksmana",
     "Legian",
     "Legian City Center",
     "Lovina",
@@ -52,8 +49,7 @@
     "Sanur",
     "Sanur Beach",
     "Sawangan",
-    "Seminyak",
-    "Sunset Road",
+    "Sidemen",
     "Taman Griya",
     "Tuban",
     "Uluwatu",
@@ -105,7 +101,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 279,
+      "count": 284,
       "errors": [
         {
           "source": "booking-guesthouses",
@@ -114,7 +110,7 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Canggu",
+          "area": "Uluwatu",
           "message": "parsed zero listings"
         },
         {
@@ -134,17 +130,17 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Sidemen",
+          "area": "Kuta",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Nusa Dua",
+          "area": "Lovina",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Legian",
+          "area": "Kintamani",
           "message": "parsed zero listings"
         }
       ],
@@ -152,7 +148,7 @@
     },
     {
       "source": "rumah123",
-      "count": 161,
+      "count": 121,
       "errors": [],
       "ok": true
     },
@@ -189,7 +185,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Canggu",
+      "area": "Uluwatu",
       "message": "parsed zero listings"
     },
     {
@@ -209,20 +205,20 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Sidemen",
+      "area": "Kuta",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Nusa Dua",
+      "area": "Lovina",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Legian",
+      "area": "Kintamani",
       "message": "parsed zero listings"
     }
   ],
-  "storedCount": 1685,
-  "runId": 311
+  "storedCount": 1650,
+  "runId": 312
 }
