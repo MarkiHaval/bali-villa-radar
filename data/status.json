@@ -1,21 +1,20 @@
 {
-  "generatedAt": "2026-12-20T13:13:53.826Z",
-  "startedAt": "2026-12-20T13:13:09.202Z",
-  "durationMs": 44624,
+  "generatedAt": "2026-12-20T14:14:44.773Z",
+  "startedAt": "2026-12-20T14:14:00.096Z",
+  "durationMs": 44677,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1755,
-    "villas": 1253,
+    "total": 1677,
+    "villas": 1284,
     "hotels": 46,
-    "guesthouses": 456,
-    "monthly": 850,
+    "guesthouses": 347,
+    "monthly": 865,
     "nightly": 86,
-    "images": 16348,
-    "areas": 46
+    "images": 16467,
+    "areas": 40
   },
   "areas": [
     "Balangan",
-    "Batubelig",
     "Benoa",
     "Bingin",
     "Bukit",
@@ -33,14 +32,12 @@
     "Kintamani",
     "Kuta",
     "Kutuh",
-    "Laksmana",
     "Legian",
     "Legian City Center",
     "Lovina",
     "Melasti",
     "Munduk",
     "Nusa Dua",
-    "Nusa Lembongan",
     "Nusa Penida",
     "Nyang Nyang",
     "Padang Padang",
@@ -51,9 +48,6 @@
     "Sanur",
     "Sanur Beach",
     "Sawangan",
-    "Seminyak",
-    "Sidemen",
-    "Sunset Road",
     "Taman Griya",
     "Tuban",
     "Ubud",
@@ -76,7 +70,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 492,
+      "count": 506,
       "errors": [],
       "ok": true
     },
@@ -106,8 +100,18 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 268,
+      "count": 203,
       "errors": [
+        {
+          "source": "booking-guesthouses",
+          "area": "Ubud",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Canggu",
+          "message": "parsed zero listings"
+        },
         {
           "source": "booking-guesthouses",
           "area": "Uluwatu",
@@ -115,12 +119,12 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Nusa Penida",
+          "area": "Seminyak",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Seminyak",
+          "area": "Jimbaran",
           "message": "parsed zero listings"
         },
         {
@@ -140,12 +144,12 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Nusa Dua",
+          "area": "Munduk",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Munduk",
+          "area": "Kintamani",
           "message": "parsed zero listings"
         }
       ],
@@ -159,19 +163,19 @@
     },
     {
       "source": "bali-long-term-rentals",
-      "count": 6,
+      "count": 24,
       "errors": [],
       "ok": true
     }
   ],
   "enrichment": {
-    "enriched": 492,
+    "enriched": 506,
     "errors": [],
-    "candidates": 492,
-    "cacheHits": 492,
-    "refreshCandidates": 0,
+    "candidates": 506,
+    "cacheHits": 506,
+    "refreshCandidates": 16,
     "refreshLimit": 80,
-    "browserRendered": 0,
+    "browserRendered": 16,
     "baliCoconutLiving": {
       "enriched": 259,
       "errors": [],
@@ -185,17 +189,27 @@
   "errors": [
     {
       "source": "booking-guesthouses",
+      "area": "Ubud",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Canggu",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
       "area": "Uluwatu",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Nusa Penida",
+      "area": "Seminyak",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Seminyak",
+      "area": "Jimbaran",
       "message": "parsed zero listings"
     },
     {
@@ -215,15 +229,15 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Nusa Dua",
+      "area": "Munduk",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Munduk",
+      "area": "Kintamani",
       "message": "parsed zero listings"
     }
   ],
-  "storedCount": 1702,
-  "runId": 339
+  "storedCount": 1669,
+  "runId": 340
 }
