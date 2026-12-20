@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-20T09:11:09.246Z",
-  "startedAt": "2026-12-20T09:10:39.662Z",
-  "durationMs": 29584,
+  "generatedAt": "2026-12-20T10:11:43.414Z",
+  "startedAt": "2026-12-20T10:11:14.484Z",
+  "durationMs": 28930,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1794,
+    "total": 1755,
     "villas": 1278,
     "hotels": 46,
-    "guesthouses": 470,
+    "guesthouses": 431,
     "monthly": 864,
     "nightly": 86,
-    "images": 16583,
-    "areas": 45
+    "images": 16542,
+    "areas": 44
   },
   "areas": [
+    "Amed",
     "Balangan",
     "Batubelig",
     "Benoa",
     "Bingin",
     "Bukit",
-    "Canggu",
     "Denpasar",
     "Dewi Sri",
     "Dreamland",
-    "Echo Beach",
     "Hotel in By Pass Ngurah Rai",
     "Imam Bonjol",
     "Jimbaran",
     "Kampial",
     "Kartika Plaza",
     "Kedonganan",
+    "Kintamani",
     "Kuta",
     "Kutuh",
     "Laksmana",
@@ -55,7 +55,6 @@
     "Sunset Road",
     "Taman Griya",
     "Tuban",
-    "Ubud",
     "Uluwatu",
     "Umalas",
     "Ungasan"
@@ -105,7 +104,7 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 289,
+      "count": 178,
       "errors": [
         {
           "source": "booking-guesthouses",
@@ -119,17 +118,22 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Uluwatu",
+          "area": "Nusa Penida",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Sanur",
+          "area": "Seminyak",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Amed",
+          "area": "Jimbaran",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Nusa Lembongan",
           "message": "parsed zero listings"
         },
         {
@@ -139,7 +143,22 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Kintamani",
+          "area": "Kuta",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Lovina",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Munduk",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Legian",
           "message": "parsed zero listings"
         }
       ],
@@ -171,9 +190,9 @@
       "errors": [],
       "candidates": 259,
       "cacheHits": 259,
-      "refreshCandidates": 0,
+      "refreshCandidates": 1,
       "refreshLimit": 120,
-      "refreshed": 0
+      "refreshed": 1
     }
   },
   "errors": [
@@ -189,17 +208,22 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Uluwatu",
+      "area": "Nusa Penida",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Sanur",
+      "area": "Seminyak",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Amed",
+      "area": "Jimbaran",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Nusa Lembongan",
       "message": "parsed zero listings"
     },
     {
@@ -209,10 +233,25 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Kintamani",
+      "area": "Kuta",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Lovina",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Munduk",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Legian",
       "message": "parsed zero listings"
     }
   ],
-  "storedCount": 1749,
-  "runId": 335
+  "storedCount": 1638,
+  "runId": 336
 }
