@@ -1,43 +1,40 @@
 {
-  "generatedAt": "2026-12-20T02:07:08.528Z",
-  "startedAt": "2026-12-20T02:06:41.345Z",
-  "durationMs": 27183,
+  "generatedAt": "2026-12-20T03:07:40.237Z",
+  "startedAt": "2026-12-20T03:07:12.783Z",
+  "durationMs": 27454,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1658,
-    "villas": 1177,
+    "total": 1674,
+    "villas": 1278,
     "hotels": 46,
-    "guesthouses": 435,
-    "monthly": 854,
-    "nightly": 85,
-    "images": 16158,
-    "areas": 42
+    "guesthouses": 350,
+    "monthly": 863,
+    "nightly": 86,
+    "images": 16463,
+    "areas": 38
   },
   "areas": [
-    "Amed",
     "Balangan",
-    "Batubelig",
     "Benoa",
     "Bingin",
-    "Bukit",
     "Canggu",
     "Denpasar",
+    "Dewi Sri",
     "Dreamland",
-    "Dyanapura",
     "Echo Beach",
-    "Hotel in By Pass Ngurah Rai",
+    "Imam Bonjol",
     "Jimbaran",
     "Kampial",
+    "Kartika Plaza",
     "Kedonganan",
     "Kuta",
     "Kutuh",
-    "Laksmana",
     "Legian",
+    "Legian City Center",
     "Lovina",
     "Melasti",
     "Munduk",
     "Nusa Dua",
-    "Nusa Lembongan",
     "Nusa Penida",
     "Nyang Nyang",
     "Padang Padang",
@@ -48,10 +45,9 @@
     "Sanur",
     "Sanur Beach",
     "Sawangan",
-    "Seminyak",
     "Sidemen",
-    "Sunset Road",
     "Taman Griya",
+    "Tuban",
     "Ubud",
     "Uluwatu",
     "Umalas",
@@ -102,18 +98,8 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 189,
+      "count": 275,
       "errors": [
-        {
-          "source": "booking-guesthouses",
-          "area": "Ubud",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Nusa Penida",
-          "message": "parsed zero listings"
-        },
         {
           "source": "booking-guesthouses",
           "area": "Seminyak",
@@ -136,7 +122,12 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Kuta",
+          "area": "Sidemen",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Nusa Dua",
           "message": "parsed zero listings"
         },
         {
@@ -146,17 +137,7 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Munduk",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
           "area": "Kintamani",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Legian",
           "message": "parsed zero listings"
         }
       ],
@@ -164,13 +145,13 @@
     },
     {
       "source": "rumah123",
-      "count": 121,
+      "count": 221,
       "errors": [],
       "ok": true
     },
     {
       "source": "bali-long-term-rentals",
-      "count": 14,
+      "count": 18,
       "errors": [],
       "ok": true
     }
@@ -196,16 +177,6 @@
   "errors": [
     {
       "source": "booking-guesthouses",
-      "area": "Ubud",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Nusa Penida",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
       "area": "Seminyak",
       "message": "parsed zero listings"
     },
@@ -226,7 +197,12 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Kuta",
+      "area": "Sidemen",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Nusa Dua",
       "message": "parsed zero listings"
     },
     {
@@ -236,20 +212,10 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Munduk",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
       "area": "Kintamani",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Legian",
       "message": "parsed zero listings"
     }
   ],
-  "storedCount": 1545,
-  "runId": 328
+  "storedCount": 1735,
+  "runId": 329
 }
