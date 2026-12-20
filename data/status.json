@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-19T23:05:35.842Z",
-  "startedAt": "2026-12-19T23:05:05.582Z",
-  "durationMs": 30260,
+  "generatedAt": "2026-12-20T00:06:07.387Z",
+  "startedAt": "2026-12-20T00:05:41.409Z",
+  "durationMs": 25978,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1813,
-    "villas": 1284,
+    "total": 1728,
+    "villas": 1187,
     "hotels": 46,
-    "guesthouses": 483,
-    "monthly": 864,
-    "nightly": 86,
-    "images": 16599,
-    "areas": 46
+    "guesthouses": 495,
+    "monthly": 856,
+    "nightly": 85,
+    "images": 16229,
+    "areas": 44
   },
   "areas": [
     "Amed",
@@ -22,12 +22,10 @@
     "Bukit",
     "Canggu",
     "Denpasar",
-    "Dewi Sri",
     "Dreamland",
     "Dyanapura",
     "Echo Beach",
     "Hotel in By Pass Ngurah Rai",
-    "Imam Bonjol",
     "Jimbaran",
     "Kampial",
     "Kartika Plaza",
@@ -38,7 +36,6 @@
     "Laksmana",
     "Legian",
     "Legian City Center",
-    "Lovina",
     "Melasti",
     "Munduk",
     "Nusa Dua",
@@ -54,6 +51,7 @@
     "Sanur Beach",
     "Sawangan",
     "Seminyak",
+    "Sidemen",
     "Sunset Road",
     "Taman Griya",
     "Ubud",
@@ -106,36 +104,26 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 327,
+      "count": 384,
       "errors": [
         {
           "source": "booking-guesthouses",
-          "area": "Sanur",
+          "area": "Nusa Penida",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Seminyak",
+          "area": "Jimbaran",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
-          "area": "Sidemen",
+          "area": "Nusa Lembongan",
           "message": "parsed zero listings"
         },
         {
           "source": "booking-guesthouses",
           "area": "Lovina",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Munduk",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Kintamani",
           "message": "parsed zero listings"
         },
         {
@@ -148,7 +136,7 @@
     },
     {
       "source": "rumah123",
-      "count": 221,
+      "count": 121,
       "errors": [],
       "ok": true
     },
@@ -180,17 +168,17 @@
   "errors": [
     {
       "source": "booking-guesthouses",
-      "area": "Sanur",
+      "area": "Nusa Penida",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Seminyak",
+      "area": "Jimbaran",
       "message": "parsed zero listings"
     },
     {
       "source": "booking-guesthouses",
-      "area": "Sidemen",
+      "area": "Nusa Lembongan",
       "message": "parsed zero listings"
     },
     {
@@ -200,20 +188,10 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Munduk",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Kintamani",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
       "area": "Legian",
       "message": "parsed zero listings"
     }
   ],
-  "storedCount": 1793,
-  "runId": 325
+  "storedCount": 1750,
+  "runId": 326
 }
