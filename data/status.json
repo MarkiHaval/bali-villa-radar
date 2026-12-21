@@ -1,26 +1,28 @@
 {
-  "generatedAt": "2026-12-21T05:55:00.498Z",
-  "startedAt": "2026-12-21T05:54:29.968Z",
-  "durationMs": 30530,
+  "generatedAt": "2026-12-21T06:55:35.099Z",
+  "startedAt": "2026-12-21T06:55:05.778Z",
+  "durationMs": 29321,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1637,
-    "villas": 1276,
+    "total": 1682,
+    "villas": 1243,
     "hotels": 46,
-    "guesthouses": 315,
-    "monthly": 867,
-    "nightly": 86,
-    "images": 16384,
-    "areas": 38
+    "guesthouses": 393,
+    "monthly": 858,
+    "nightly": 85,
+    "images": 16326,
+    "areas": 40
   },
   "areas": [
     "Balangan",
     "Benoa",
     "Bingin",
     "Bukit",
+    "Canggu",
     "Denpasar",
     "Dewi Sri",
     "Dreamland",
+    "Echo Beach",
     "Hotel in By Pass Ngurah Rai",
     "Imam Bonjol",
     "Jimbaran",
@@ -35,6 +37,7 @@
     "Melasti",
     "Munduk",
     "Nusa Dua",
+    "Nusa Penida",
     "Nyang Nyang",
     "Padang Padang",
     "Padang-padang",
@@ -46,7 +49,6 @@
     "Sawangan",
     "Sidemen",
     "Taman Griya",
-    "Tanjung Benoa",
     "Tropical Escape with Pool & Spa - Sayan",
     "Ubud",
     "Uluwatu",
@@ -56,7 +58,7 @@
   "sources": [
     {
       "source": "bali-home-immo",
-      "count": 361,
+      "count": 362,
       "errors": [],
       "ok": true
     },
@@ -98,23 +100,8 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 246,
+      "count": 264,
       "errors": [
-        {
-          "source": "booking-guesthouses",
-          "area": "Canggu",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Uluwatu",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Nusa Penida",
-          "message": "parsed zero listings"
-        },
         {
           "source": "booking-guesthouses",
           "area": "Sanur",
@@ -123,6 +110,11 @@
         {
           "source": "booking-guesthouses",
           "area": "Seminyak",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Jimbaran",
           "message": "parsed zero listings"
         },
         {
@@ -142,7 +134,17 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Munduk",
+          "area": "Lovina",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Kintamani",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Legian",
           "message": "parsed zero listings"
         }
       ],
@@ -150,7 +152,7 @@
     },
     {
       "source": "rumah123",
-      "count": 217,
+      "count": 178,
       "errors": [],
       "ok": true
     },
@@ -174,27 +176,12 @@
       "errors": [],
       "candidates": 259,
       "cacheHits": 259,
-      "refreshCandidates": 17,
+      "refreshCandidates": 0,
       "refreshLimit": 120,
-      "refreshed": 17
+      "refreshed": 0
     }
   },
   "errors": [
-    {
-      "source": "booking-guesthouses",
-      "area": "Canggu",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Uluwatu",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Nusa Penida",
-      "message": "parsed zero listings"
-    },
     {
       "source": "booking-guesthouses",
       "area": "Sanur",
@@ -203,6 +190,11 @@
     {
       "source": "booking-guesthouses",
       "area": "Seminyak",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Jimbaran",
       "message": "parsed zero listings"
     },
     {
@@ -222,10 +214,20 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Munduk",
+      "area": "Lovina",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Kintamani",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Legian",
       "message": "parsed zero listings"
     }
   ],
-  "storedCount": 1707,
-  "runId": 349
+  "storedCount": 1687,
+  "runId": 350
 }
