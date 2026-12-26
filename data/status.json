@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-26T05:39:59.996Z",
-  "startedAt": "2026-12-26T05:35:44.543Z",
-  "durationMs": 255453,
+  "generatedAt": "2026-12-26T06:41:06.099Z",
+  "startedAt": "2026-12-26T06:40:05.776Z",
+  "durationMs": 60323,
   "nextRunHint": "hourly via launchd",
   "counts": {
-    "total": 1711,
-    "villas": 1286,
+    "total": 1826,
+    "villas": 1295,
     "hotels": 46,
-    "guesthouses": 379,
-    "monthly": 869,
+    "guesthouses": 485,
+    "monthly": 876,
     "nightly": 86,
-    "images": 15525,
-    "areas": 42
+    "images": 15931,
+    "areas": 47
   },
   "areas": [
     "Amed",
@@ -28,6 +28,7 @@
     "Imam Bonjol",
     "Jimbaran",
     "Kampial",
+    "Kartika Plaza",
     "Kedonganan",
     "Kintamani",
     "Kuta",
@@ -39,11 +40,13 @@
     "Melasti",
     "Munduk",
     "Nusa Dua",
+    "Nusa Penida",
     "Nyang Nyang",
     "Padang Padang",
     "Padang-padang",
     "Pandawa",
     "Pecatu",
+    "Penestanan",
     "Puri Gading",
     "Sanur",
     "Sanur Beach",
@@ -53,6 +56,8 @@
     "Sunset Road",
     "Taman Griya",
     "Tanjung Benoa",
+    "Tuban",
+    "Ubud",
     "Uluwatu",
     "Umalas",
     "Ungasan"
@@ -72,7 +77,7 @@
     },
     {
       "source": "bali-villa-hub",
-      "count": 512,
+      "count": 520,
       "errors": [],
       "ok": true
     },
@@ -102,16 +107,11 @@
     },
     {
       "source": "booking-guesthouses",
-      "count": 379,
+      "count": 318,
       "errors": [
         {
           "source": "booking-guesthouses",
-          "area": "Ubud",
-          "message": "parsed zero listings"
-        },
-        {
-          "source": "booking-guesthouses",
-          "area": "Nusa Penida",
+          "area": "Seminyak",
           "message": "parsed zero listings"
         },
         {
@@ -126,7 +126,22 @@
         },
         {
           "source": "booking-guesthouses",
-          "area": "Kuta",
+          "area": "Sidemen",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Nusa Dua",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Kintamani",
+          "message": "parsed zero listings"
+        },
+        {
+          "source": "booking-guesthouses",
+          "area": "Legian",
           "message": "parsed zero listings"
         }
       ],
@@ -134,29 +149,23 @@
     },
     {
       "source": "rumah123",
-      "count": 216,
+      "count": 217,
       "errors": [],
       "ok": true
     },
     {
       "source": "bali-long-term-rentals",
-      "count": 23,
-      "errors": [
-        {
-          "source": "bali-long-term-rentals",
-          "url": "https://www.balilongtermrentals.com/area/pecatu/",
-          "message": "fetch failed"
-        }
-      ],
-      "ok": false
+      "count": 24,
+      "errors": [],
+      "ok": true
     }
   ],
   "enrichment": {
-    "enriched": 434,
+    "enriched": 452,
     "errors": [],
-    "candidates": 512,
-    "cacheHits": 421,
-    "refreshCandidates": 423,
+    "candidates": 520,
+    "cacheHits": 440,
+    "refreshCandidates": 351,
     "refreshLimit": 80,
     "browserRendered": 80,
     "baliCoconutLiving": {
@@ -164,20 +173,15 @@
       "errors": [],
       "candidates": 259,
       "cacheHits": 259,
-      "refreshCandidates": 139,
+      "refreshCandidates": 19,
       "refreshLimit": 120,
-      "refreshed": 120
+      "refreshed": 19
     }
   },
   "errors": [
     {
       "source": "booking-guesthouses",
-      "area": "Ubud",
-      "message": "parsed zero listings"
-    },
-    {
-      "source": "booking-guesthouses",
-      "area": "Nusa Penida",
+      "area": "Seminyak",
       "message": "parsed zero listings"
     },
     {
@@ -192,15 +196,25 @@
     },
     {
       "source": "booking-guesthouses",
-      "area": "Kuta",
+      "area": "Sidemen",
       "message": "parsed zero listings"
     },
     {
-      "source": "bali-long-term-rentals",
-      "url": "https://www.balilongtermrentals.com/area/pecatu/",
-      "message": "fetch failed"
+      "source": "booking-guesthouses",
+      "area": "Nusa Dua",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Kintamani",
+      "message": "parsed zero listings"
+    },
+    {
+      "source": "booking-guesthouses",
+      "area": "Legian",
+      "message": "parsed zero listings"
     }
   ],
-  "storedCount": 1850,
-  "runId": 353
+  "storedCount": 1799,
+  "runId": 354
 }
